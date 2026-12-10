@@ -131,3 +131,34 @@ Send the city fact sheet to regional health reporters and local creators in the 
 - [ ] No long dashes or middots in copy.
 - [ ] Medical advice lines ("see a doctor") approved by the Medical team.
 - [ ] Rainfall facts credited to IMD.
+
+## 7. Card library (all in `reports/monsoon-2026/social/`)
+
+| Card | Hook | Suggested caption opener | Best for |
+|---|---|---|---|
+| 01-dengue-after-rain | Rain peaked in Aug, dengue kept climbing | The rain is gone. The risk isn't, yet. | Carousel cover |
+| 02-dengue-west-south | City dumbbell, 2025 vs 2026 | Did your city make the list? | X, regional pages |
+| 03-dry-monsoon | 87% of normal rain, dengue +39% | A dry year is not a safe year. | LinkedIn, press |
+| 04-chikungunya-quiet | Searches down 60% | Some good news from monsoon 2026. | Instagram |
+| 05-typhoid-after-rain | Weather fell, typhoid index rose | Safe water is a 12-month habit. | WhatsApp, Facebook |
+| 06-monsoon-wave | Dot map of when fever weather set in | Where was your city on the wave? | Reel base |
+| 07-dengue-map-flipped | East cooled, West and South surged | India's dengue map flipped this year. | Press hook, X |
+| 08-dengue-october | Monthly bars, October highest | Dengue's favourite month isn't July. | Lead social post |
+| 09-shorter-season | 16 wks vs 10 wks of fever weather | Shorter season, more dengue anyway. | LinkedIn |
+| 10-goa-capital | Panaji tops all 209 cities | India's monsoon fever capital? Goa. | Goa / West press |
+| 11-mumbai-malaria | 3 out of 4 days at HIGH malaria | Mumbai, this one's for you. | Mumbai handles |
+| 12-ranchi-typhoid | 71 straight days at HIGH | The longest HIGH run of the season. | Jharkhand press |
+| 13-bhopal-dengue | 4 in July to 92 in October | Bhopal, check your coolers. | MP regional |
+| 14-bengaluru-dengue | Nearly doubled in a month | Bengaluru's October jump. | Bengaluru handles |
+| 15-october-90-club | 7 of 21 cities at 90+ | The 90+ club nobody wants to join. | X, Instagram |
+| 16-worry-vs-labs | Malaria searches vs lab index | Worry and risk live in different cities. | LinkedIn |
+| 17-headlines-faster | One-week news spike in searches | Headlines travel faster than mosquitoes. | X, LinkedIn |
+| 18-typhoid-persistent | Typhoid top-scoring on 62% of lab days | The quiet fever that never left. | Instagram |
+| 19-trivia-rain | 1,354 mm in 14 days | Guess how much rain fell in 14 days? | Trivia, Stories |
+| 20-trivia-humid | 88.5% vs 37.4% humidity | Same monsoon, two countries. | Trivia, Stories |
+| 21a / 21b quiz | Which month did dengue peak? | Post 21a, answer with 21b in the next slide | Carousel, Stories |
+| 22-signals-agree | Signals agreed on only 6% of days | Why we never trust one signal. | LinkedIn, brand |
+| story-* | 9:16 versions of the hero, map-flipped and October hooks | | Stories, Reels covers |
+
+**Notes for cards 10 to 12 and 18:** HIGH needs lab data, so "capital", "streak" and "top-scoring fever" rankings only cover the
+53 cities with lab data. Keep "A risk indicator, not a diagnosis" on every post (it is already on each card's footer).

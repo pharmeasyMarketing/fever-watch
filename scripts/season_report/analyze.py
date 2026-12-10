@@ -337,6 +337,72 @@ def main():
         "weekly_rain14": [r1(x) for x in natw.r14.resample("W-SUN").mean().values],
     }
 
+    # ---- extras for headlines / social cards
+    X = {}
+    hi = L[L.score >= 70]
+    streaks = []
+    for (cid, d), g in hi.groupby(["city", "disease"]):
+        ds = sorted(g.date)
+        run, best, st, bst = 1, 1, ds[0], (ds[0], ds[0])
+        for a, b in zip(ds, ds[1:]):
+            run, st = (run + 1, st) if (b - a).days <= 2 else (1, b)  # a 1-day snapshot gap does not break a run
+            if run > best:
+                best, bst = run, (st, b)
+        streaks.append({"city": cid, "name": names.name[cid], "disease": d, "days": int((bst[1] - bst[0]).days + 1),
+                        "start": bst[0].date().isoformat(), "end": bst[1].date().isoformat(),
+                        "share_high": r1(100 * (L[(L.city == cid) & (L.disease == d)].score >= 70).mean())})
+    X["high_streaks"] = sorted(streaks, key=lambda s: -s["days"])[:8]
+    # daily HIGH strip for the top city-disease pairs (1 = HIGH), for calendar-strip cards
+    X["high_strips"] = {}
+    for s in X["high_streaks"][:4]:
+        g = L[(L.city == s["city"]) & (L.disease == s["disease"])].sort_values("date")
+        X["high_strips"][s["city"] + ":" + s["disease"]] = {"dates": [d.date().isoformat() for d in g.date],
+                                                            "high": [int(v >= 70) for v in g.score]}
+    # fever-weather season length (national weekly index), and city-weeks of strongly favourable weather
+    wl, wt = np.array([AC[c]["weather"]["ly"][:NW] for c in AC]), np.array([AC[c]["weather"]["ty"][:NW] for c in AC])
+    ml = np.array([AC[c]["byFamily"]["mosquito"]["ly"][:NW] for c in AC])
+    mt = np.array([AC[c]["byFamily"]["mosquito"]["ty"][:NW] for c in AC])
+    on_l, on_t = ml.mean(0) >= 80, mt.mean(0) >= 80
+    X["season_length"] = {
+        "weeks_national_75": {"ly": int((wl.mean(0) >= 75).sum()), "ty": int((wt.mean(0) >= 75).sum())},
+        "city_weeks_80": {"ly": int((wl >= 80).sum()), "ty": int((wt >= 80).sum()),
+                          "chg_pct": r1(100 * ((wt >= 80).sum() / (wl >= 80).sum() - 1))},
+        "mosquito_80": {"ly_first": int(np.argmax(on_l)), "ly_last": int(NW - 1 - np.argmax(on_l[::-1])),
+                        "ty_first": int(np.argmax(on_t)), "ty_last": int(NW - 1 - np.argmax(on_t[::-1]))},
+    }
+    # which fever topped lab-backed city-days
+    conf_all = L[L["mode"] == "confirmed"]
+    top_d = conf_all.loc[conf_all.groupby(["date", "city"]).score.idxmax()]
+    X["top_fever_lab_days"] = {
+        "overall_pct": {d: r1(100 * v) for d, v in top_d.disease.value_counts(normalize=True).items()},
+        "by_month_pct": {str(m): {d: r1(100 * v) for d, v in g.disease.value_counts(normalize=True).items()}
+                         for m, g in top_d.groupby(top_d.date.dt.month)}}
+    # dengue lab index by month, every city with >= 10 lab days in that month
+    dlab = L[(L.disease == "dengue") & L.positivity.notna()]
+    gm = dlab.groupby(["city", dlab.date.dt.month]).positivity.agg(["mean", "size"])
+    gm = gm[gm["size"] >= 10]["mean"].unstack()
+    X["dengue_monthly_all"] = {c: {str(m): ri(gm.loc[c, m]) for m in gm.columns if not np.isnan(gm.loc[c, m])}
+                               for c in gm.index}
+    octv = gm[10].dropna() if 10 in gm.columns else pd.Series(dtype=float)
+    X["dengue_oct"] = {"n": int(len(octv)), "n90": int((octv >= 90).sum()),
+                       "cities90": [{"city": c, "name": names.name[c], "state": names.state[c], "v": ri(v)}
+                                    for c, v in octv[octv >= 90].sort_values(ascending=False).items()]}
+    # national dengue lab index by month (stable-coverage cities)
+    st = L[(L.disease == "dengue") & L.city.isin(labs["dengue"]["stable_cities"]) & L.positivity.notna()]
+    X["dengue_national_month"] = {str(m): r1(v) for m, v in st.groupby(st.date.dt.month).positivity.mean().items()}
+    # first day each city reached HIGH (any fever)
+    fh = hi.groupby("city").date.min().sort_values()
+    X["first_high"] = [{"city": c, "name": names.name[c], "date": d.date().isoformat()} for c, d in fh.items()]
+    # weather extremes
+    X["extremes"] = {
+        "hottest": {"name": c.loc[c.temp.idxmax(), "name"], "c": r1(c.temp.max()), "date": c.loc[c.temp.idxmax(), "date"].date().isoformat()},
+        "most_humid_day": {"name": c.loc[c.hum.idxmax(), "name"], "pct": r1(c.hum.max()), "date": c.loc[c.hum.idxmax(), "date"].date().isoformat()},
+        "humid_avg_top": [{"name": k, "pct": r1(v)} for k, v in c.groupby("name").hum.mean().sort_values(ascending=False).head(3).items()],
+        "humid_avg_bottom": [{"name": k, "pct": r1(v)} for k, v in c.groupby("name").hum.mean().sort_values().head(3).items()],
+        "rain14_top": [{"name": k, "mm": r1(v)} for k, v in c.groupby("name").rain14.max().sort_values(ascending=False).head(5).items()],
+    }
+    F["extras"] = X
+
     F["method"] = __doc__.split("Method notes")[1].split("Run:")[0].strip()
     os.makedirs(OUT_DIR, exist_ok=True)
     with open(os.path.join(OUT_DIR, "findings.json"), "w", encoding="utf-8") as f:
