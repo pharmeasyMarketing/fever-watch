@@ -5,6 +5,16 @@
 > **LIVE on GitHub Pages staging: https://pharmeasymarketing.github.io/fever-watch/**; PRODUCTION now deploys to a
 > Hostinger CyberPanel / OpenLiteSpeed VPS behind the pharmeasy.in `/fever-watch/` reverse-proxy (see the 2026-07-02 banner).
 >
+> **MONSOON 2026 SEASON REPORT (BUILT 2026-12-10, GATED OFF pending counsel review):** a publishable analysis of Jun-Oct
+> 2026 vs 2025 at `reports/monsoon-2026/` (web page `index.html`, `findings.json`, `og.png`, `social/*.png`, `press-release.md`,
+> `social-playbook.md`). Rebuild: `git fetch --unshallow` (needs the daily grid.json history), then
+> `python scripts/season_report/analyze.py && python scripts/season_report/build_report.py && python scripts/season_report/build_cards.py`.
+> Counts-free by construction (reads only committed grid snapshots + the archive; lab = 0-100 city index). Every daily cell is
+> re-scored with the current engine. Ships at `/fever-watch/report/monsoon-2026/` only when the build runs with `FW_REPORT=1`
+> (`build_site.py` `FW_REPORT_ENABLED`, default off; also adds the sitemap URL). Headline findings: dengue lab index +39% YoY
+> mid-Sep to late Oct despite an 87%-of-LPA monsoon (IMD); dengue shifted west/south (Ahmedabad 11->95, Patna 87->25);
+> chikungunya searches -60%; typhoid lab index rose as waterborne weather fell.
+>
 > **PRODUCTION IS LIVE (discovered 2026-07-17): `https://pharmeasy.in/fever-watch/` now RESOLVES.** The
 > pharmeasy.in edge reverse-proxy route to the VPS origin - the last launch blocker, owned by another team and
 > recorded as PENDING/UNREACHABLE everywhere until now - has LANDED. Verified end to end:

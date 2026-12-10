@@ -1548,6 +1548,12 @@ def _nearest_cities(city: dict, all_cities: list, n: int = 5) -> list:
 # in the deploy workflow) to ship. It MUST stay off in production until the JS FW.disease first paint ships,
 # else a JS user on a child page repaints the hub over the disease SSR. Same safety idea as FW_TESTS_ENABLED.
 FW_DISEASE_PAGES_ENABLED = os.environ.get("FW_DISEASE_PAGES", "").strip().lower() in ("1", "true", "yes")
+# Monsoon 2026 season report (reports/monsoon-2026/, built by scripts/season_report/). GATED OFF by default
+# pending the medical/counsel copy review (CLAUDE.md: re-check copy before any public launch). FW_REPORT=1 copies
+# it to dist/report/monsoon-2026/ and adds it to the sitemap. To ship, set FW_REPORT=1 in the deploy workflows
+# (or flip this default).
+FW_REPORT_ENABLED = os.environ.get("FW_REPORT", "").strip().lower() in ("1", "true", "yes")
+REPORT_SRC = os.path.join(ROOT, "reports", "monsoon-2026")
 
 # Disease-family weather mechanism line (module 4). ASCII hyphens only.
 DIS_MECH = {
@@ -2190,6 +2196,9 @@ def write_sitemap(cfg: dict, cities: list, generated_at: str, diseases: list | N
             for d in diseases:
                 rows.append('  <url><loc>' + esc(base + c["id"] + "/" + d["id"] + "/") + '</loc><lastmod>' + lm
                             + '</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>')
+    if FW_REPORT_ENABLED and os.path.exists(os.path.join(REPORT_SRC, "index.html")):
+        rows.append('  <url><loc>' + esc(base + "report/monsoon-2026/") + '</loc><lastmod>' + lm
+                    + '</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>')
     body = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             + "\n".join(rows) + "\n</urlset>\n")
     _write("sitemap.xml", body)
@@ -2298,6 +2307,14 @@ def main() -> int:
                 _write(os.path.join(c["id"], d["id"], "index.html"),
                        page(cfg, grid, cells_by, c, env, av, archive, d))
                 n_children += 1
+
+    if FW_REPORT_ENABLED and os.path.exists(os.path.join(REPORT_SRC, "index.html")):
+        _rdst = os.path.join(DIST, "report", "monsoon-2026")
+        os.makedirs(_rdst, exist_ok=True)
+        for _f in os.listdir(REPORT_SRC):
+            if _f.endswith((".html", ".png", ".jpg", ".svg")):  # never findings.json-only artefacts by accident
+                shutil.copy(os.path.join(REPORT_SRC, _f), os.path.join(_rdst, _f))
+        print("Season report copied -> dist/report/monsoon-2026/")
 
     write_robots(cfg, env)
     write_sitemap(cfg, cities, grid.get("generated_at", ""), diseases)

@@ -1,0 +1,5683 @@
+{
+ "generated": "2026-12-10",
+ "weeks": [
+  "2026-06-01",
+  "2026-06-08",
+  "2026-06-15",
+  "2026-06-22",
+  "2026-06-29",
+  "2026-07-06",
+  "2026-07-13",
+  "2026-07-20",
+  "2026-07-27",
+  "2026-08-03",
+  "2026-08-10",
+  "2026-08-17",
+  "2026-08-24",
+  "2026-08-31",
+  "2026-09-07",
+  "2026-09-14",
+  "2026-09-21",
+  "2026-09-28",
+  "2026-10-05",
+  "2026-10-12",
+  "2026-10-19"
+ ],
+ "scope": {
+  "cities": 209,
+  "states": 27,
+  "diseases": 4,
+  "days": 143,
+  "first_day": "2026-06-06",
+  "last_day": "2026-10-31",
+  "daily_scores": 119176,
+  "lab_cities_by_disease": {
+   "dengue": 26,
+   "malaria": 36,
+   "chikungunya": 11,
+   "typhoid": 49
+  },
+  "lab_cities_any": 53,
+  "confirmed_share_pct": 8.8,
+  "high_cell_days": 1180,
+  "cell_days": 111184,
+  "high_share_pct": 1.1,
+  "all_three_agree_pct": 6.3
+ },
+ "yoy": {
+  "weather": {
+   "ly": [
+    67.9,
+    58.9,
+    60.9,
+    76.2,
+    82.5,
+    83.3,
+    83.3,
+    86.4,
+    87.8,
+    85.6,
+    84.4,
+    87.4,
+    88.7,
+    88.8,
+    87.3,
+    83.1,
+    80.2,
+    79.0,
+    78.0,
+    74.9,
+    59.2
+   ],
+   "ty": [
+    48.0,
+    54.3,
+    54.5,
+    54.0,
+    63.9,
+    77.0,
+    72.0,
+    80.4,
+    83.0,
+    86.2,
+    84.6,
+    79.5,
+    78.2,
+    76.8,
+    73.1,
+    76.6,
+    79.2,
+    72.6,
+    60.4,
+    57.8,
+    54.6
+   ],
+   "ly_mean": 79.2,
+   "ty_mean": 69.8,
+   "chg_pct": -11.8,
+   "ly_peak_wk": 13,
+   "ty_peak_wk": 9,
+   "june": {
+    "ly": 69.3,
+    "ty": 55.0
+   },
+   "sep_oct": {
+    "ly": 78.8,
+    "ty": 68.9
+   }
+  },
+  "mosquito_weather": {
+   "ly": [
+    74.7,
+    68.1,
+    67.2,
+    79.9,
+    86.2,
+    87.6,
+    88.7,
+    91.1,
+    92.5,
+    91.5,
+    90.5,
+    92.1,
+    93.7,
+    93.6,
+    92.6,
+    92.2,
+    87.2,
+    87.3,
+    86.2,
+    85.3,
+    70.2
+   ],
+   "ty": [
+    57.4,
+    62.8,
+    60.4,
+    61.4,
+    60.1,
+    73.5,
+    79.8,
+    83.5,
+    87.4,
+    89.9,
+    91.2,
+    87.3,
+    85.2,
+    84.2,
+    82.1,
+    85.9,
+    86.8,
+    83.6,
+    72.5,
+    69.1,
+    65.8
+   ],
+   "ly_mean": 85.6,
+   "ty_mean": 76.7,
+   "chg_pct": -10.5,
+   "ly_peak_wk": 12,
+   "ty_peak_wk": 10,
+   "june": {
+    "ly": 75.2,
+    "ty": 60.4
+   },
+   "sep_oct": {
+    "ly": 86.8,
+    "ty": 78.7
+   }
+  },
+  "waterborne_weather": {
+   "ly": [
+    46.7,
+    30.7,
+    41.6,
+    64.4,
+    70.9,
+    69.9,
+    66.7,
+    71.7,
+    73.2,
+    67.5,
+    65.8,
+    72.7,
+    72.9,
+    73.8,
+    71.2,
+    55.0,
+    58.5,
+    53.3,
+    52.9,
+    43.4,
+    25.7
+   ],
+   "ty": [
+    31.4,
+    33.2,
+    37.1,
+    34.6,
+    41.5,
+    54.7,
+    48.2,
+    70.5,
+    69.0,
+    74.3,
+    64.3,
+    55.9,
+    56.4,
+    54.0,
+    45.7,
+    47.9,
+    55.9,
+    39.0,
+    23.5,
+    23.6,
+    20.5
+   ],
+   "ly_mean": 59.5,
+   "ty_mean": 46.7,
+   "chg_pct": -21.4,
+   "ly_peak_wk": 13,
+   "ty_peak_wk": 9,
+   "june": {
+    "ly": 50.9,
+    "ty": 35.6
+   },
+   "sep_oct": {
+    "ly": 54.2,
+    "ty": 38.7
+   }
+  },
+  "search": {
+   "ly": [
+    35.5,
+    33.6,
+    37.3,
+    37.6,
+    39.6,
+    43.1,
+    46.4,
+    52.2,
+    53.1,
+    56.7,
+    57.6,
+    63.5,
+    61.0,
+    59.9,
+    60.9,
+    59.5,
+    50.1,
+    46.0,
+    50.9,
+    51.7,
+    45.0
+   ],
+   "ty": [
+    26.2,
+    27.3,
+    27.6,
+    28.7,
+    29.9,
+    34.0,
+    35.5,
+    53.8,
+    42.8,
+    44.4,
+    49.2,
+    53.6,
+    50.9,
+    55.9,
+    61.1,
+    59.1,
+    51.7,
+    52.1,
+    50.3,
+    46.4,
+    42.7
+   ],
+   "ly_mean": 49.6,
+   "ty_mean": 44.0,
+   "chg_pct": -11.3,
+   "ly_peak_wk": 11,
+   "ty_peak_wk": 14,
+   "june": {
+    "ly": 36.7,
+    "ty": 27.9
+   },
+   "sep_oct": {
+    "ly": 53.0,
+    "ty": 52.4
+   }
+  },
+  "overall": {
+   "ly": [
+    55.6,
+    53.1,
+    53.9,
+    59.1,
+    60.8,
+    61.5,
+    62.3,
+    64.1,
+    64.1,
+    64.4,
+    64.0,
+    65.5,
+    66.2,
+    65.6,
+    65.1,
+    64.2,
+    63.0,
+    61.8,
+    62.7,
+    62.6,
+    57.3
+   ],
+   "ty": [
+    47.3,
+    49.3,
+    48.7,
+    48.9,
+    49.8,
+    55.5,
+    57.0,
+    59.3,
+    58.6,
+    59.5,
+    61.1,
+    60.0,
+    57.9,
+    59.2,
+    57.0,
+    57.9,
+    58.3,
+    57.2,
+    53.6,
+    52.6,
+    49.2
+   ],
+   "ly_mean": 61.8,
+   "ty_mean": 55.1,
+   "chg_pct": -10.7,
+   "ly_peak_wk": 12,
+   "ty_peak_wk": 10,
+   "june": {
+    "ly": 56.5,
+    "ty": 48.8
+   },
+   "sep_oct": {
+    "ly": 62.8,
+    "ty": 55.6
+   }
+  },
+  "search_by_disease": {
+   "dengue": {
+    "ly": [
+     28.4,
+     27.2,
+     27.7,
+     31.8,
+     33.1,
+     39.7,
+     42.0,
+     44.3,
+     48.3,
+     50.9,
+     54.5,
+     60.7,
+     60.4,
+     59.3,
+     58.2,
+     56.2,
+     52.1,
+     47.5,
+     54.0,
+     54.4,
+     47.7
+    ],
+    "ty": [
+     18.6,
+     19.7,
+     21.3,
+     22.5,
+     26.4,
+     31.6,
+     33.2,
+     84.6,
+     44.7,
+     46.5,
+     50.9,
+     59.8,
+     58.3,
+     63.6,
+     68.4,
+     72.7,
+     70.7,
+     70.1,
+     65.0,
+     64.3,
+     58.1
+    ],
+    "ly_mean": 46.6,
+    "ty_mean": 50.0,
+    "chg_pct": 7.4,
+    "sep_oct_chg_pct": 24.1,
+    "ty_peak_wk_smoothed": 16,
+    "ly_peak_wk_smoothed": 12,
+    "states_sep_oct": [
+     {
+      "state": "Goa",
+      "ly": 8.4,
+      "ty": 69.2
+     },
+     {
+      "state": "Maharashtra",
+      "ly": 43.8,
+      "ty": 91.0
+     },
+     {
+      "state": "Gujarat",
+      "ly": 42.5,
+      "ty": 88.2
+     },
+     {
+      "state": "Karnataka",
+      "ly": 51.0,
+      "ty": 78.9
+     },
+     {
+      "state": "Tamil Nadu",
+      "ly": 32.1,
+      "ty": 59.9
+     },
+     {
+      "state": "Telangana",
+      "ly": 56.1,
+      "ty": 83.1
+     },
+     {
+      "state": "Kerala",
+      "ly": 29.0,
+      "ty": 48.0
+     },
+     {
+      "state": "Madhya Pradesh",
+      "ly": 40.1,
+      "ty": 52.1
+     },
+     {
+      "state": "Uttar Pradesh",
+      "ly": 75.6,
+      "ty": 84.0
+     },
+     {
+      "state": "Haryana",
+      "ly": 78.4,
+      "ty": 86.0
+     },
+     {
+      "state": "West Bengal",
+      "ly": 67.5,
+      "ty": 73.4
+     },
+     {
+      "state": "Bihar",
+      "ly": 42.5,
+      "ty": 46.0
+     },
+     {
+      "state": "Puducherry",
+      "ly": 0.0,
+      "ty": 3.5
+     },
+     {
+      "state": "Odisha",
+      "ly": 41.9,
+      "ty": 42.5
+     },
+     {
+      "state": "Andaman and Nicobar Islands",
+      "ly": 0.0,
+      "ty": 0.0
+     },
+     {
+      "state": "Chhattisgarh",
+      "ly": 36.1,
+      "ty": 36.0
+     },
+     {
+      "state": "Andhra Pradesh",
+      "ly": 70.9,
+      "ty": 69.2
+     },
+     {
+      "state": "Assam",
+      "ly": 40.0,
+      "ty": 37.9
+     },
+     {
+      "state": "Jammu and Kashmir",
+      "ly": 69.0,
+      "ty": 66.6
+     },
+     {
+      "state": "Jharkhand",
+      "ly": 67.0,
+      "ty": 62.0
+     },
+     {
+      "state": "Rajasthan",
+      "ly": 67.1,
+      "ty": 60.8
+     },
+     {
+      "state": "Delhi",
+      "ly": 91.5,
+      "ty": 82.9
+     },
+     {
+      "state": "Uttarakhand",
+      "ly": 79.1,
+      "ty": 53.2
+     },
+     {
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "ly": 54.2,
+      "ty": 26.0
+     },
+     {
+      "state": "Punjab",
+      "ly": 52.4,
+      "ty": 22.6
+     },
+     {
+      "state": "Tripura",
+      "ly": 32.5,
+      "ty": 0.0
+     },
+     {
+      "state": "Chandigarh",
+      "ly": 43.8,
+      "ty": 8.0
+     }
+    ]
+   },
+   "malaria": {
+    "ly": [
+     51.5,
+     54.6,
+     61.1,
+     57.0,
+     64.6,
+     62.5,
+     66.1,
+     70.8,
+     73.6,
+     70.7,
+     69.4,
+     80.6,
+     74.8,
+     71.5,
+     70.7,
+     68.4,
+     63.6,
+     47.0,
+     58.7,
+     55.5,
+     41.1
+    ],
+    "ty": [
+     44.1,
+     38.4,
+     44.1,
+     38.5,
+     43.1,
+     47.6,
+     48.8,
+     53.6,
+     56.8,
+     59.6,
+     59.2,
+     69.1,
+     60.6,
+     66.2,
+     73.4,
+     73.2,
+     58.4,
+     59.5,
+     58.1,
+     50.8,
+     43.0
+    ],
+    "ly_mean": 63.5,
+    "ty_mean": 54.6,
+    "chg_pct": -14.1,
+    "sep_oct_chg_pct": 1.3,
+    "ty_peak_wk_smoothed": 14,
+    "ly_peak_wk_smoothed": 12,
+    "states_sep_oct": [
+     {
+      "state": "Maharashtra",
+      "ly": 62.1,
+      "ty": 84.5
+     },
+     {
+      "state": "West Bengal",
+      "ly": 58.9,
+      "ty": 77.0
+     },
+     {
+      "state": "Madhya Pradesh",
+      "ly": 72.1,
+      "ty": 78.6
+     },
+     {
+      "state": "Andhra Pradesh",
+      "ly": 52.1,
+      "ty": 56.5
+     },
+     {
+      "state": "Bihar",
+      "ly": 42.6,
+      "ty": 46.4
+     },
+     {
+      "state": "Gujarat",
+      "ly": 62.1,
+      "ty": 65.8
+     },
+     {
+      "state": "Uttar Pradesh",
+      "ly": 71.1,
+      "ty": 74.0
+     },
+     {
+      "state": "Jharkhand",
+      "ly": 55.9,
+      "ty": 58.5
+     },
+     {
+      "state": "Telangana",
+      "ly": 49.2,
+      "ty": 51.4
+     },
+     {
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "ly": 39.9,
+      "ty": 40.0
+     },
+     {
+      "state": "Chandigarh",
+      "ly": 0.0,
+      "ty": 0.0
+     },
+     {
+      "state": "Puducherry",
+      "ly": 0.0,
+      "ty": 0.0
+     },
+     {
+      "state": "Haryana",
+      "ly": 57.4,
+      "ty": 55.4
+     },
+     {
+      "state": "Assam",
+      "ly": 61.5,
+      "ty": 58.6
+     },
+     {
+      "state": "Tamil Nadu",
+      "ly": 60.2,
+      "ty": 56.9
+     },
+     {
+      "state": "Andaman and Nicobar Islands",
+      "ly": 41.8,
+      "ty": 38.2
+     },
+     {
+      "state": "Odisha",
+      "ly": 64.4,
+      "ty": 59.6
+     },
+     {
+      "state": "Karnataka",
+      "ly": 72.8,
+      "ty": 65.5
+     },
+     {
+      "state": "Delhi",
+      "ly": 59.4,
+      "ty": 49.5
+     },
+     {
+      "state": "Chhattisgarh",
+      "ly": 49.8,
+      "ty": 39.5
+     },
+     {
+      "state": "Tripura",
+      "ly": 10.4,
+      "ty": 0.0
+     },
+     {
+      "state": "Jammu and Kashmir",
+      "ly": 41.5,
+      "ty": 30.4
+     },
+     {
+      "state": "Kerala",
+      "ly": 67.9,
+      "ty": 55.6
+     },
+     {
+      "state": "Rajasthan",
+      "ly": 50.6,
+      "ty": 34.9
+     },
+     {
+      "state": "Uttarakhand",
+      "ly": 54.2,
+      "ty": 38.4
+     },
+     {
+      "state": "Punjab",
+      "ly": 53.1,
+      "ty": 32.9
+     },
+     {
+      "state": "Goa",
+      "ly": 42.1,
+      "ty": 9.9
+     }
+    ]
+   },
+   "chikungunya": {
+    "ly": [
+     18.8,
+     6.7,
+     14.3,
+     13.9,
+     11.8,
+     18.8,
+     21.8,
+     35.0,
+     27.7,
+     38.3,
+     34.4,
+     31.2,
+     27.9,
+     29.4,
+     36.0,
+     39.4,
+     21.0,
+     28.5,
+     29.1,
+     36.3,
+     37.2
+    ],
+    "ty": [
+     1.3,
+     8.4,
+     5.3,
+     8.8,
+     8.1,
+     12.0,
+     8.9,
+     18.7,
+     9.2,
+     8.5,
+     17.8,
+     8.5,
+     8.7,
+     16.2,
+     20.8,
+     13.0,
+     6.5,
+     9.3,
+     10.9,
+     10.4,
+     14.2
+    ],
+    "ly_mean": 26.6,
+    "ty_mean": 10.7,
+    "chg_pct": -59.6,
+    "sep_oct_chg_pct": -60.6,
+    "ty_peak_wk_smoothed": 14,
+    "ly_peak_wk_smoothed": 20,
+    "states_sep_oct": [
+     {
+      "state": "Uttarakhand",
+      "ly": 0.0,
+      "ty": 30.2
+     },
+     {
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "ly": 17.1,
+      "ty": 35.0
+     },
+     {
+      "state": "Tripura",
+      "ly": 0.0,
+      "ty": 12.5
+     },
+     {
+      "state": "Puducherry",
+      "ly": 0.0,
+      "ty": 12.5
+     },
+     {
+      "state": "Kerala",
+      "ly": 0.0,
+      "ty": 9.8
+     },
+     {
+      "state": "Bihar",
+      "ly": 0.0,
+      "ty": 0.0
+     },
+     {
+      "state": "Odisha",
+      "ly": 0.0,
+      "ty": 0.0
+     },
+     {
+      "state": "Chhattisgarh",
+      "ly": 0.0,
+      "ty": 0.0
+     },
+     {
+      "state": "Jammu and Kashmir",
+      "ly": 0.0,
+      "ty": 0.0
+     },
+     {
+      "state": "Assam",
+      "ly": 0.0,
+      "ty": 0.0
+     },
+     {
+      "state": "Gujarat",
+      "ly": 29.9,
+      "ty": 24.2
+     },
+     {
+      "state": "Andhra Pradesh",
+      "ly": 9.0,
+      "ty": 0.0
+     },
+     {
+      "state": "Madhya Pradesh",
+      "ly": 16.2,
+      "ty": 5.8
+     },
+     {
+      "state": "Tamil Nadu",
+      "ly": 15.8,
+      "ty": 4.6
+     },
+     {
+      "state": "Jharkhand",
+      "ly": 19.2,
+      "ty": 7.2
+     },
+     {
+      "state": "Chandigarh",
+      "ly": 19.2,
+      "ty": 7.2
+     },
+     {
+      "state": "Andaman and Nicobar Islands",
+      "ly": 22.2,
+      "ty": 10.2
+     },
+     {
+      "state": "Goa",
+      "ly": 12.5,
+      "ty": 0.0
+     },
+     {
+      "state": "Telangana",
+      "ly": 25.6,
+      "ty": 0.0
+     },
+     {
+      "state": "Karnataka",
+      "ly": 45.1,
+      "ty": 18.5
+     },
+     {
+      "state": "Haryana",
+      "ly": 35.4,
+      "ty": 5.4
+     },
+     {
+      "state": "West Bengal",
+      "ly": 30.8,
+      "ty": 0.0
+     },
+     {
+      "state": "Uttar Pradesh",
+      "ly": 60.6,
+      "ty": 28.9
+     },
+     {
+      "state": "Punjab",
+      "ly": 36.6,
+      "ty": 0.0
+     },
+     {
+      "state": "Rajasthan",
+      "ly": 49.5,
+      "ty": 12.0
+     },
+     {
+      "state": "Maharashtra",
+      "ly": 77.8,
+      "ty": 28.5
+     },
+     {
+      "state": "Delhi",
+      "ly": 62.6,
+      "ty": 6.0
+     }
+    ]
+   },
+   "typhoid": {
+    "ly": [
+     42.8,
+     45.2,
+     45.4,
+     46.7,
+     48.2,
+     50.7,
+     55.5,
+     57.6,
+     62.5,
+     66.1,
+     72.3,
+     81.2,
+     80.5,
+     79.0,
+     78.2,
+     73.7,
+     63.2,
+     60.8,
+     61.2,
+     60.2,
+     52.9
+    ],
+    "ty": [
+     40.2,
+     42.3,
+     41.0,
+     46.0,
+     43.1,
+     46.1,
+     51.6,
+     58.8,
+     61.7,
+     63.5,
+     70.3,
+     77.4,
+     76.9,
+     78.6,
+     83.1,
+     78.6,
+     71.9,
+     70.8,
+     68.1,
+     61.3,
+     56.5
+    ],
+    "ly_mean": 61.1,
+    "ty_mean": 61.3,
+    "chg_pct": 0.3,
+    "sep_oct_chg_pct": 7.5,
+    "ty_peak_wk_smoothed": 14,
+    "ly_peak_wk_smoothed": 12,
+    "states_sep_oct": [
+     {
+      "state": "Bihar",
+      "ly": 65.1,
+      "ty": 87.5
+     },
+     {
+      "state": "Madhya Pradesh",
+      "ly": 68.8,
+      "ty": 90.5
+     },
+     {
+      "state": "Uttar Pradesh",
+      "ly": 60.0,
+      "ty": 80.1
+     },
+     {
+      "state": "Rajasthan",
+      "ly": 69.0,
+      "ty": 84.6
+     },
+     {
+      "state": "Chhattisgarh",
+      "ly": 60.2,
+      "ty": 73.8
+     },
+     {
+      "state": "Goa",
+      "ly": 0.0,
+      "ty": 12.5
+     },
+     {
+      "state": "Assam",
+      "ly": 48.6,
+      "ty": 60.0
+     },
+     {
+      "state": "Jharkhand",
+      "ly": 61.6,
+      "ty": 71.9
+     },
+     {
+      "state": "Haryana",
+      "ly": 71.6,
+      "ty": 79.6
+     },
+     {
+      "state": "Jammu and Kashmir",
+      "ly": 56.6,
+      "ty": 63.4
+     },
+     {
+      "state": "Uttarakhand",
+      "ly": 66.5,
+      "ty": 70.5
+     },
+     {
+      "state": "Maharashtra",
+      "ly": 65.1,
+      "ty": 68.2
+     },
+     {
+      "state": "Odisha",
+      "ly": 66.0,
+      "ty": 69.0
+     },
+     {
+      "state": "Delhi",
+      "ly": 74.4,
+      "ty": 77.4
+     },
+     {
+      "state": "Andaman and Nicobar Islands",
+      "ly": 51.8,
+      "ty": 54.5
+     },
+     {
+      "state": "Puducherry",
+      "ly": 0.0,
+      "ty": 0.0
+     },
+     {
+      "state": "Punjab",
+      "ly": 76.1,
+      "ty": 75.0
+     },
+     {
+      "state": "West Bengal",
+      "ly": 77.0,
+      "ty": 75.8
+     },
+     {
+      "state": "Karnataka",
+      "ly": 73.0,
+      "ty": 71.4
+     },
+     {
+      "state": "Gujarat",
+      "ly": 74.0,
+      "ty": 72.1
+     },
+     {
+      "state": "Telangana",
+      "ly": 64.6,
+      "ty": 59.5
+     },
+     {
+      "state": "Tripura",
+      "ly": 22.4,
+      "ty": 12.5
+     },
+     {
+      "state": "Chandigarh",
+      "ly": 43.4,
+      "ty": 33.2
+     },
+     {
+      "state": "Kerala",
+      "ly": 41.9,
+      "ty": 29.8
+     },
+     {
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "ly": 55.2,
+      "ty": 43.0
+     },
+     {
+      "state": "Andhra Pradesh",
+      "ly": 64.9,
+      "ty": 51.1
+     },
+     {
+      "state": "Tamil Nadu",
+      "ly": 88.4,
+      "ty": 73.8
+     }
+    ]
+   }
+  }
+ },
+ "labs": {
+  "dengue": {
+   "n_both_years": 13,
+   "ly": [
+    30.8,
+    32.9,
+    44.8,
+    43.3,
+    43.2,
+    43.3,
+    46.5,
+    41.8,
+    36.9,
+    39.0,
+    39.5,
+    36.2,
+    36.2,
+    38.7,
+    32.1,
+    40.9,
+    49.0,
+    52.0,
+    53.5,
+    47.5,
+    55.6
+   ],
+   "ty": [
+    null,
+    null,
+    24.8,
+    38.6,
+    45.9,
+    35.9,
+    33.1,
+    29.4,
+    31.5,
+    34.2,
+    34.2,
+    34.9,
+    40.1,
+    47.1,
+    53.7,
+    57.4,
+    59.8,
+    70.0,
+    71.9,
+    71.7,
+    75.5
+   ],
+   "sep_oct": {
+    "ly": 49.8,
+    "ty": 69.1,
+    "chg_pct": 38.8
+   },
+   "cities_yoy": [
+    {
+     "city": "ahmedabad",
+     "name": "Ahmedabad",
+     "state": "Gujarat",
+     "ly": 11,
+     "ty": 95,
+     "chg": 84
+    },
+    {
+     "city": "bhopal",
+     "name": "Bhopal",
+     "state": "Madhya Pradesh",
+     "ly": 12,
+     "ty": 81,
+     "chg": 69
+    },
+    {
+     "city": "mumbai",
+     "name": "Mumbai",
+     "state": "Maharashtra",
+     "ly": 39,
+     "ty": 91,
+     "chg": 52
+    },
+    {
+     "city": "bengaluru",
+     "name": "Bengaluru",
+     "state": "Karnataka",
+     "ly": 38,
+     "ty": 87,
+     "chg": 49
+    },
+    {
+     "city": "pune",
+     "name": "Pune",
+     "state": "Maharashtra",
+     "ly": 58,
+     "ty": 100,
+     "chg": 42
+    },
+    {
+     "city": "hyderabad",
+     "name": "Hyderabad",
+     "state": "Telangana",
+     "ly": 60,
+     "ty": 96,
+     "chg": 36
+    },
+    {
+     "city": "ranchi",
+     "name": "Ranchi",
+     "state": "Jharkhand",
+     "ly": 9,
+     "ty": 31,
+     "chg": 22
+    },
+    {
+     "city": "chennai",
+     "name": "Chennai",
+     "state": "Tamil Nadu",
+     "ly": 90,
+     "ty": 100,
+     "chg": 10
+    },
+    {
+     "city": "bhubaneswar",
+     "name": "Bhubaneswar",
+     "state": "Odisha",
+     "ly": 14,
+     "ty": 21,
+     "chg": 7
+    },
+    {
+     "city": "delhi",
+     "name": "Delhi",
+     "state": "Delhi",
+     "ly": 77,
+     "ty": 76,
+     "chg": -1
+    },
+    {
+     "city": "lucknow",
+     "name": "Lucknow",
+     "state": "Uttar Pradesh",
+     "ly": 89,
+     "ty": 69,
+     "chg": -20
+    },
+    {
+     "city": "kolkata",
+     "name": "Kolkata",
+     "state": "West Bengal",
+     "ly": 63,
+     "ty": 26,
+     "chg": -37
+    },
+    {
+     "city": "patna",
+     "name": "Patna",
+     "state": "Bihar",
+     "ly": 87,
+     "ty": 25,
+     "chg": -62
+    }
+   ],
+   "stable_cities": [
+    "bengaluru",
+    "chennai",
+    "delhi",
+    "hyderabad",
+    "kolkata",
+    "lucknow",
+    "mumbai",
+    "panaji",
+    "patna",
+    "pune",
+    "ranchi"
+   ],
+   "stable_weekly_2026": [
+    null,
+    null,
+    24.8,
+    38.6,
+    45.9,
+    37.3,
+    33.6,
+    36.5,
+    42.3,
+    43.4,
+    43.7,
+    41.4,
+    40.9,
+    46.5,
+    52.8,
+    58.9,
+    64.4,
+    72.2,
+    73.2,
+    73.3,
+    75.7,
+    78.8
+   ],
+   "monthly_2026": {
+    "bengaluru": {
+     "6": 45,
+     "7": 48,
+     "8": 41,
+     "9": 54,
+     "10": 100
+    },
+    "chennai": {
+     "6": 43,
+     "7": 68,
+     "8": 78,
+     "9": 99,
+     "10": 100
+    },
+    "delhi": {
+     "6": 10,
+     "7": 7,
+     "8": 14,
+     "9": 50,
+     "10": 84
+    },
+    "hyderabad": {
+     "6": 64,
+     "7": 57,
+     "8": 77,
+     "9": 84,
+     "10": 100
+    },
+    "kolkata": {
+     "6": 18,
+     "7": 20,
+     "8": 17,
+     "9": 32,
+     "10": 28
+    },
+    "lucknow": {
+     "6": 71,
+     "7": 32,
+     "8": 30,
+     "9": 39,
+     "10": 81
+    },
+    "mumbai": {
+     "6": 45,
+     "7": 45,
+     "8": 45,
+     "9": 85,
+     "10": 87
+    },
+    "panaji": {
+     "7": 58,
+     "8": 85,
+     "9": 66,
+     "10": 72
+    },
+    "patna": {
+     "6": 0,
+     "7": 19,
+     "8": 7,
+     "9": 14,
+     "10": 30
+    },
+    "pune": {
+     "6": 40,
+     "7": 57,
+     "8": 64,
+     "9": 86,
+     "10": 100
+    },
+    "ranchi": {
+     "7": 10,
+     "8": 8,
+     "9": 12,
+     "10": 42
+    }
+   }
+  },
+  "malaria": {
+   "n_both_years": 10,
+   "ly": [
+    27.8,
+    26.8,
+    32.6,
+    34.7,
+    32.7,
+    23.2,
+    33.8,
+    34.8,
+    40.6,
+    35.5,
+    31.3,
+    22.5,
+    23.1,
+    38.4,
+    36.1,
+    29.2,
+    30.0,
+    36.1,
+    23.1,
+    37.7,
+    20.0
+   ],
+   "ty": [
+    null,
+    null,
+    30.8,
+    38.1,
+    36.6,
+    39.9,
+    31.3,
+    24.5,
+    20.3,
+    17.6,
+    22.8,
+    31.2,
+    30.9,
+    30.8,
+    28.5,
+    26.1,
+    29.1,
+    27.1,
+    27.9,
+    28.9,
+    28.3
+   ],
+   "sep_oct": {
+    "ly": 29.4,
+    "ty": 32.7,
+    "chg_pct": 11.2
+   },
+   "cities_yoy": [
+    {
+     "city": "kolkata",
+     "name": "Kolkata",
+     "state": "West Bengal",
+     "ly": 59,
+     "ty": 97,
+     "chg": 38
+    },
+    {
+     "city": "bengaluru",
+     "name": "Bengaluru",
+     "state": "Karnataka",
+     "ly": 0,
+     "ty": 17,
+     "chg": 17
+    },
+    {
+     "city": "bhopal",
+     "name": "Bhopal",
+     "state": "Madhya Pradesh",
+     "ly": 0,
+     "ty": 6,
+     "chg": 6
+    },
+    {
+     "city": "mumbai",
+     "name": "Mumbai",
+     "state": "Maharashtra",
+     "ly": 95,
+     "ty": 100,
+     "chg": 5
+    },
+    {
+     "city": "delhi",
+     "name": "Delhi",
+     "state": "Delhi",
+     "ly": 2,
+     "ty": 6,
+     "chg": 4
+    },
+    {
+     "city": "patna",
+     "name": "Patna",
+     "state": "Bihar",
+     "ly": 5,
+     "ty": 5,
+     "chg": 0
+    },
+    {
+     "city": "pune",
+     "name": "Pune",
+     "state": "Maharashtra",
+     "ly": 12,
+     "ty": 10,
+     "chg": -2
+    },
+    {
+     "city": "lucknow",
+     "name": "Lucknow",
+     "state": "Uttar Pradesh",
+     "ly": 10,
+     "ty": 4,
+     "chg": -6
+    },
+    {
+     "city": "ranchi",
+     "name": "Ranchi",
+     "state": "Jharkhand",
+     "ly": 11,
+     "ty": 5,
+     "chg": -6
+    },
+    {
+     "city": "surat",
+     "name": "Surat",
+     "state": "Gujarat",
+     "ly": 100,
+     "ty": 77,
+     "chg": -23
+    }
+   ],
+   "stable_cities": [
+    "bengaluru",
+    "bhubaneswar",
+    "chennai",
+    "delhi",
+    "hyderabad",
+    "katihar",
+    "kolkata",
+    "lucknow",
+    "mumbai",
+    "patna",
+    "pune",
+    "ranchi"
+   ],
+   "stable_weekly_2026": [
+    null,
+    null,
+    23.2,
+    26.4,
+    28.6,
+    31.0,
+    29.2,
+    26.0,
+    17.5,
+    12.6,
+    16.6,
+    17.7,
+    17.5,
+    19.6,
+    20.5,
+    21.8,
+    24.8,
+    22.6,
+    20.9,
+    23.5,
+    22.8,
+    22.9
+   ],
+   "monthly_2026": {
+    "bengaluru": {
+     "6": 0,
+     "7": 0,
+     "8": 1,
+     "9": 3,
+     "10": 26
+    },
+    "bhubaneswar": {
+     "6": 17,
+     "7": 77,
+     "8": 0,
+     "9": 21,
+     "10": 2
+    },
+    "chennai": {
+     "6": 0,
+     "7": 0,
+     "8": 0,
+     "9": 10,
+     "10": 0
+    },
+    "delhi": {
+     "6": 10,
+     "7": 20,
+     "8": 8,
+     "9": 8,
+     "10": 5
+    },
+    "hyderabad": {
+     "6": 9,
+     "7": 0,
+     "8": 0,
+     "9": 0,
+     "10": 0
+    },
+    "katihar": {
+     "6": 0,
+     "7": 0,
+     "8": 0,
+     "9": 0,
+     "10": 18
+    },
+    "kolkata": {
+     "6": 80,
+     "7": 42,
+     "8": 69,
+     "9": 99,
+     "10": 98
+    },
+    "lucknow": {
+     "6": 68,
+     "7": 79,
+     "8": 16,
+     "9": 5,
+     "10": 2
+    },
+    "mumbai": {
+     "6": 75,
+     "7": 64,
+     "8": 83,
+     "9": 100,
+     "10": 100
+    },
+    "patna": {
+     "6": 0,
+     "7": 25,
+     "8": 7,
+     "9": 4,
+     "10": 5
+    },
+    "pune": {
+     "6": 0,
+     "7": 0,
+     "8": 0,
+     "9": 9,
+     "10": 6
+    },
+    "ranchi": {
+     "6": 54,
+     "7": 33,
+     "8": 7,
+     "9": 6,
+     "10": 7
+    }
+   }
+  },
+  "chikungunya": {
+   "n_both_years": 7,
+   "ly": [
+    20.3,
+    19.7,
+    22.6,
+    15.0,
+    13.1,
+    15.6,
+    20.4,
+    18.7,
+    21.0,
+    19.4,
+    14.6,
+    16.7,
+    16.6,
+    37.4,
+    24.6,
+    19.3,
+    23.0,
+    27.9,
+    36.4,
+    32.7,
+    35.6
+   ],
+   "ty": [
+    null,
+    null,
+    32.4,
+    34.1,
+    36.0,
+    19.4,
+    8.5,
+    15.9,
+    7.4,
+    1.4,
+    2.3,
+    5.6,
+    9.6,
+    11.4,
+    9.3,
+    7.3,
+    9.2,
+    12.7,
+    21.7,
+    28.4,
+    18.7
+   ],
+   "sep_oct": {
+    "ly": 29.3,
+    "ty": 18.9,
+    "chg_pct": -35.5
+   },
+   "cities_yoy": [
+    {
+     "city": "pune",
+     "name": "Pune",
+     "state": "Maharashtra",
+     "ly": 0,
+     "ty": 27,
+     "chg": 27
+    },
+    {
+     "city": "bengaluru",
+     "name": "Bengaluru",
+     "state": "Karnataka",
+     "ly": 5,
+     "ty": 30,
+     "chg": 25
+    },
+    {
+     "city": "patna",
+     "name": "Patna",
+     "state": "Bihar",
+     "ly": 10,
+     "ty": 18,
+     "chg": 8
+    },
+    {
+     "city": "lucknow",
+     "name": "Lucknow",
+     "state": "Uttar Pradesh",
+     "ly": 10,
+     "ty": 0,
+     "chg": -10
+    },
+    {
+     "city": "hyderabad",
+     "name": "Hyderabad",
+     "state": "Telangana",
+     "ly": 18,
+     "ty": 4,
+     "chg": -14
+    },
+    {
+     "city": "mumbai",
+     "name": "Mumbai",
+     "state": "Maharashtra",
+     "ly": 98,
+     "ty": 48,
+     "chg": -50
+    },
+    {
+     "city": "delhi",
+     "name": "Delhi",
+     "state": "Delhi",
+     "ly": 64,
+     "ty": 5,
+     "chg": -59
+    }
+   ],
+   "stable_cities": [
+    "bengaluru",
+    "hyderabad",
+    "mumbai"
+   ],
+   "stable_weekly_2026": [
+    null,
+    null,
+    32.4,
+    34.1,
+    36.0,
+    19.4,
+    9.8,
+    8.3,
+    5.7,
+    3.0,
+    0.8,
+    2.7,
+    6.6,
+    12.5,
+    15.9,
+    15.5,
+    18.8,
+    21.7,
+    27.9,
+    30.1,
+    31.2,
+    46.6
+   ],
+   "monthly_2026": {
+    "bengaluru": {
+     "6": 30,
+     "7": 21,
+     "8": 6,
+     "9": 16,
+     "10": 37
+    },
+    "hyderabad": {
+     "7": 0,
+     "8": 2,
+     "9": 4,
+     "10": 3
+    },
+    "mumbai": {
+     "6": 39,
+     "7": 13,
+     "8": 3,
+     "9": 29,
+     "10": 57
+    }
+   }
+  },
+  "typhoid": {
+   "n_both_years": 16,
+   "ly": [
+    52.1,
+    47.8,
+    51.7,
+    52.4,
+    50.6,
+    50.0,
+    50.9,
+    50.2,
+    49.4,
+    50.4,
+    45.8,
+    49.0,
+    53.0,
+    50.7,
+    54.0,
+    55.5,
+    54.6,
+    52.1,
+    56.2,
+    50.0,
+    52.1
+   ],
+   "ty": [
+    null,
+    null,
+    58.4,
+    57.3,
+    58.4,
+    56.9,
+    59.7,
+    57.2,
+    54.9,
+    55.0,
+    54.6,
+    54.5,
+    52.8,
+    51.8,
+    51.1,
+    55.3,
+    57.4,
+    57.3,
+    61.1,
+    60.8,
+    58.2
+   ],
+   "sep_oct": {
+    "ly": 53.6,
+    "ty": 58.3,
+    "chg_pct": 8.8
+   },
+   "cities_yoy": [
+    {
+     "city": "lucknow",
+     "name": "Lucknow",
+     "state": "Uttar Pradesh",
+     "ly": 42,
+     "ty": 77,
+     "chg": 35
+    },
+    {
+     "city": "ranchi",
+     "name": "Ranchi",
+     "state": "Jharkhand",
+     "ly": 75,
+     "ty": 100,
+     "chg": 25
+    },
+    {
+     "city": "kolkata",
+     "name": "Kolkata",
+     "state": "West Bengal",
+     "ly": 38,
+     "ty": 57,
+     "chg": 19
+    },
+    {
+     "city": "katihar",
+     "name": "Katihar",
+     "state": "Bihar",
+     "ly": 7,
+     "ty": 24,
+     "chg": 17
+    },
+    {
+     "city": "dhanbad",
+     "name": "Dhanbad",
+     "state": "Jharkhand",
+     "ly": 59,
+     "ty": 75,
+     "chg": 16
+    },
+    {
+     "city": "bareilly",
+     "name": "Bareilly",
+     "state": "Uttar Pradesh",
+     "ly": 22,
+     "ty": 38,
+     "chg": 16
+    },
+    {
+     "city": "bhubaneswar",
+     "name": "Bhubaneswar",
+     "state": "Odisha",
+     "ly": 14,
+     "ty": 30,
+     "chg": 16
+    },
+    {
+     "city": "hyderabad",
+     "name": "Hyderabad",
+     "state": "Telangana",
+     "ly": 88,
+     "ty": 100,
+     "chg": 12
+    },
+    {
+     "city": "mumbai",
+     "name": "Mumbai",
+     "state": "Maharashtra",
+     "ly": 31,
+     "ty": 41,
+     "chg": 10
+    },
+    {
+     "city": "pune",
+     "name": "Pune",
+     "state": "Maharashtra",
+     "ly": 46,
+     "ty": 55,
+     "chg": 9
+    },
+    {
+     "city": "chennai",
+     "name": "Chennai",
+     "state": "Tamil Nadu",
+     "ly": 87,
+     "ty": 94,
+     "chg": 7
+    },
+    {
+     "city": "bhopal",
+     "name": "Bhopal",
+     "state": "Madhya Pradesh",
+     "ly": 29,
+     "ty": 36,
+     "chg": 7
+    },
+    {
+     "city": "delhi",
+     "name": "Delhi",
+     "state": "Delhi",
+     "ly": 60,
+     "ty": 47,
+     "chg": -13
+    },
+    {
+     "city": "bengaluru",
+     "name": "Bengaluru",
+     "state": "Karnataka",
+     "ly": 70,
+     "ty": 50,
+     "chg": -20
+    },
+    {
+     "city": "patna",
+     "name": "Patna",
+     "state": "Bihar",
+     "ly": 89,
+     "ty": 63,
+     "chg": -26
+    },
+    {
+     "city": "indore",
+     "name": "Indore",
+     "state": "Madhya Pradesh",
+     "ly": 100,
+     "ty": 46,
+     "chg": -54
+    }
+   ],
+   "stable_cities": [
+    "bengaluru",
+    "bhopal",
+    "bhubaneswar",
+    "chennai",
+    "delhi",
+    "dhanbad",
+    "hyderabad",
+    "indore",
+    "katihar",
+    "kolkata",
+    "lucknow",
+    "mumbai",
+    "muzaffarpur",
+    "panaji",
+    "patna",
+    "prayagraj",
+    "pune",
+    "ranchi"
+   ],
+   "stable_weekly_2026": [
+    null,
+    null,
+    55.5,
+    55.5,
+    57.3,
+    57.5,
+    59.7,
+    56.6,
+    54.3,
+    53.9,
+    54.0,
+    52.7,
+    51.0,
+    53.7,
+    56.5,
+    59.8,
+    60.7,
+    60.2,
+    62.7,
+    61.3,
+    59.7,
+    62.1
+   ],
+   "monthly_2026": {
+    "bengaluru": {
+     "6": 61,
+     "7": 54,
+     "8": 47,
+     "9": 54,
+     "10": 49
+    },
+    "bhopal": {
+     "6": 44,
+     "7": 48,
+     "8": 37,
+     "9": 28,
+     "10": 41
+    },
+    "bhubaneswar": {
+     "6": 11,
+     "7": 17,
+     "8": 23,
+     "9": 39,
+     "10": 25
+    },
+    "chennai": {
+     "6": 89,
+     "7": 73,
+     "8": 81,
+     "9": 90,
+     "10": 92
+    },
+    "delhi": {
+     "6": 68,
+     "7": 73,
+     "8": 59,
+     "9": 46,
+     "10": 48
+    },
+    "dhanbad": {
+     "6": 87,
+     "7": 97,
+     "8": 72,
+     "9": 49,
+     "10": 76
+    },
+    "hyderabad": {
+     "6": 100,
+     "7": 87,
+     "8": 92,
+     "9": 100,
+     "10": 100
+    },
+    "indore": {
+     "7": 52,
+     "8": 44,
+     "9": 39,
+     "10": 46
+    },
+    "katihar": {
+     "6": 3,
+     "7": 6,
+     "8": 13,
+     "9": 33,
+     "10": 18
+    },
+    "kolkata": {
+     "6": 43,
+     "7": 47,
+     "8": 46,
+     "9": 54,
+     "10": 59
+    },
+    "lucknow": {
+     "6": 53,
+     "7": 67,
+     "8": 74,
+     "9": 66,
+     "10": 79
+    },
+    "mumbai": {
+     "6": 37,
+     "7": 40,
+     "8": 36,
+     "9": 37,
+     "10": 42
+    },
+    "muzaffarpur": {
+     "6": 51,
+     "7": 61,
+     "8": 64,
+     "9": 71,
+     "10": 57
+    },
+    "panaji": {
+     "6": 29,
+     "7": 35,
+     "8": 17,
+     "9": 47,
+     "10": 43
+    },
+    "patna": {
+     "6": 80,
+     "7": 69,
+     "8": 53,
+     "9": 55,
+     "10": 68
+    },
+    "prayagraj": {
+     "7": 81,
+     "8": 65,
+     "9": 97,
+     "10": 100
+    },
+    "pune": {
+     "6": 38,
+     "7": 54,
+     "8": 52,
+     "9": 48,
+     "10": 59
+    },
+    "ranchi": {
+     "6": 97,
+     "7": 86,
+     "8": 79,
+     "9": 88,
+     "10": 100
+    }
+   }
+  }
+ },
+ "dengue_sequence": {
+  "weather_peak_wk": 9,
+  "search_peak_wk": 16,
+  "labs_peak_wk": 20,
+  "labs_aug": 42.4,
+  "labs_late_oct": 75.9,
+  "labs_mid_jun": 24.8,
+  "n_cities": 11,
+  "aug_to_oct_x": 1.8
+ },
+ "news_spikes": [
+  {
+   "date": "2026-06-19",
+   "disease": "dengue"
+  },
+  {
+   "date": "2026-07-06",
+   "disease": "chikungunya"
+  },
+  {
+   "date": "2026-07-22",
+   "disease": "dengue"
+  },
+  {
+   "date": "2026-07-23",
+   "disease": "dengue"
+  },
+  {
+   "date": "2026-07-26",
+   "disease": "typhoid"
+  },
+  {
+   "date": "2026-09-06",
+   "disease": "malaria"
+  },
+  {
+   "date": "2026-10-07",
+   "disease": "chikungunya"
+  }
+ ],
+ "wave": {
+  "corr_lat_onset": 0.8690000000000001,
+  "bands": [
+   {
+    "label": "South of 15N",
+    "n": 37,
+    "median_onset": "2026-06-07",
+    "mean_days80": 76.8
+   },
+   {
+    "label": "15N to 20N",
+    "n": 38,
+    "median_onset": "2026-06-25",
+    "mean_days80": 75.4
+   },
+   {
+    "label": "20N to 25N",
+    "n": 57,
+    "median_onset": "2026-07-06",
+    "mean_days80": 83.9
+   },
+   {
+    "label": "North of 25N",
+    "n": 77,
+    "median_onset": "2026-07-23",
+    "mean_days80": 62.9
+   }
+  ],
+  "never": [
+   "Bikaner",
+   "Sri Ganganagar",
+   "Srinagar"
+  ],
+  "cities": [
+   {
+    "city": "agartala",
+    "name": "Agartala",
+    "state": "Tripura",
+    "lat": 23.8315,
+    "lon": 91.2868,
+    "onset": "2026-06-14",
+    "days80": 125,
+    "days90": 118,
+    "days": 143
+   },
+   {
+    "city": "agra",
+    "name": "Agra",
+    "state": "Uttar Pradesh",
+    "lat": 27.1767,
+    "lon": 78.0081,
+    "onset": "2026-07-25",
+    "days80": 69,
+    "days90": 51,
+    "days": 143
+   },
+   {
+    "city": "ahmedabad",
+    "name": "Ahmedabad",
+    "state": "Gujarat",
+    "lat": 23.0225,
+    "lon": 72.5714,
+    "onset": "2026-07-09",
+    "days80": 59,
+    "days90": 47,
+    "days": 143
+   },
+   {
+    "city": "ahmednagar",
+    "name": "Ahmednagar",
+    "state": "Maharashtra",
+    "lat": 19.0948,
+    "lon": 74.748,
+    "onset": "2026-07-06",
+    "days80": 44,
+    "days90": 19,
+    "days": 142
+   },
+   {
+    "city": "ajmer",
+    "name": "Ajmer",
+    "state": "Rajasthan",
+    "lat": 26.4499,
+    "lon": 74.6399,
+    "onset": "2026-07-26",
+    "days80": 40,
+    "days90": 6,
+    "days": 143
+   },
+   {
+    "city": "akola",
+    "name": "Akola",
+    "state": "Maharashtra",
+    "lat": 20.7002,
+    "lon": 77.0082,
+    "onset": "2026-07-03",
+    "days80": 50,
+    "days90": 24,
+    "days": 143
+   },
+   {
+    "city": "alappuzha",
+    "name": "Alappuzha",
+    "state": "Kerala",
+    "lat": 9.4981,
+    "lon": 76.3388,
+    "onset": "2026-06-07",
+    "days80": 127,
+    "days90": 122,
+    "days": 142
+   },
+   {
+    "city": "aligarh",
+    "name": "Aligarh",
+    "state": "Uttar Pradesh",
+    "lat": 27.8974,
+    "lon": 78.088,
+    "onset": "2026-07-24",
+    "days80": 71,
+    "days90": 55,
+    "days": 143
+   },
+   {
+    "city": "alwar",
+    "name": "Alwar",
+    "state": "Rajasthan",
+    "lat": 27.553,
+    "lon": 76.6346,
+    "onset": "2026-07-30",
+    "days80": 51,
+    "days90": 37,
+    "days": 143
+   },
+   {
+    "city": "ambala",
+    "name": "Ambala",
+    "state": "Haryana",
+    "lat": 30.3782,
+    "lon": 76.7767,
+    "onset": "2026-08-05",
+    "days80": 50,
+    "days90": 20,
+    "days": 142
+   },
+   {
+    "city": "amravati",
+    "name": "Amravati",
+    "state": "Maharashtra",
+    "lat": 20.9374,
+    "lon": 77.7796,
+    "onset": "2026-07-05",
+    "days80": 48,
+    "days90": 35,
+    "days": 143
+   },
+   {
+    "city": "amritsar",
+    "name": "Amritsar",
+    "state": "Punjab",
+    "lat": 31.634,
+    "lon": 74.8723,
+    "onset": "2026-08-11",
+    "days80": 20,
+    "days90": 0,
+    "days": 143
+   },
+   {
+    "city": "amroha",
+    "name": "Amroha",
+    "state": "Uttar Pradesh",
+    "lat": 28.9023,
+    "lon": 78.4677,
+    "onset": "2026-07-21",
+    "days80": 74,
+    "days90": 61,
+    "days": 142
+   },
+   {
+    "city": "anand",
+    "name": "Anand",
+    "state": "Gujarat",
+    "lat": 22.5645,
+    "lon": 72.9289,
+    "onset": "2026-07-09",
+    "days80": 64,
+    "days90": 41,
+    "days": 142
+   },
+   {
+    "city": "anantapur",
+    "name": "Anantapur",
+    "state": "Andhra Pradesh",
+    "lat": 14.6819,
+    "lon": 77.6006,
+    "onset": "2026-06-07",
+    "days80": 31,
+    "days90": 20,
+    "days": 142
+   },
+   {
+    "city": "arrah",
+    "name": "Arrah",
+    "state": "Bihar",
+    "lat": 25.5541,
+    "lon": 84.6634,
+    "onset": "2026-07-22",
+    "days80": 77,
+    "days90": 58,
+    "days": 142
+   },
+   {
+    "city": "asansol",
+    "name": "Asansol",
+    "state": "West Bengal",
+    "lat": 23.6839,
+    "lon": 86.9523,
+    "onset": "2026-07-07",
+    "days80": 92,
+    "days90": 82,
+    "days": 143
+   },
+   {
+    "city": "aurangabad",
+    "name": "Aurangabad",
+    "state": "Maharashtra",
+    "lat": 19.8762,
+    "lon": 75.3433,
+    "onset": "2026-07-03",
+    "days80": 42,
+    "days90": 29,
+    "days": 143
+   },
+   {
+    "city": "baharampur",
+    "name": "Baharampur",
+    "state": "West Bengal",
+    "lat": 24.1048,
+    "lon": 88.2518,
+    "onset": "2026-06-16",
+    "days80": 110,
+    "days90": 82,
+    "days": 142
+   },
+   {
+    "city": "bardhaman",
+    "name": "Bardhaman",
+    "state": "West Bengal",
+    "lat": 23.2324,
+    "lon": 87.8615,
+    "onset": "2026-06-16",
+    "days80": 113,
+    "days90": 87,
+    "days": 142
+   },
+   {
+    "city": "bareilly",
+    "name": "Bareilly",
+    "state": "Uttar Pradesh",
+    "lat": 28.367,
+    "lon": 79.4304,
+    "onset": "2026-07-22",
+    "days80": 74,
+    "days90": 61,
+    "days": 143
+   },
+   {
+    "city": "bathinda",
+    "name": "Bathinda",
+    "state": "Punjab",
+    "lat": 30.211,
+    "lon": 74.9455,
+    "onset": "2026-08-11",
+    "days80": 8,
+    "days90": 0,
+    "days": 142
+   },
+   {
+    "city": "begusarai",
+    "name": "Begusarai",
+    "state": "Bihar",
+    "lat": 25.4182,
+    "lon": 86.1272,
+    "onset": "2026-07-17",
+    "days80": 82,
+    "days90": 71,
+    "days": 142
+   },
+   {
+    "city": "belagavi",
+    "name": "Belagavi",
+    "state": "Karnataka",
+    "lat": 15.8497,
+    "lon": 74.4977,
+    "onset": "2026-06-06",
+    "days80": 119,
+    "days90": 107,
+    "days": 143
+   },
+   {
+    "city": "bellary",
+    "name": "Bellary",
+    "state": "Karnataka",
+    "lat": 15.1394,
+    "lon": 76.9214,
+    "onset": "2026-06-06",
+    "days80": 25,
+    "days90": 7,
+    "days": 143
+   },
+   {
+    "city": "bengaluru",
+    "name": "Bengaluru",
+    "state": "Karnataka",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "onset": "2026-06-06",
+    "days80": 62,
+    "days90": 33,
+    "days": 143
+   },
+   {
+    "city": "bhagalpur",
+    "name": "Bhagalpur",
+    "state": "Bihar",
+    "lat": 25.2425,
+    "lon": 86.9842,
+    "onset": "2026-07-15",
+    "days80": 83,
+    "days90": 68,
+    "days": 143
+   },
+   {
+    "city": "bharatpur",
+    "name": "Bharatpur",
+    "state": "Rajasthan",
+    "lat": 27.2173,
+    "lon": 77.4895,
+    "onset": "2026-07-26",
+    "days80": 57,
+    "days90": 41,
+    "days": 142
+   },
+   {
+    "city": "bharuch",
+    "name": "Bharuch",
+    "state": "Gujarat",
+    "lat": 21.7051,
+    "lon": 72.9959,
+    "onset": "2026-07-03",
+    "days80": 64,
+    "days90": 50,
+    "days": 142
+   },
+   {
+    "city": "bhilai",
+    "name": "Bhilai",
+    "state": "Chhattisgarh",
+    "lat": 21.1938,
+    "lon": 81.3509,
+    "onset": "2026-07-06",
+    "days80": 94,
+    "days90": 86,
+    "days": 143
+   },
+   {
+    "city": "bhilwara",
+    "name": "Bhilwara",
+    "state": "Rajasthan",
+    "lat": 25.3463,
+    "lon": 74.6364,
+    "onset": "2026-07-25",
+    "days80": 38,
+    "days90": 23,
+    "days": 143
+   },
+   {
+    "city": "bhiwandi",
+    "name": "Bhiwandi",
+    "state": "Maharashtra",
+    "lat": 19.2967,
+    "lon": 73.0631,
+    "onset": "2026-06-25",
+    "days80": 100,
+    "days90": 92,
+    "days": 143
+   },
+   {
+    "city": "bhopal",
+    "name": "Bhopal",
+    "state": "Madhya Pradesh",
+    "lat": 23.2599,
+    "lon": 77.4126,
+    "onset": "2026-07-05",
+    "days80": 84,
+    "days90": 71,
+    "days": 143
+   },
+   {
+    "city": "bhubaneswar",
+    "name": "Bhubaneswar",
+    "state": "Odisha",
+    "lat": 20.2961,
+    "lon": 85.8245,
+    "onset": "2026-07-01",
+    "days80": 110,
+    "days90": 92,
+    "days": 143
+   },
+   {
+    "city": "bihar-sharif",
+    "name": "Bihar Sharif",
+    "state": "Bihar",
+    "lat": 25.2003,
+    "lon": 85.5236,
+    "onset": "2026-07-18",
+    "days80": 82,
+    "days90": 73,
+    "days": 142
+   },
+   {
+    "city": "bikaner",
+    "name": "Bikaner",
+    "state": "Rajasthan",
+    "lat": 28.0229,
+    "lon": 73.3119,
+    "onset": null,
+    "days80": 4,
+    "days90": 0,
+    "days": 143
+   },
+   {
+    "city": "bilaspur",
+    "name": "Bilaspur",
+    "state": "Chhattisgarh",
+    "lat": 22.0797,
+    "lon": 82.1409,
+    "onset": "2026-07-08",
+    "days80": 92,
+    "days90": 83,
+    "days": 143
+   },
+   {
+    "city": "bokaro",
+    "name": "Bokaro",
+    "state": "Jharkhand",
+    "lat": 23.6693,
+    "lon": 86.1511,
+    "onset": "2026-07-09",
+    "days80": 91,
+    "days90": 77,
+    "days": 143
+   },
+   {
+    "city": "brahmapur",
+    "name": "Brahmapur",
+    "state": "Odisha",
+    "lat": 19.315,
+    "lon": 84.7941,
+    "onset": "2026-07-04",
+    "days80": 97,
+    "days90": 93,
+    "days": 143
+   },
+   {
+    "city": "budaun",
+    "name": "Budaun",
+    "state": "Uttar Pradesh",
+    "lat": 28.0362,
+    "lon": 79.1208,
+    "onset": "2026-07-23",
+    "days80": 73,
+    "days90": 57,
+    "days": 142
+   },
+   {
+    "city": "bulandshahr",
+    "name": "Bulandshahr",
+    "state": "Uttar Pradesh",
+    "lat": 28.407,
+    "lon": 77.8498,
+    "onset": "2026-07-22",
+    "days80": 72,
+    "days90": 45,
+    "days": 142
+   },
+   {
+    "city": "chandigarh",
+    "name": "Chandigarh",
+    "state": "Chandigarh",
+    "lat": 30.7333,
+    "lon": 76.7794,
+    "onset": "2026-07-28",
+    "days80": 55,
+    "days90": 23,
+    "days": 143
+   },
+   {
+    "city": "chandrapur",
+    "name": "Chandrapur",
+    "state": "Maharashtra",
+    "lat": 19.9615,
+    "lon": 79.2961,
+    "onset": "2026-07-05",
+    "days80": 80,
+    "days90": 51,
+    "days": 142
+   },
+   {
+    "city": "chennai",
+    "name": "Chennai",
+    "state": "Tamil Nadu",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "onset": "2026-06-07",
+    "days80": 76,
+    "days90": 55,
+    "days": 143
+   },
+   {
+    "city": "chhapra",
+    "name": "Chhapra",
+    "state": "Bihar",
+    "lat": 25.7811,
+    "lon": 84.7475,
+    "onset": "2026-07-21",
+    "days80": 79,
+    "days90": 62,
+    "days": 142
+   },
+   {
+    "city": "coimbatore",
+    "name": "Coimbatore",
+    "state": "Tamil Nadu",
+    "lat": 11.0168,
+    "lon": 76.9558,
+    "onset": "2026-06-06",
+    "days80": 62,
+    "days90": 41,
+    "days": 143
+   },
+   {
+    "city": "cuttack",
+    "name": "Cuttack",
+    "state": "Odisha",
+    "lat": 20.4625,
+    "lon": 85.883,
+    "onset": "2026-07-01",
+    "days80": 110,
+    "days90": 92,
+    "days": 143
+   },
+   {
+    "city": "daman",
+    "name": "Daman",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "lat": 20.3974,
+    "lon": 72.8328,
+    "onset": "2026-06-25",
+    "days80": 94,
+    "days90": 74,
+    "days": 142
+   },
+   {
+    "city": "darbhanga",
+    "name": "Darbhanga",
+    "state": "Bihar",
+    "lat": 26.1542,
+    "lon": 85.8918,
+    "onset": "2026-07-19",
+    "days80": 81,
+    "days90": 76,
+    "days": 143
+   },
+   {
+    "city": "davanagere",
+    "name": "Davanagere",
+    "state": "Karnataka",
+    "lat": 14.4644,
+    "lon": 75.9218,
+    "onset": "2026-06-06",
+    "days80": 53,
+    "days90": 28,
+    "days": 143
+   },
+   {
+    "city": "dehradun",
+    "name": "Dehradun",
+    "state": "Uttarakhand",
+    "lat": 30.3165,
+    "lon": 78.0322,
+    "onset": "2026-07-06",
+    "days80": 77,
+    "days90": 0,
+    "days": 143
+   },
+   {
+    "city": "delhi",
+    "name": "Delhi",
+    "state": "Delhi",
+    "lat": 28.7041,
+    "lon": 77.1025,
+    "onset": "2026-07-27",
+    "days80": 56,
+    "days90": 41,
+    "days": 143
+   },
+   {
+    "city": "deoghar",
+    "name": "Deoghar",
+    "state": "Jharkhand",
+    "lat": 24.4823,
+    "lon": 86.6965,
+    "onset": "2026-07-12",
+    "days80": 87,
+    "days90": 80,
+    "days": 142
+   },
+   {
+    "city": "dewas",
+    "name": "Dewas",
+    "state": "Madhya Pradesh",
+    "lat": 22.9676,
+    "lon": 76.0534,
+    "onset": "2026-07-01",
+    "days80": 79,
+    "days90": 60,
+    "days": 142
+   },
+   {
+    "city": "dhanbad",
+    "name": "Dhanbad",
+    "state": "Jharkhand",
+    "lat": 23.7957,
+    "lon": 86.4304,
+    "onset": "2026-07-11",
+    "days80": 89,
+    "days90": 75,
+    "days": 143
+   },
+   {
+    "city": "dhule",
+    "name": "Dhule",
+    "state": "Maharashtra",
+    "lat": 20.9042,
+    "lon": 74.7749,
+    "onset": "2026-07-07",
+    "days80": 24,
+    "days90": 12,
+    "days": 143
+   },
+   {
+    "city": "dibrugarh",
+    "name": "Dibrugarh",
+    "state": "Assam",
+    "lat": 27.4728,
+    "lon": 94.912,
+    "onset": "2026-06-07",
+    "days80": 127,
+    "days90": 122,
+    "days": 142
+   },
+   {
+    "city": "dindigul",
+    "name": "Dindigul",
+    "state": "Tamil Nadu",
+    "lat": 10.3624,
+    "lon": 77.9695,
+    "onset": "2026-06-07",
+    "days80": 61,
+    "days90": 35,
+    "days": 142
+   },
+   {
+    "city": "durgapur",
+    "name": "Durgapur",
+    "state": "West Bengal",
+    "lat": 23.5204,
+    "lon": 87.3119,
+    "onset": "2026-06-18",
+    "days80": 111,
+    "days90": 85,
+    "days": 143
+   },
+   {
+    "city": "eluru",
+    "name": "Eluru",
+    "state": "Andhra Pradesh",
+    "lat": 16.7107,
+    "lon": 81.0952,
+    "onset": "2026-06-11",
+    "days80": 91,
+    "days90": 61,
+    "days": 142
+   },
+   {
+    "city": "erode",
+    "name": "Erode",
+    "state": "Tamil Nadu",
+    "lat": 11.341,
+    "lon": 77.7172,
+    "onset": "2026-06-06",
+    "days80": 30,
+    "days90": 24,
+    "days": 143
+   },
+   {
+    "city": "etawah",
+    "name": "Etawah",
+    "state": "Uttar Pradesh",
+    "lat": 26.7855,
+    "lon": 79.015,
+    "onset": "2026-07-25",
+    "days80": 75,
+    "days90": 54,
+    "days": 142
+   },
+   {
+    "city": "faridabad",
+    "name": "Faridabad",
+    "state": "Haryana",
+    "lat": 28.4089,
+    "lon": 77.3178,
+    "onset": "2026-07-29",
+    "days80": 55,
+    "days90": 43,
+    "days": 143
+   },
+   {
+    "city": "fatehpur",
+    "name": "Fatehpur",
+    "state": "Uttar Pradesh",
+    "lat": 25.9304,
+    "lon": 80.8138,
+    "onset": "2026-07-23",
+    "days80": 76,
+    "days90": 57,
+    "days": 142
+   },
+   {
+    "city": "firozabad",
+    "name": "Firozabad",
+    "state": "Uttar Pradesh",
+    "lat": 27.1591,
+    "lon": 78.3958,
+    "onset": "2026-07-25",
+    "days80": 69,
+    "days90": 51,
+    "days": 143
+   },
+   {
+    "city": "gandhidham",
+    "name": "Gandhidham",
+    "state": "Gujarat",
+    "lat": 23.0753,
+    "lon": 70.1337,
+    "onset": "2026-07-26",
+    "days80": 32,
+    "days90": 28,
+    "days": 142
+   },
+   {
+    "city": "gandhinagar",
+    "name": "Gandhinagar",
+    "state": "Gujarat",
+    "lat": 23.2156,
+    "lon": 72.6369,
+    "onset": "2026-07-09",
+    "days80": 59,
+    "days90": 47,
+    "days": 142
+   },
+   {
+    "city": "gaya",
+    "name": "Gaya",
+    "state": "Bihar",
+    "lat": 24.7969,
+    "lon": 85.0002,
+    "onset": "2026-07-20",
+    "days80": 80,
+    "days90": 65,
+    "days": 143
+   },
+   {
+    "city": "ghaziabad",
+    "name": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "lat": 28.6692,
+    "lon": 77.4538,
+    "onset": "2026-07-26",
+    "days80": 61,
+    "days90": 44,
+    "days": 143
+   },
+   {
+    "city": "gorakhpur",
+    "name": "Gorakhpur",
+    "state": "Uttar Pradesh",
+    "lat": 26.7606,
+    "lon": 83.3732,
+    "onset": "2026-07-22",
+    "days80": 78,
+    "days90": 67,
+    "days": 143
+   },
+   {
+    "city": "gulbarga",
+    "name": "Gulbarga",
+    "state": "Karnataka",
+    "lat": 17.3297,
+    "lon": 76.8343,
+    "onset": "2026-07-22",
+    "days80": 44,
+    "days90": 20,
+    "days": 143
+   },
+   {
+    "city": "guntur",
+    "name": "Guntur",
+    "state": "Andhra Pradesh",
+    "lat": 16.3067,
+    "lon": 80.4365,
+    "onset": "2026-06-19",
+    "days80": 65,
+    "days90": 40,
+    "days": 143
+   },
+   {
+    "city": "gurugram",
+    "name": "Gurugram",
+    "state": "Haryana",
+    "lat": 28.4595,
+    "lon": 77.0266,
+    "onset": "2026-07-29",
+    "days80": 54,
+    "days90": 41,
+    "days": 143
+   },
+   {
+    "city": "guwahati",
+    "name": "Guwahati",
+    "state": "Assam",
+    "lat": 26.1445,
+    "lon": 91.7362,
+    "onset": "2026-06-06",
+    "days80": 103,
+    "days90": 60,
+    "days": 143
+   },
+   {
+    "city": "gwalior",
+    "name": "Gwalior",
+    "state": "Madhya Pradesh",
+    "lat": 26.2183,
+    "lon": 78.1828,
+    "onset": "2026-07-25",
+    "days80": 64,
+    "days90": 46,
+    "days": 143
+   },
+   {
+    "city": "haldia",
+    "name": "Haldia",
+    "state": "West Bengal",
+    "lat": 22.0667,
+    "lon": 88.0698,
+    "onset": "2026-06-16",
+    "days80": 122,
+    "days90": 113,
+    "days": 142
+   },
+   {
+    "city": "haldwani",
+    "name": "Haldwani",
+    "state": "Uttarakhand",
+    "lat": 29.2183,
+    "lon": 79.513,
+    "onset": "2026-07-17",
+    "days80": 84,
+    "days90": 73,
+    "days": 142
+   },
+   {
+    "city": "hanumangarh",
+    "name": "Hanumangarh",
+    "state": "Rajasthan",
+    "lat": 29.5816,
+    "lon": 74.3294,
+    "onset": "2026-08-12",
+    "days80": 7,
+    "days90": 0,
+    "days": 142
+   },
+   {
+    "city": "hapur",
+    "name": "Hapur",
+    "state": "Uttar Pradesh",
+    "lat": 28.7306,
+    "lon": 77.7759,
+    "onset": "2026-07-24",
+    "days80": 71,
+    "days90": 49,
+    "days": 142
+   },
+   {
+    "city": "hardoi",
+    "name": "Hardoi",
+    "state": "Uttar Pradesh",
+    "lat": 27.3984,
+    "lon": 80.1318,
+    "onset": "2026-07-23",
+    "days80": 77,
+    "days90": 63,
+    "days": 142
+   },
+   {
+    "city": "haridwar",
+    "name": "Haridwar",
+    "state": "Uttarakhand",
+    "lat": 29.9457,
+    "lon": 78.1642,
+    "onset": "2026-07-14",
+    "days80": 80,
+    "days90": 56,
+    "days": 142
+   },
+   {
+    "city": "hassan",
+    "name": "Hassan",
+    "state": "Karnataka",
+    "lat": 13.0072,
+    "lon": 76.0962,
+    "onset": "2026-06-07",
+    "days80": 29,
+    "days90": 8,
+    "days": 142
+   },
+   {
+    "city": "hazaribagh",
+    "name": "Hazaribagh",
+    "state": "Jharkhand",
+    "lat": 23.9925,
+    "lon": 85.3637,
+    "onset": "2026-07-11",
+    "days80": 90,
+    "days90": 80,
+    "days": 142
+   },
+   {
+    "city": "hisar",
+    "name": "Hisar",
+    "state": "Haryana",
+    "lat": 29.1492,
+    "lon": 75.7217,
+    "onset": "2026-08-07",
+    "days80": 19,
+    "days90": 9,
+    "days": 142
+   },
+   {
+    "city": "hosur",
+    "name": "Hosur",
+    "state": "Tamil Nadu",
+    "lat": 12.7409,
+    "lon": 77.8253,
+    "onset": "2026-06-07",
+    "days80": 64,
+    "days90": 47,
+    "days": 142
+   },
+   {
+    "city": "howrah",
+    "name": "Howrah",
+    "state": "West Bengal",
+    "lat": 22.5958,
+    "lon": 88.2636,
+    "onset": "2026-06-16",
+    "days80": 125,
+    "days90": 97,
+    "days": 143
+   },
+   {
+    "city": "hubballi",
+    "name": "Hubballi",
+    "state": "Karnataka",
+    "lat": 15.3647,
+    "lon": 75.124,
+    "onset": "2026-06-06",
+    "days80": 84,
+    "days90": 36,
+    "days": 143
+   },
+   {
+    "city": "hyderabad",
+    "name": "Hyderabad",
+    "state": "Telangana",
+    "lat": 17.385,
+    "lon": 78.4867,
+    "onset": "2026-07-22",
+    "days80": 66,
+    "days90": 34,
+    "days": 143
+   },
+   {
+    "city": "indore",
+    "name": "Indore",
+    "state": "Madhya Pradesh",
+    "lat": 22.7196,
+    "lon": 75.8577,
+    "onset": "2026-06-28",
+    "days80": 76,
+    "days90": 53,
+    "days": 143
+   },
+   {
+    "city": "jabalpur",
+    "name": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "lat": 23.1815,
+    "lon": 79.9864,
+    "onset": "2026-07-07",
+    "days80": 92,
+    "days90": 82,
+    "days": 143
+   },
+   {
+    "city": "jaipur",
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "lat": 26.9124,
+    "lon": 75.7873,
+    "onset": "2026-07-31",
+    "days80": 60,
+    "days90": 47,
+    "days": 143
+   },
+   {
+    "city": "jalandhar",
+    "name": "Jalandhar",
+    "state": "Punjab",
+    "lat": 31.326,
+    "lon": 75.5762,
+    "onset": "2026-08-07",
+    "days80": 27,
+    "days90": 0,
+    "days": 143
+   },
+   {
+    "city": "jalgaon",
+    "name": "Jalgaon",
+    "state": "Maharashtra",
+    "lat": 21.0077,
+    "lon": 75.5626,
+    "onset": "2026-06-29",
+    "days80": 70,
+    "days90": 48,
+    "days": 142
+   },
+   {
+    "city": "jammu",
+    "name": "Jammu",
+    "state": "Jammu and Kashmir",
+    "lat": 32.7266,
+    "lon": 74.857,
+    "onset": "2026-07-30",
+    "days80": 60,
+    "days90": 1,
+    "days": 143
+   },
+   {
+    "city": "jamnagar",
+    "name": "Jamnagar",
+    "state": "Gujarat",
+    "lat": 22.4707,
+    "lon": 70.0577,
+    "onset": "2026-07-06",
+    "days80": 49,
+    "days90": 43,
+    "days": 143
+   },
+   {
+    "city": "jamshedpur",
+    "name": "Jamshedpur",
+    "state": "Jharkhand",
+    "lat": 22.8046,
+    "lon": 86.2029,
+    "onset": "2026-07-06",
+    "days80": 107,
+    "days90": 94,
+    "days": 143
+   },
+   {
+    "city": "jhansi",
+    "name": "Jhansi",
+    "state": "Uttar Pradesh",
+    "lat": 25.4484,
+    "lon": 78.5685,
+    "onset": "2026-07-22",
+    "days80": 76,
+    "days90": 55,
+    "days": 143
+   },
+   {
+    "city": "jodhpur",
+    "name": "Jodhpur",
+    "state": "Rajasthan",
+    "lat": 26.2389,
+    "lon": 73.0243,
+    "onset": "2026-07-30",
+    "days80": 19,
+    "days90": 0,
+    "days": 143
+   },
+   {
+    "city": "junagadh",
+    "name": "Junagadh",
+    "state": "Gujarat",
+    "lat": 21.5222,
+    "lon": 70.4579,
+    "onset": "2026-07-03",
+    "days80": 53,
+    "days90": 38,
+    "days": 142
+   },
+   {
+    "city": "kadapa",
+    "name": "Kadapa",
+    "state": "Andhra Pradesh",
+    "lat": 14.4673,
+    "lon": 78.8242,
+    "onset": "2026-06-07",
+    "days80": 36,
+    "days90": 14,
+    "days": 142
+   },
+   {
+    "city": "kakinada",
+    "name": "Kakinada",
+    "state": "Andhra Pradesh",
+    "lat": 16.9891,
+    "lon": 82.2475,
+    "onset": "2026-06-09",
+    "days80": 102,
+    "days90": 66,
+    "days": 143
+   },
+   {
+    "city": "kanchipuram",
+    "name": "Kanchipuram",
+    "state": "Tamil Nadu",
+    "lat": 12.8342,
+    "lon": 79.7036,
+    "onset": "2026-06-07",
+    "days80": 76,
+    "days90": 44,
+    "days": 142
+   },
+   {
+    "city": "kannur",
+    "name": "Kannur",
+    "state": "Kerala",
+    "lat": 11.8745,
+    "lon": 75.3704,
+    "onset": "2026-06-07",
+    "days80": 125,
+    "days90": 119,
+    "days": 142
+   },
+   {
+    "city": "kanpur",
+    "name": "Kanpur",
+    "state": "Uttar Pradesh",
+    "lat": 26.4499,
+    "lon": 80.3319,
+    "onset": "2026-07-23",
+    "days80": 77,
+    "days90": 57,
+    "days": 143
+   },
+   {
+    "city": "karimnagar",
+    "name": "Karimnagar",
+    "state": "Telangana",
+    "lat": 18.4386,
+    "lon": 79.1288,
+    "onset": "2026-07-02",
+    "days80": 87,
+    "days90": 59,
+    "days": 142
+   },
+   {
+    "city": "karnal",
+    "name": "Karnal",
+    "state": "Haryana",
+    "lat": 29.6857,
+    "lon": 76.9905,
+    "onset": "2026-08-09",
+    "days80": 48,
+    "days90": 19,
+    "days": 142
+   },
+   {
+    "city": "katihar",
+    "name": "Katihar",
+    "state": "Bihar",
+    "lat": 25.5391,
+    "lon": 87.5747,
+    "onset": "2026-07-12",
+    "days80": 86,
+    "days90": 72,
+    "days": 142
+   },
+   {
+    "city": "katni",
+    "name": "Katni",
+    "state": "Madhya Pradesh",
+    "lat": 23.8338,
+    "lon": 80.4001,
+    "onset": "2026-07-11",
+    "days80": 88,
+    "days90": 76,
+    "days": 142
+   },
+   {
+    "city": "khammam",
+    "name": "Khammam",
+    "state": "Telangana",
+    "lat": 17.2473,
+    "lon": 80.1514,
+    "onset": "2026-06-30",
+    "days80": 89,
+    "days90": 56,
+    "days": 142
+   },
+   {
+    "city": "khandwa",
+    "name": "Khandwa",
+    "state": "Madhya Pradesh",
+    "lat": 21.8257,
+    "lon": 76.3522,
+    "onset": "2026-07-03",
+    "days80": 73,
+    "days90": 49,
+    "days": 142
+   },
+   {
+    "city": "kharagpur",
+    "name": "Kharagpur",
+    "state": "West Bengal",
+    "lat": 22.346,
+    "lon": 87.232,
+    "onset": "2026-06-20",
+    "days80": 116,
+    "days90": 91,
+    "days": 142
+   },
+   {
+    "city": "kochi",
+    "name": "Kochi",
+    "state": "Kerala",
+    "lat": 9.9312,
+    "lon": 76.2673,
+    "onset": "2026-06-06",
+    "days80": 129,
+    "days90": 127,
+    "days": 143
+   },
+   {
+    "city": "kolhapur",
+    "name": "Kolhapur",
+    "state": "Maharashtra",
+    "lat": 16.705,
+    "lon": 74.2433,
+    "onset": "2026-06-06",
+    "days80": 97,
+    "days90": 77,
+    "days": 143
+   },
+   {
+    "city": "kolkata",
+    "name": "Kolkata",
+    "state": "West Bengal",
+    "lat": 22.5726,
+    "lon": 88.3639,
+    "onset": "2026-06-16",
+    "days80": 125,
+    "days90": 97,
+    "days": 143
+   },
+   {
+    "city": "kollam",
+    "name": "Kollam",
+    "state": "Kerala",
+    "lat": 8.8932,
+    "lon": 76.6141,
+    "onset": "2026-06-06",
+    "days80": 124,
+    "days90": 116,
+    "days": 143
+   },
+   {
+    "city": "korba",
+    "name": "Korba",
+    "state": "Chhattisgarh",
+    "lat": 22.3595,
+    "lon": 82.7501,
+    "onset": "2026-07-08",
+    "days80": 92,
+    "days90": 83,
+    "days": 143
+   },
+   {
+    "city": "kota",
+    "name": "Kota",
+    "state": "Rajasthan",
+    "lat": 25.2138,
+    "lon": 75.8648,
+    "onset": "2026-07-23",
+    "days80": 64,
+    "days90": 48,
+    "days": 143
+   },
+   {
+    "city": "kottayam",
+    "name": "Kottayam",
+    "state": "Kerala",
+    "lat": 9.5916,
+    "lon": 76.5222,
+    "onset": "2026-06-07",
+    "days80": 130,
+    "days90": 127,
+    "days": 142
+   },
+   {
+    "city": "kozhikode",
+    "name": "Kozhikode",
+    "state": "Kerala",
+    "lat": 11.2588,
+    "lon": 75.7804,
+    "onset": "2026-06-06",
+    "days80": 130,
+    "days90": 120,
+    "days": 143
+   },
+   {
+    "city": "kurnool",
+    "name": "Kurnool",
+    "state": "Andhra Pradesh",
+    "lat": 15.8281,
+    "lon": 78.0373,
+    "onset": "2026-06-11",
+    "days80": 35,
+    "days90": 7,
+    "days": 143
+   },
+   {
+    "city": "latur",
+    "name": "Latur",
+    "state": "Maharashtra",
+    "lat": 18.4088,
+    "lon": 76.5604,
+    "onset": "2026-07-03",
+    "days80": 43,
+    "days90": 25,
+    "days": 143
+   },
+   {
+    "city": "lucknow",
+    "name": "Lucknow",
+    "state": "Uttar Pradesh",
+    "lat": 26.8467,
+    "lon": 80.9462,
+    "onset": "2026-07-23",
+    "days80": 77,
+    "days90": 58,
+    "days": 143
+   },
+   {
+    "city": "ludhiana",
+    "name": "Ludhiana",
+    "state": "Punjab",
+    "lat": 30.901,
+    "lon": 75.8573,
+    "onset": "2026-08-07",
+    "days80": 26,
+    "days90": 0,
+    "days": 143
+   },
+   {
+    "city": "madurai",
+    "name": "Madurai",
+    "state": "Tamil Nadu",
+    "lat": 9.9252,
+    "lon": 78.1198,
+    "onset": "2026-06-06",
+    "days80": 46,
+    "days90": 20,
+    "days": 143
+   },
+   {
+    "city": "malda",
+    "name": "Malda",
+    "state": "West Bengal",
+    "lat": 25.0119,
+    "lon": 88.1433,
+    "onset": "2026-07-06",
+    "days80": 96,
+    "days90": 79,
+    "days": 142
+   },
+   {
+    "city": "mangaluru",
+    "name": "Mangaluru",
+    "state": "Karnataka",
+    "lat": 12.9141,
+    "lon": 74.856,
+    "onset": "2026-06-06",
+    "days80": 137,
+    "days90": 132,
+    "days": 143
+   },
+   {
+    "city": "mathura",
+    "name": "Mathura",
+    "state": "Uttar Pradesh",
+    "lat": 27.4924,
+    "lon": 77.6737,
+    "onset": "2026-07-26",
+    "days80": 60,
+    "days90": 41,
+    "days": 143
+   },
+   {
+    "city": "meerut",
+    "name": "Meerut",
+    "state": "Uttar Pradesh",
+    "lat": 28.9845,
+    "lon": 77.7064,
+    "onset": "2026-07-22",
+    "days80": 73,
+    "days90": 49,
+    "days": 143
+   },
+   {
+    "city": "mirzapur",
+    "name": "Mirzapur",
+    "state": "Uttar Pradesh",
+    "lat": 25.1337,
+    "lon": 82.5645,
+    "onset": "2026-07-19",
+    "days80": 81,
+    "days90": 72,
+    "days": 142
+   },
+   {
+    "city": "mohali",
+    "name": "Mohali",
+    "state": "Punjab",
+    "lat": 30.7046,
+    "lon": 76.7179,
+    "onset": "2026-07-28",
+    "days80": 55,
+    "days90": 23,
+    "days": 142
+   },
+   {
+    "city": "moradabad",
+    "name": "Moradabad",
+    "state": "Uttar Pradesh",
+    "lat": 28.8386,
+    "lon": 78.7733,
+    "onset": "2026-07-21",
+    "days80": 74,
+    "days90": 62,
+    "days": 143
+   },
+   {
+    "city": "mumbai",
+    "name": "Mumbai",
+    "state": "Maharashtra",
+    "lat": 19.076,
+    "lon": 72.8777,
+    "onset": "2026-06-25",
+    "days80": 99,
+    "days90": 88,
+    "days": 142
+   },
+   {
+    "city": "muzaffarnagar",
+    "name": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "lat": 29.4727,
+    "lon": 77.7085,
+    "onset": "2026-07-23",
+    "days80": 76,
+    "days90": 54,
+    "days": 143
+   },
+   {
+    "city": "muzaffarpur",
+    "name": "Muzaffarpur",
+    "state": "Bihar",
+    "lat": 26.1209,
+    "lon": 85.3647,
+    "onset": "2026-07-19",
+    "days80": 90,
+    "days90": 71,
+    "days": 143
+   },
+   {
+    "city": "mysuru",
+    "name": "Mysuru",
+    "state": "Karnataka",
+    "lat": 12.2958,
+    "lon": 76.6394,
+    "onset": "2026-06-06",
+    "days80": 33,
+    "days90": 13,
+    "days": 143
+   },
+   {
+    "city": "nadiad",
+    "name": "Nadiad",
+    "state": "Gujarat",
+    "lat": 22.6939,
+    "lon": 72.8615,
+    "onset": "2026-07-09",
+    "days80": 64,
+    "days90": 41,
+    "days": 142
+   },
+   {
+    "city": "nagercoil",
+    "name": "Nagercoil",
+    "state": "Tamil Nadu",
+    "lat": 8.1833,
+    "lon": 77.4119,
+    "onset": "2026-06-07",
+    "days80": 66,
+    "days90": 56,
+    "days": 142
+   },
+   {
+    "city": "nagpur",
+    "name": "Nagpur",
+    "state": "Maharashtra",
+    "lat": 21.1458,
+    "lon": 79.0882,
+    "onset": "2026-07-06",
+    "days80": 86,
+    "days90": 54,
+    "days": 143
+   },
+   {
+    "city": "nanded",
+    "name": "Nanded",
+    "state": "Maharashtra",
+    "lat": 19.1383,
+    "lon": 77.321,
+    "onset": "2026-07-01",
+    "days80": 61,
+    "days90": 40,
+    "days": 143
+   },
+   {
+    "city": "nashik",
+    "name": "Nashik",
+    "state": "Maharashtra",
+    "lat": 19.9975,
+    "lon": 73.7898,
+    "onset": "2026-06-25",
+    "days80": 98,
+    "days90": 79,
+    "days": 143
+   },
+   {
+    "city": "navsari",
+    "name": "Navsari",
+    "state": "Gujarat",
+    "lat": 20.9467,
+    "lon": 72.952,
+    "onset": "2026-06-25",
+    "days80": 85,
+    "days90": 71,
+    "days": 142
+   },
+   {
+    "city": "nellore",
+    "name": "Nellore",
+    "state": "Andhra Pradesh",
+    "lat": 14.4426,
+    "lon": 79.9865,
+    "onset": "2026-06-06",
+    "days80": 52,
+    "days90": 22,
+    "days": 143
+   },
+   {
+    "city": "nizamabad",
+    "name": "Nizamabad",
+    "state": "Telangana",
+    "lat": 18.6725,
+    "lon": 78.0941,
+    "onset": "2026-07-01",
+    "days80": 77,
+    "days90": 51,
+    "days": 143
+   },
+   {
+    "city": "noida",
+    "name": "Noida",
+    "state": "Uttar Pradesh",
+    "lat": 28.5355,
+    "lon": 77.391,
+    "onset": "2026-07-26",
+    "days80": 61,
+    "days90": 44,
+    "days": 143
+   },
+   {
+    "city": "ongole",
+    "name": "Ongole",
+    "state": "Andhra Pradesh",
+    "lat": 15.5057,
+    "lon": 80.0499,
+    "onset": "2026-06-07",
+    "days80": 59,
+    "days90": 16,
+    "days": 142
+   },
+   {
+    "city": "palakkad",
+    "name": "Palakkad",
+    "state": "Kerala",
+    "lat": 10.7867,
+    "lon": 76.6548,
+    "onset": "2026-06-07",
+    "days80": 120,
+    "days90": 111,
+    "days": 142
+   },
+   {
+    "city": "pali",
+    "name": "Pali",
+    "state": "Rajasthan",
+    "lat": 25.7711,
+    "lon": 73.3234,
+    "onset": "2026-07-30",
+    "days80": 16,
+    "days90": 0,
+    "days": 142
+   },
+   {
+    "city": "panaji",
+    "name": "Panaji",
+    "state": "Goa",
+    "lat": 15.4909,
+    "lon": 73.8278,
+    "onset": "2026-06-07",
+    "days80": 124,
+    "days90": 113,
+    "days": 142
+   },
+   {
+    "city": "panipat",
+    "name": "Panipat",
+    "state": "Haryana",
+    "lat": 29.3909,
+    "lon": 76.9635,
+    "onset": "2026-07-27",
+    "days80": 56,
+    "days90": 24,
+    "days": 143
+   },
+   {
+    "city": "parbhani",
+    "name": "Parbhani",
+    "state": "Maharashtra",
+    "lat": 19.2704,
+    "lon": 76.76,
+    "onset": "2026-07-02",
+    "days80": 53,
+    "days90": 36,
+    "days": 142
+   },
+   {
+    "city": "patiala",
+    "name": "Patiala",
+    "state": "Punjab",
+    "lat": 30.3398,
+    "lon": 76.3869,
+    "onset": "2026-08-05",
+    "days80": 27,
+    "days90": 16,
+    "days": 143
+   },
+   {
+    "city": "patna",
+    "name": "Patna",
+    "state": "Bihar",
+    "lat": 25.5941,
+    "lon": 85.1376,
+    "onset": "2026-07-21",
+    "days80": 79,
+    "days90": 63,
+    "days": 143
+   },
+   {
+    "city": "port-blair",
+    "name": "Port Blair",
+    "state": "Andaman and Nicobar Islands",
+    "lat": 11.6234,
+    "lon": 92.7265,
+    "onset": "2026-06-07",
+    "days80": 142,
+    "days90": 140,
+    "days": 142
+   },
+   {
+    "city": "prayagraj",
+    "name": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "lat": 25.4358,
+    "lon": 81.8463,
+    "onset": "2026-07-22",
+    "days80": 77,
+    "days90": 66,
+    "days": 143
+   },
+   {
+    "city": "puducherry",
+    "name": "Puducherry",
+    "state": "Puducherry",
+    "lat": 11.9416,
+    "lon": 79.8083,
+    "onset": "2026-06-07",
+    "days80": 63,
+    "days90": 46,
+    "days": 142
+   },
+   {
+    "city": "pune",
+    "name": "Pune",
+    "state": "Maharashtra",
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "onset": "2026-06-25",
+    "days80": 101,
+    "days90": 65,
+    "days": 143
+   },
+   {
+    "city": "puri",
+    "name": "Puri",
+    "state": "Odisha",
+    "lat": 19.8135,
+    "lon": 85.8312,
+    "onset": "2026-06-21",
+    "days80": 124,
+    "days90": 110,
+    "days": 142
+   },
+   {
+    "city": "purnia",
+    "name": "Purnia",
+    "state": "Bihar",
+    "lat": 25.7771,
+    "lon": 87.4753,
+    "onset": "2026-07-11",
+    "days80": 86,
+    "days90": 71,
+    "days": 142
+   },
+   {
+    "city": "raebareli",
+    "name": "Raebareli",
+    "state": "Uttar Pradesh",
+    "lat": 26.2309,
+    "lon": 81.2337,
+    "onset": "2026-07-23",
+    "days80": 74,
+    "days90": 53,
+    "days": 142
+   },
+   {
+    "city": "raichur",
+    "name": "Raichur",
+    "state": "Karnataka",
+    "lat": 16.2076,
+    "lon": 77.3463,
+    "onset": "2026-07-21",
+    "days80": 26,
+    "days90": 12,
+    "days": 142
+   },
+   {
+    "city": "raigarh",
+    "name": "Raigarh",
+    "state": "Chhattisgarh",
+    "lat": 21.8974,
+    "lon": 83.395,
+    "onset": "2026-07-08",
+    "days80": 93,
+    "days90": 84,
+    "days": 142
+   },
+   {
+    "city": "raipur",
+    "name": "Raipur",
+    "state": "Chhattisgarh",
+    "lat": 21.2514,
+    "lon": 81.6296,
+    "onset": "2026-07-07",
+    "days80": 93,
+    "days90": 84,
+    "days": 143
+   },
+   {
+    "city": "rajahmundry",
+    "name": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "lat": 17.0005,
+    "lon": 81.804,
+    "onset": "2026-06-21",
+    "days80": 93,
+    "days90": 63,
+    "days": 142
+   },
+   {
+    "city": "rajkot",
+    "name": "Rajkot",
+    "state": "Gujarat",
+    "lat": 22.3039,
+    "lon": 70.8022,
+    "onset": "2026-07-06",
+    "days80": 50,
+    "days90": 34,
+    "days": 143
+   },
+   {
+    "city": "ramagundam",
+    "name": "Ramagundam",
+    "state": "Telangana",
+    "lat": 18.76,
+    "lon": 79.474,
+    "onset": "2026-07-02",
+    "days80": 85,
+    "days90": 61,
+    "days": 142
+   },
+   {
+    "city": "rampur",
+    "name": "Rampur",
+    "state": "Uttar Pradesh",
+    "lat": 28.7983,
+    "lon": 79.025,
+    "onset": "2026-07-21",
+    "days80": 76,
+    "days90": 62,
+    "days": 142
+   },
+   {
+    "city": "ranchi",
+    "name": "Ranchi",
+    "state": "Jharkhand",
+    "lat": 23.3441,
+    "lon": 85.3096,
+    "onset": "2026-07-07",
+    "days80": 95,
+    "days90": 83,
+    "days": 143
+   },
+   {
+    "city": "ratlam",
+    "name": "Ratlam",
+    "state": "Madhya Pradesh",
+    "lat": 23.3315,
+    "lon": 75.0367,
+    "onset": "2026-06-28",
+    "days80": 79,
+    "days90": 46,
+    "days": 142
+   },
+   {
+    "city": "rewa",
+    "name": "Rewa",
+    "state": "Madhya Pradesh",
+    "lat": 24.5362,
+    "lon": 81.3037,
+    "onset": "2026-07-14",
+    "days80": 85,
+    "days90": 72,
+    "days": 142
+   },
+   {
+    "city": "rohtak",
+    "name": "Rohtak",
+    "state": "Haryana",
+    "lat": 28.8955,
+    "lon": 76.6066,
+    "onset": "2026-07-29",
+    "days80": 53,
+    "days90": 31,
+    "days": 143
+   },
+   {
+    "city": "rourkela",
+    "name": "Rourkela",
+    "state": "Odisha",
+    "lat": 22.2604,
+    "lon": 84.8536,
+    "onset": "2026-07-05",
+    "days80": 95,
+    "days90": 77,
+    "days": 143
+   },
+   {
+    "city": "sagar",
+    "name": "Sagar",
+    "state": "Madhya Pradesh",
+    "lat": 23.8388,
+    "lon": 78.7378,
+    "onset": "2026-07-10",
+    "days80": 81,
+    "days90": 65,
+    "days": 142
+   },
+   {
+    "city": "saharanpur",
+    "name": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "lat": 29.968,
+    "lon": 77.5552,
+    "onset": "2026-07-22",
+    "days80": 74,
+    "days90": 46,
+    "days": 143
+   },
+   {
+    "city": "salem",
+    "name": "Salem",
+    "state": "Tamil Nadu",
+    "lat": 11.6643,
+    "lon": 78.146,
+    "onset": "2026-06-06",
+    "days80": 61,
+    "days90": 49,
+    "days": 143
+   },
+   {
+    "city": "sambalpur",
+    "name": "Sambalpur",
+    "state": "Odisha",
+    "lat": 21.4669,
+    "lon": 83.9812,
+    "onset": "2026-07-07",
+    "days80": 94,
+    "days90": 86,
+    "days": 142
+   },
+   {
+    "city": "sangli",
+    "name": "Sangli",
+    "state": "Maharashtra",
+    "lat": 16.8524,
+    "lon": 74.5815,
+    "onset": "2026-06-07",
+    "days80": 60,
+    "days90": 38,
+    "days": 142
+   },
+   {
+    "city": "satara",
+    "name": "Satara",
+    "state": "Maharashtra",
+    "lat": 17.6805,
+    "lon": 73.9933,
+    "onset": "2026-06-07",
+    "days80": 112,
+    "days90": 98,
+    "days": 142
+   },
+   {
+    "city": "satna",
+    "name": "Satna",
+    "state": "Madhya Pradesh",
+    "lat": 24.6005,
+    "lon": 80.8322,
+    "onset": "2026-07-14",
+    "days80": 85,
+    "days90": 73,
+    "days": 142
+   },
+   {
+    "city": "shahjahanpur",
+    "name": "Shahjahanpur",
+    "state": "Uttar Pradesh",
+    "lat": 27.8815,
+    "lon": 79.9119,
+    "onset": "2026-07-23",
+    "days80": 85,
+    "days90": 58,
+    "days": 143
+   },
+   {
+    "city": "sikar",
+    "name": "Sikar",
+    "state": "Rajasthan",
+    "lat": 27.6094,
+    "lon": 75.1399,
+    "onset": "2026-07-29",
+    "days80": 24,
+    "days90": 8,
+    "days": 142
+   },
+   {
+    "city": "siliguri",
+    "name": "Siliguri",
+    "state": "West Bengal",
+    "lat": 26.7271,
+    "lon": 88.3953,
+    "onset": "2026-06-16",
+    "days80": 123,
+    "days90": 89,
+    "days": 143
+   },
+   {
+    "city": "silvassa",
+    "name": "Silvassa",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "lat": 20.2738,
+    "lon": 73.014,
+    "onset": "2026-06-25",
+    "days80": 98,
+    "days90": 75,
+    "days": 142
+   },
+   {
+    "city": "singrauli",
+    "name": "Singrauli",
+    "state": "Madhya Pradesh",
+    "lat": 24.1997,
+    "lon": 82.6753,
+    "onset": "2026-07-12",
+    "days80": 87,
+    "days90": 76,
+    "days": 142
+   },
+   {
+    "city": "sitapur",
+    "name": "Sitapur",
+    "state": "Uttar Pradesh",
+    "lat": 27.5677,
+    "lon": 80.6829,
+    "onset": "2026-07-23",
+    "days80": 74,
+    "days90": 64,
+    "days": 142
+   },
+   {
+    "city": "solapur",
+    "name": "Solapur",
+    "state": "Maharashtra",
+    "lat": 17.6599,
+    "lon": 75.9064,
+    "onset": "2026-06-30",
+    "days80": 32,
+    "days90": 18,
+    "days": 143
+   },
+   {
+    "city": "sri-ganganagar",
+    "name": "Sri Ganganagar",
+    "state": "Rajasthan",
+    "lat": 29.9094,
+    "lon": 73.88,
+    "onset": null,
+    "days80": 2,
+    "days90": 0,
+    "days": 142
+   },
+   {
+    "city": "srinagar",
+    "name": "Srinagar",
+    "state": "Jammu and Kashmir",
+    "lat": 34.0837,
+    "lon": 74.7973,
+    "onset": null,
+    "days80": 0,
+    "days90": 0,
+    "days": 143
+   },
+   {
+    "city": "surat",
+    "name": "Surat",
+    "state": "Gujarat",
+    "lat": 21.1702,
+    "lon": 72.8311,
+    "onset": "2026-07-02",
+    "days80": 75,
+    "days90": 58,
+    "days": 143
+   },
+   {
+    "city": "thane",
+    "name": "Thane",
+    "state": "Maharashtra",
+    "lat": 19.2183,
+    "lon": 72.9781,
+    "onset": "2026-06-25",
+    "days80": 100,
+    "days90": 89,
+    "days": 143
+   },
+   {
+    "city": "thanjavur",
+    "name": "Thanjavur",
+    "state": "Tamil Nadu",
+    "lat": 10.787,
+    "lon": 79.1378,
+    "onset": "2026-06-07",
+    "days80": 56,
+    "days90": 39,
+    "days": 142
+   },
+   {
+    "city": "thiruvananthapuram",
+    "name": "Thiruvananthapuram",
+    "state": "Kerala",
+    "lat": 8.5241,
+    "lon": 76.9366,
+    "onset": "2026-06-07",
+    "days80": 123,
+    "days90": 115,
+    "days": 142
+   },
+   {
+    "city": "thoothukudi",
+    "name": "Thoothukudi",
+    "state": "Tamil Nadu",
+    "lat": 8.7642,
+    "lon": 78.1348,
+    "onset": "2026-06-07",
+    "days80": 36,
+    "days90": 22,
+    "days": 142
+   },
+   {
+    "city": "thrissur",
+    "name": "Thrissur",
+    "state": "Kerala",
+    "lat": 10.5276,
+    "lon": 76.2144,
+    "onset": "2026-06-06",
+    "days80": 130,
+    "days90": 130,
+    "days": 143
+   },
+   {
+    "city": "tiruchirappalli",
+    "name": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "lat": 10.7905,
+    "lon": 78.7047,
+    "onset": "2026-06-06",
+    "days80": 54,
+    "days90": 35,
+    "days": 143
+   },
+   {
+    "city": "tirunelveli",
+    "name": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "lat": 8.7139,
+    "lon": 77.7567,
+    "onset": "2026-06-06",
+    "days80": 46,
+    "days90": 36,
+    "days": 143
+   },
+   {
+    "city": "tirupati",
+    "name": "Tirupati",
+    "state": "Andhra Pradesh",
+    "lat": 13.6288,
+    "lon": 79.4192,
+    "onset": "2026-06-06",
+    "days80": 44,
+    "days90": 22,
+    "days": 143
+   },
+   {
+    "city": "tiruppur",
+    "name": "Tiruppur",
+    "state": "Tamil Nadu",
+    "lat": 11.1085,
+    "lon": 77.3411,
+    "onset": "2026-06-06",
+    "days80": 36,
+    "days90": 29,
+    "days": 143
+   },
+   {
+    "city": "tumakuru",
+    "name": "Tumakuru",
+    "state": "Karnataka",
+    "lat": 13.3409,
+    "lon": 77.101,
+    "onset": "2026-06-07",
+    "days80": 51,
+    "days90": 19,
+    "days": 142
+   },
+   {
+    "city": "udaipur",
+    "name": "Udaipur",
+    "state": "Rajasthan",
+    "lat": 24.5854,
+    "lon": 73.7125,
+    "onset": "2026-07-05",
+    "days80": 54,
+    "days90": 32,
+    "days": 143
+   },
+   {
+    "city": "udupi",
+    "name": "Udupi",
+    "state": "Karnataka",
+    "lat": 13.3409,
+    "lon": 74.7421,
+    "onset": "2026-06-07",
+    "days80": 136,
+    "days90": 132,
+    "days": 142
+   },
+   {
+    "city": "ujjain",
+    "name": "Ujjain",
+    "state": "Madhya Pradesh",
+    "lat": 23.1765,
+    "lon": 75.7885,
+    "onset": "2026-06-24",
+    "days80": 81,
+    "days90": 42,
+    "days": 143
+   },
+   {
+    "city": "unnao",
+    "name": "Unnao",
+    "state": "Uttar Pradesh",
+    "lat": 26.547,
+    "lon": 80.4878,
+    "onset": "2026-07-23",
+    "days80": 77,
+    "days90": 59,
+    "days": 142
+   },
+   {
+    "city": "vadodara",
+    "name": "Vadodara",
+    "state": "Gujarat",
+    "lat": 22.3072,
+    "lon": 73.1812,
+    "onset": "2026-07-08",
+    "days80": 64,
+    "days90": 43,
+    "days": 143
+   },
+   {
+    "city": "varanasi",
+    "name": "Varanasi",
+    "state": "Uttar Pradesh",
+    "lat": 25.3176,
+    "lon": 82.9739,
+    "onset": "2026-07-22",
+    "days80": 78,
+    "days90": 69,
+    "days": 143
+   },
+   {
+    "city": "vellore",
+    "name": "Vellore",
+    "state": "Tamil Nadu",
+    "lat": 12.9165,
+    "lon": 79.1325,
+    "onset": "2026-06-07",
+    "days80": 65,
+    "days90": 32,
+    "days": 142
+   },
+   {
+    "city": "vijayapura",
+    "name": "Vijayapura",
+    "state": "Karnataka",
+    "lat": 16.8302,
+    "lon": 75.71,
+    "onset": "2026-06-10",
+    "days80": 13,
+    "days90": 0,
+    "days": 142
+   },
+   {
+    "city": "vijayawada",
+    "name": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "lat": 16.5062,
+    "lon": 80.648,
+    "onset": "2026-06-19",
+    "days80": 71,
+    "days90": 60,
+    "days": 143
+   },
+   {
+    "city": "visakhapatnam",
+    "name": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "lat": 17.6868,
+    "lon": 83.2185,
+    "onset": "2026-06-22",
+    "days80": 85,
+    "days90": 57,
+    "days": 143
+   },
+   {
+    "city": "warangal",
+    "name": "Warangal",
+    "state": "Telangana",
+    "lat": 17.9689,
+    "lon": 79.5941,
+    "onset": "2026-07-06",
+    "days80": 84,
+    "days90": 56,
+    "days": 143
+   }
+  ],
+  "most_days80": [
+   {
+    "name": "Port Blair",
+    "state": "Andaman and Nicobar Islands",
+    "days80": 142
+   },
+   {
+    "name": "Mangaluru",
+    "state": "Karnataka",
+    "days80": 137
+   },
+   {
+    "name": "Udupi",
+    "state": "Karnataka",
+    "days80": 136
+   },
+   {
+    "name": "Kozhikode",
+    "state": "Kerala",
+    "days80": 130
+   },
+   {
+    "name": "Kottayam",
+    "state": "Kerala",
+    "days80": 130
+   },
+   {
+    "name": "Thrissur",
+    "state": "Kerala",
+    "days80": 130
+   },
+   {
+    "name": "Kochi",
+    "state": "Kerala",
+    "days80": 129
+   },
+   {
+    "name": "Dibrugarh",
+    "state": "Assam",
+    "days80": 127
+   },
+   {
+    "name": "Alappuzha",
+    "state": "Kerala",
+    "days80": 127
+   },
+   {
+    "name": "Kolkata",
+    "state": "West Bengal",
+    "days80": 125
+   }
+  ],
+  "fewest_days80": [
+   {
+    "name": "Srinagar",
+    "state": "Jammu and Kashmir",
+    "days80": 0
+   },
+   {
+    "name": "Sri Ganganagar",
+    "state": "Rajasthan",
+    "days80": 2
+   },
+   {
+    "name": "Bikaner",
+    "state": "Rajasthan",
+    "days80": 4
+   },
+   {
+    "name": "Hanumangarh",
+    "state": "Rajasthan",
+    "days80": 7
+   },
+   {
+    "name": "Bathinda",
+    "state": "Punjab",
+    "days80": 8
+   },
+   {
+    "name": "Vijayapura",
+    "state": "Karnataka",
+    "days80": 13
+   },
+   {
+    "name": "Pali",
+    "state": "Rajasthan",
+    "days80": 16
+   },
+   {
+    "name": "Hisar",
+    "state": "Haryana",
+    "days80": 19
+   }
+  ]
+ },
+ "leaderboard": {
+  "top": [
+   {
+    "city": "panaji",
+    "name": "Panaji",
+    "state": "Goa",
+    "mean": 76.7,
+    "high": 87
+   },
+   {
+    "city": "mumbai",
+    "name": "Mumbai",
+    "state": "Maharashtra",
+    "mean": 70.1,
+    "high": 72
+   },
+   {
+    "city": "ranchi",
+    "name": "Ranchi",
+    "state": "Jharkhand",
+    "mean": 69.1,
+    "high": 69
+   },
+   {
+    "city": "kolkata",
+    "name": "Kolkata",
+    "state": "West Bengal",
+    "mean": 69.1,
+    "high": 77
+   },
+   {
+    "city": "dhanbad",
+    "name": "Dhanbad",
+    "state": "Jharkhand",
+    "mean": 65.8,
+    "high": 48
+   },
+   {
+    "city": "bokaro",
+    "name": "Bokaro",
+    "state": "Jharkhand",
+    "mean": 65.4,
+    "high": 37
+   },
+   {
+    "city": "jamshedpur",
+    "name": "Jamshedpur",
+    "state": "Jharkhand",
+    "mean": 65.1,
+    "high": 38
+   },
+   {
+    "city": "hazaribagh",
+    "name": "Hazaribagh",
+    "state": "Jharkhand",
+    "mean": 62.7,
+    "high": 0
+   },
+   {
+    "city": "deoghar",
+    "name": "Deoghar",
+    "state": "Jharkhand",
+    "mean": 62.0,
+    "high": 0
+   },
+   {
+    "city": "chennai",
+    "name": "Chennai",
+    "state": "Tamil Nadu",
+    "mean": 61.8,
+    "high": 16
+   },
+   {
+    "city": "thrissur",
+    "name": "Thrissur",
+    "state": "Kerala",
+    "mean": 61.6,
+    "high": 0
+   },
+   {
+    "city": "kottayam",
+    "name": "Kottayam",
+    "state": "Kerala",
+    "mean": 61.5,
+    "high": 0
+   }
+  ],
+  "most_high_days": [
+   {
+    "city": "panaji",
+    "name": "Panaji",
+    "state": "Goa",
+    "high": 87
+   },
+   {
+    "city": "kolkata",
+    "name": "Kolkata",
+    "state": "West Bengal",
+    "high": 77
+   },
+   {
+    "city": "mumbai",
+    "name": "Mumbai",
+    "state": "Maharashtra",
+    "high": 72
+   },
+   {
+    "city": "ranchi",
+    "name": "Ranchi",
+    "state": "Jharkhand",
+    "high": 69
+   },
+   {
+    "city": "dhanbad",
+    "name": "Dhanbad",
+    "state": "Jharkhand",
+    "high": 48
+   },
+   {
+    "city": "jamshedpur",
+    "name": "Jamshedpur",
+    "state": "Jharkhand",
+    "high": 38
+   },
+   {
+    "city": "bokaro",
+    "name": "Bokaro",
+    "state": "Jharkhand",
+    "high": 37
+   },
+   {
+    "city": "prayagraj",
+    "name": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "high": 27
+   },
+   {
+    "city": "amritsar",
+    "name": "Amritsar",
+    "state": "Punjab",
+    "high": 23
+   },
+   {
+    "city": "varanasi",
+    "name": "Varanasi",
+    "state": "Uttar Pradesh",
+    "high": 20
+   }
+  ],
+  "cities_ever_high": 31,
+  "states": [
+   {
+    "state": "Goa",
+    "mean": 76.7
+   },
+   {
+    "state": "Jharkhand",
+    "mean": 65.0
+   },
+   {
+    "state": "Kerala",
+    "mean": 61.0
+   },
+   {
+    "state": "Uttarakhand",
+    "mean": 59.9
+   },
+   {
+    "state": "Andaman and Nicobar Islands",
+    "mean": 59.8
+   },
+   {
+    "state": "West Bengal",
+    "mean": 59.5
+   },
+   {
+    "state": "Tripura",
+    "mean": 59.5
+   },
+   {
+    "state": "Maharashtra",
+    "mean": 59.1
+   },
+   {
+    "state": "Odisha",
+    "mean": 58.5
+   },
+   {
+    "state": "Chhattisgarh",
+    "mean": 58.1
+   },
+   {
+    "state": "Uttar Pradesh",
+    "mean": 57.1
+   },
+   {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "mean": 57.1
+   },
+   {
+    "state": "Delhi",
+    "mean": 56.9
+   },
+   {
+    "state": "Assam",
+    "mean": 56.8
+   },
+   {
+    "state": "Telangana",
+    "mean": 56.0
+   },
+   {
+    "state": "Bihar",
+    "mean": 55.6
+   },
+   {
+    "state": "Madhya Pradesh",
+    "mean": 55.4
+   },
+   {
+    "state": "Karnataka",
+    "mean": 55.3
+   },
+   {
+    "state": "Haryana",
+    "mean": 54.5
+   },
+   {
+    "state": "Puducherry",
+    "mean": 54.4
+   },
+   {
+    "state": "Andhra Pradesh",
+    "mean": 53.6
+   },
+   {
+    "state": "Chandigarh",
+    "mean": 53.5
+   },
+   {
+    "state": "Gujarat",
+    "mean": 53.4
+   },
+   {
+    "state": "Tamil Nadu",
+    "mean": 52.9
+   },
+   {
+    "state": "Punjab",
+    "mean": 51.0
+   },
+   {
+    "state": "Rajasthan",
+    "mean": 50.0
+   },
+   {
+    "state": "Jammu and Kashmir",
+    "mean": 43.4
+   }
+  ],
+  "high_cells": [
+   {
+    "disease": "typhoid",
+    "city": "ranchi",
+    "name": "Ranchi",
+    "days": 106
+   },
+   {
+    "disease": "malaria",
+    "city": "mumbai",
+    "name": "Mumbai",
+    "days": 101
+   },
+   {
+    "disease": "malaria",
+    "city": "kolkata",
+    "name": "Kolkata",
+    "days": 87
+   },
+   {
+    "disease": "malaria",
+    "city": "panaji",
+    "name": "Panaji",
+    "days": 85
+   },
+   {
+    "disease": "typhoid",
+    "city": "jamshedpur",
+    "name": "Jamshedpur",
+    "days": 64
+   },
+   {
+    "disease": "dengue",
+    "city": "chennai",
+    "name": "Chennai",
+    "days": 54
+   },
+   {
+    "disease": "dengue",
+    "city": "panaji",
+    "name": "Panaji",
+    "days": 51
+   },
+   {
+    "disease": "typhoid",
+    "city": "dhanbad",
+    "name": "Dhanbad",
+    "days": 46
+   },
+   {
+    "disease": "typhoid",
+    "city": "prayagraj",
+    "name": "Prayagraj",
+    "days": 43
+   },
+   {
+    "disease": "typhoid",
+    "city": "bokaro",
+    "name": "Bokaro",
+    "days": 41
+   },
+   {
+    "disease": "typhoid",
+    "city": "varanasi",
+    "name": "Varanasi",
+    "days": 35
+   },
+   {
+    "disease": "dengue",
+    "city": "bengaluru",
+    "name": "Bengaluru",
+    "days": 30
+   }
+  ]
+ },
+ "search_vs_labs": {
+  "dengue": {
+   "spearman": 0.4,
+   "n": 20,
+   "rows": [
+    {
+     "city": "chennai",
+     "name": "Chennai",
+     "state": "Tamil Nadu",
+     "lab": 100,
+     "search": 15
+    },
+    {
+     "city": "pune",
+     "name": "Pune",
+     "state": "Maharashtra",
+     "lab": 99,
+     "search": 18
+    },
+    {
+     "city": "hyderabad",
+     "name": "Hyderabad",
+     "state": "Telangana",
+     "lab": 96,
+     "search": 17
+    },
+    {
+     "city": "ahmedabad",
+     "name": "Ahmedabad",
+     "state": "Gujarat",
+     "lab": 96,
+     "search": 15
+    },
+    {
+     "city": "indore",
+     "name": "Indore",
+     "state": "Madhya Pradesh",
+     "lab": 93,
+     "search": 5
+    },
+    {
+     "city": "mumbai",
+     "name": "Mumbai",
+     "state": "Maharashtra",
+     "lab": 89,
+     "search": 18
+    },
+    {
+     "city": "bengaluru",
+     "name": "Bengaluru",
+     "state": "Karnataka",
+     "lab": 87,
+     "search": 11
+    },
+    {
+     "city": "bhopal",
+     "name": "Bhopal",
+     "state": "Madhya Pradesh",
+     "lab": 82,
+     "search": 4
+    },
+    {
+     "city": "jaipur",
+     "name": "Jaipur",
+     "state": "Rajasthan",
+     "lab": 77,
+     "search": 6
+    },
+    {
+     "city": "panaji",
+     "name": "Panaji",
+     "state": "Goa",
+     "lab": 77,
+     "search": 27
+    },
+    {
+     "city": "delhi",
+     "name": "Delhi",
+     "state": "Delhi",
+     "lab": 76,
+     "search": 13
+    },
+    {
+     "city": "lucknow",
+     "name": "Lucknow",
+     "state": "Uttar Pradesh",
+     "lab": 71,
+     "search": 9
+    },
+    {
+     "city": "varanasi",
+     "name": "Varanasi",
+     "state": "Uttar Pradesh",
+     "lab": 71,
+     "search": 9
+    },
+    {
+     "city": "nagpur",
+     "name": "Nagpur",
+     "state": "Maharashtra",
+     "lab": 65,
+     "search": 18
+    },
+    {
+     "city": "ranchi",
+     "name": "Ranchi",
+     "state": "Jharkhand",
+     "lab": 33,
+     "search": 5
+    },
+    {
+     "city": "kolkata",
+     "name": "Kolkata",
+     "state": "West Bengal",
+     "lab": 29,
+     "search": 8
+    },
+    {
+     "city": "patna",
+     "name": "Patna",
+     "state": "Bihar",
+     "lab": 26,
+     "search": 6
+    },
+    {
+     "city": "jamshedpur",
+     "name": "Jamshedpur",
+     "state": "Jharkhand",
+     "lab": 25,
+     "search": 5
+    },
+    {
+     "city": "bhubaneswar",
+     "name": "Bhubaneswar",
+     "state": "Odisha",
+     "lab": 19,
+     "search": 5
+    },
+    {
+     "city": "asansol",
+     "name": "Asansol",
+     "state": "West Bengal",
+     "lab": 19,
+     "search": 9
+    }
+   ]
+  },
+  "malaria": {
+   "spearman": 0.3,
+   "n": 22,
+   "rows": [
+    {
+     "city": "mumbai",
+     "name": "Mumbai",
+     "state": "Maharashtra",
+     "lab": 100,
+     "search": 67
+    },
+    {
+     "city": "panaji",
+     "name": "Panaji",
+     "state": "Goa",
+     "lab": 100,
+     "search": 75
+    },
+    {
+     "city": "kolkata",
+     "name": "Kolkata",
+     "state": "West Bengal",
+     "lab": 98,
+     "search": 58
+    },
+    {
+     "city": "varanasi",
+     "name": "Varanasi",
+     "state": "Uttar Pradesh",
+     "lab": 30,
+     "search": 58
+    },
+    {
+     "city": "bengaluru",
+     "name": "Bengaluru",
+     "state": "Karnataka",
+     "lab": 19,
+     "search": 32
+    },
+    {
+     "city": "katihar",
+     "name": "Katihar",
+     "state": "Bihar",
+     "lab": 13,
+     "search": 63
+    },
+    {
+     "city": "jamshedpur",
+     "name": "Jamshedpur",
+     "state": "Jharkhand",
+     "lab": 13,
+     "search": 91
+    },
+    {
+     "city": "ahmedabad",
+     "name": "Ahmedabad",
+     "state": "Gujarat",
+     "lab": 11,
+     "search": 43
+    },
+    {
+     "city": "pune",
+     "name": "Pune",
+     "state": "Maharashtra",
+     "lab": 9,
+     "search": 67
+    },
+    {
+     "city": "bhopal",
+     "name": "Bhopal",
+     "state": "Madhya Pradesh",
+     "lab": 8,
+     "search": 48
+    },
+    {
+     "city": "bhubaneswar",
+     "name": "Bhubaneswar",
+     "state": "Odisha",
+     "lab": 8,
+     "search": 59
+    },
+    {
+     "city": "patna",
+     "name": "Patna",
+     "state": "Bihar",
+     "lab": 6,
+     "search": 63
+    },
+    {
+     "city": "chennai",
+     "name": "Chennai",
+     "state": "Tamil Nadu",
+     "lab": 6,
+     "search": 28
+    },
+    {
+     "city": "delhi",
+     "name": "Delhi",
+     "state": "Delhi",
+     "lab": 6,
+     "search": 50
+    },
+    {
+     "city": "ranchi",
+     "name": "Ranchi",
+     "state": "Jharkhand",
+     "lab": 6,
+     "search": 91
+    },
+    {
+     "city": "lucknow",
+     "name": "Lucknow",
+     "state": "Uttar Pradesh",
+     "lab": 4,
+     "search": 58
+    },
+    {
+     "city": "indore",
+     "name": "Indore",
+     "state": "Madhya Pradesh",
+     "lab": 0,
+     "search": 48
+    },
+    {
+     "city": "jaipur",
+     "name": "Jaipur",
+     "state": "Rajasthan",
+     "lab": 0,
+     "search": 43
+    },
+    {
+     "city": "gwalior",
+     "name": "Gwalior",
+     "state": "Madhya Pradesh",
+     "lab": 0,
+     "search": 49
+    },
+    {
+     "city": "hyderabad",
+     "name": "Hyderabad",
+     "state": "Telangana",
+     "lab": 0,
+     "search": 38
+    },
+    {
+     "city": "nagpur",
+     "name": "Nagpur",
+     "state": "Maharashtra",
+     "lab": 0,
+     "search": 66
+    },
+    {
+     "city": "prayagraj",
+     "name": "Prayagraj",
+     "state": "Uttar Pradesh",
+     "lab": 0,
+     "search": 60
+    }
+   ]
+  },
+  "chikungunya": {
+   "spearman": 0.6,
+   "n": 10,
+   "rows": [
+    {
+     "city": "dehradun",
+     "name": "Dehradun",
+     "state": "Uttarakhand",
+     "lab": 66,
+     "search": 89
+    },
+    {
+     "city": "mumbai",
+     "name": "Mumbai",
+     "state": "Maharashtra",
+     "lab": 50,
+     "search": 28
+    },
+    {
+     "city": "bengaluru",
+     "name": "Bengaluru",
+     "state": "Karnataka",
+     "lab": 31,
+     "search": 14
+    },
+    {
+     "city": "pune",
+     "name": "Pune",
+     "state": "Maharashtra",
+     "lab": 30,
+     "search": 29
+    },
+    {
+     "city": "patna",
+     "name": "Patna",
+     "state": "Bihar",
+     "lab": 17,
+     "search": 7
+    },
+    {
+     "city": "chennai",
+     "name": "Chennai",
+     "state": "Tamil Nadu",
+     "lab": 7,
+     "search": 11
+    },
+    {
+     "city": "delhi",
+     "name": "Delhi",
+     "state": "Delhi",
+     "lab": 5,
+     "search": 19
+    },
+    {
+     "city": "hyderabad",
+     "name": "Hyderabad",
+     "state": "Telangana",
+     "lab": 3,
+     "search": 12
+    },
+    {
+     "city": "lucknow",
+     "name": "Lucknow",
+     "state": "Uttar Pradesh",
+     "lab": 0,
+     "search": 16
+    },
+    {
+     "city": "ranchi",
+     "name": "Ranchi",
+     "state": "Jharkhand",
+     "lab": 0,
+     "search": 8
+    }
+   ]
+  },
+  "typhoid": {
+   "spearman": 0.5,
+   "n": 38,
+   "rows": [
+    {
+     "city": "jamshedpur",
+     "name": "Jamshedpur",
+     "state": "Jharkhand",
+     "lab": 100,
+     "search": 46
+    },
+    {
+     "city": "jaipur",
+     "name": "Jaipur",
+     "state": "Rajasthan",
+     "lab": 100,
+     "search": 20
+    },
+    {
+     "city": "prayagraj",
+     "name": "Prayagraj",
+     "state": "Uttar Pradesh",
+     "lab": 100,
+     "search": 39
+    },
+    {
+     "city": "hyderabad",
+     "name": "Hyderabad",
+     "state": "Telangana",
+     "lab": 100,
+     "search": 20
+    },
+    {
+     "city": "ranchi",
+     "name": "Ranchi",
+     "state": "Jharkhand",
+     "lab": 99,
+     "search": 46
+    },
+    {
+     "city": "varanasi",
+     "name": "Varanasi",
+     "state": "Uttar Pradesh",
+     "lab": 93,
+     "search": 39
+    },
+    {
+     "city": "chennai",
+     "name": "Chennai",
+     "state": "Tamil Nadu",
+     "lab": 91,
+     "search": 12
+    },
+    {
+     "city": "bokaro",
+     "name": "Bokaro",
+     "state": "Jharkhand",
+     "lab": 80,
+     "search": 46
+    },
+    {
+     "city": "gwalior",
+     "name": "Gwalior",
+     "state": "Madhya Pradesh",
+     "lab": 80,
+     "search": 37
+    },
+    {
+     "city": "raebareli",
+     "name": "Raebareli",
+     "state": "Uttar Pradesh",
+     "lab": 77,
+     "search": 41
+    },
+    {
+     "city": "lucknow",
+     "name": "Lucknow",
+     "state": "Uttar Pradesh",
+     "lab": 76,
+     "search": 39
+    },
+    {
+     "city": "dhanbad",
+     "name": "Dhanbad",
+     "state": "Jharkhand",
+     "lab": 73,
+     "search": 46
+    },
+    {
+     "city": "gorakhpur",
+     "name": "Gorakhpur",
+     "state": "Uttar Pradesh",
+     "lab": 70,
+     "search": 39
+    },
+    {
+     "city": "unnao",
+     "name": "Unnao",
+     "state": "Uttar Pradesh",
+     "lab": 70,
+     "search": 39
+    },
+    {
+     "city": "kanpur",
+     "name": "Kanpur",
+     "state": "Uttar Pradesh",
+     "lab": 69,
+     "search": 39
+    },
+    {
+     "city": "patna",
+     "name": "Patna",
+     "state": "Bihar",
+     "lab": 64,
+     "search": 35
+    },
+    {
+     "city": "muzaffarpur",
+     "name": "Muzaffarpur",
+     "state": "Bihar",
+     "lab": 60,
+     "search": 35
+    },
+    {
+     "city": "bhilai",
+     "name": "Bhilai",
+     "state": "Chhattisgarh",
+     "lab": 59,
+     "search": 33
+    },
+    {
+     "city": "kolkata",
+     "name": "Kolkata",
+     "state": "West Bengal",
+     "lab": 58,
+     "search": 10
+    },
+    {
+     "city": "pune",
+     "name": "Pune",
+     "state": "Maharashtra",
+     "lab": 56,
+     "search": 17
+    },
+    {
+     "city": "vijayawada",
+     "name": "Vijayawada",
+     "state": "Andhra Pradesh",
+     "lab": 56,
+     "search": 21
+    },
+    {
+     "city": "bengaluru",
+     "name": "Bengaluru",
+     "state": "Karnataka",
+     "lab": 50,
+     "search": 16
+    },
+    {
+     "city": "delhi",
+     "name": "Delhi",
+     "state": "Delhi",
+     "lab": 48,
+     "search": 43
+    },
+    {
+     "city": "panaji",
+     "name": "Panaji",
+     "state": "Goa",
+     "lab": 46,
+     "search": 12
+    },
+    {
+     "city": "indore",
+     "name": "Indore",
+     "state": "Madhya Pradesh",
+     "lab": 45,
+     "search": 37
+    },
+    {
+     "city": "chandigarh",
+     "name": "Chandigarh",
+     "state": "Chandigarh",
+     "lab": 42,
+     "search": 29
+    },
+    {
+     "city": "dewas",
+     "name": "Dewas",
+     "state": "Madhya Pradesh",
+     "lab": 42,
+     "search": 38
+    },
+    {
+     "city": "mumbai",
+     "name": "Mumbai",
+     "state": "Maharashtra",
+     "lab": 41,
+     "search": 17
+    },
+    {
+     "city": "raipur",
+     "name": "Raipur",
+     "state": "Chhattisgarh",
+     "lab": 40,
+     "search": 32
+    },
+    {
+     "city": "guwahati",
+     "name": "Guwahati",
+     "state": "Assam",
+     "lab": 38,
+     "search": 12
+    },
+    {
+     "city": "bhopal",
+     "name": "Bhopal",
+     "state": "Madhya Pradesh",
+     "lab": 36,
+     "search": 37
+    },
+    {
+     "city": "asansol",
+     "name": "Asansol",
+     "state": "West Bengal",
+     "lab": 36,
+     "search": 10
+    },
+    {
+     "city": "bhubaneswar",
+     "name": "Bhubaneswar",
+     "state": "Odisha",
+     "lab": 31,
+     "search": 16
+    },
+    {
+     "city": "jabalpur",
+     "name": "Jabalpur",
+     "state": "Madhya Pradesh",
+     "lab": 30,
+     "search": 37
+    },
+    {
+     "city": "bhagalpur",
+     "name": "Bhagalpur",
+     "state": "Bihar",
+     "lab": 27,
+     "search": 35
+    },
+    {
+     "city": "nagpur",
+     "name": "Nagpur",
+     "state": "Maharashtra",
+     "lab": 25,
+     "search": 17
+    },
+    {
+     "city": "katihar",
+     "name": "Katihar",
+     "state": "Bihar",
+     "lab": 23,
+     "search": 35
+    },
+    {
+     "city": "ahmedabad",
+     "name": "Ahmedabad",
+     "state": "Gujarat",
+     "lab": 22,
+     "search": 13
+    }
+   ]
+  }
+ },
+ "typhoid": {
+  "waterborne_aug": 62.7,
+  "waterborne_oct": 26.6,
+  "labs_aug": 52.9,
+  "labs_oct": 61.0,
+  "n_cities": 18
+ },
+ "weather_facts": {
+  "max_rain14": {
+   "name": "Bhiwandi",
+   "state": "Maharashtra",
+   "mm": 1354.2,
+   "date": "2026-07-11"
+  },
+  "national_rain14_peak": {
+   "mm": 159.2,
+   "date": "2026-08-03"
+  },
+  "national_hum_peak": {
+   "pct": 83.5,
+   "date": "2026-08-28"
+  },
+  "temp_jun": 33.3,
+  "temp_aug": 28.0,
+  "weekly_rain14": [
+   30.8,
+   54.3,
+   52.5,
+   50.4,
+   71.8,
+   133.5,
+   138.5,
+   117.7,
+   140.6,
+   147.4,
+   133.4,
+   110.2,
+   97.9,
+   92.1,
+   86.9,
+   75.0,
+   68.7,
+   90.7,
+   63.5,
+   23.2,
+   31.1,
+   39.6
+  ]
+ },
+ "method": "(also printed into findings.json[\"method\"])\n  - Every daily cell is RE-SCORED with the current engine (src/consolidate.py) from its stored signals, so a\n    mid-season engine change (e.g. the 2026-07-15 soft knee) does not create a fake step in the season.\n  - Lab signal = 28-day rolling positivity scaled to a per-disease reference (25/4/15/45 %), capped at 100.\n    A rolling window smooths and delays the lab line by ~2 weeks; peaks are read with that in mind.\n  - 2026 weekly lab lines come from the daily snapshots (labs went live 17 Jun 2026). The archive's early 2026\n    lab weeks are carry-forward padding, so they are NOT used for YoY.\n  - Year-on-year lab comparisons use ONLY cities with real lab data in BOTH years (same-city sets).\n  - Week w = the 7 days starting 1 Jun + 7w (w = 0..20 covers 1 Jun - 25 Oct). The archive's final week is\n    pinned to the live grid (December) and is excluded."
+}
