@@ -158,13 +158,24 @@ jobs:
       - name: Build CRM catalog feed
         continue-on-error: true        # soft feature; never block the daily refresh + deploy
         run: python src/build_crm_feed.py   # -> dist/fever-watch/crm/FeverWatch_Cities_catalog.csv (ships with the Pages deploy)
+      # Staging-only Pages steps. They sit in the refresh job (the artifact is the dist/ built above), so they
+      # MUST be soft: if Pages is unavailable (e.g. the repo is made private on a plan without private Pages),
+      # configure-pages errors, and a hard failure here would fail the refresh job and so skip
+      # dispatch-production, i.e. no CyberPanel (production) deploy that day. Skipped outright when the event
+      # payload says the repo is private; schedule payloads may not carry the repository object, so
+      # continue-on-error is the backstop.
       - uses: actions/configure-pages@v6
+        if: github.event.repository.private != true
+        continue-on-error: true
       - uses: actions/upload-pages-artifact@v5
+        if: github.event.repository.private != true
+        continue-on-error: true
         with:
           path: dist/fever-watch
 
   deploy:
     needs: refresh
+    if: github.event.repository.private != true
     runs-on: ubuntu-latest
     # Staging (GitHub Pages) is best-effort. A failed or cancelled Pages publish must NOT fail the whole
     # workflow run. If it did, the "Deploy Fever Watch to CyberPanel (production)" workflow (which fires

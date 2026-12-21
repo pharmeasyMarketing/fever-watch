@@ -27,6 +27,9 @@ concurrency:
 
 jobs:
   build:
+    # Staging only. Skip when the repo is private (no Pages on a plan without private Pages; also saves
+    # Actions minutes). Production is deploy-cyberpanel.yml, which does not depend on this workflow.
+    if: github.event.repository.private != true
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
