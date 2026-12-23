@@ -2217,6 +2217,15 @@ def _write(relpath: str, body: str) -> None:
         fh.write(body)
 
 
+def _gtm_snippets() -> tuple:
+    """The GTM <head> loader and <body> noscript blocks, lifted from PAGE so standalone pages carry the same tag."""
+    def cut(a, b):
+        i = PAGE.index(a); j = PAGE.index(b, i) + len(b)
+        return PAGE[i:j].replace("{{", "{").replace("}}", "}")
+    return (cut("<!-- Google Tag Manager -->", "<!-- End Google Tag Manager -->"),
+            cut("<!-- Google Tag Manager (noscript) -->", "<!-- End Google Tag Manager (noscript) -->"))
+
+
 def main() -> int:
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
@@ -2299,13 +2308,24 @@ def main() -> int:
                        page(cfg, grid, cells_by, c, env, av, archive, d))
                 n_children += 1
 
+    # Monsoon 2026 season report (static page, frozen season data; sources in reports/monsoon-2026/).
+    # Fail-soft: a problem here prints a loud warning but never blocks the daily city deploy.
+    n_reports = 0
+    try:
+        import build_report
+        _write(os.path.join(build_report.SLUG, "index.html"),
+               build_report.render(cfg, env, nav_html("../", _meds_href(None)), footer_html(), *_gtm_snippets()))
+        n_reports = 1
+    except Exception as exc:  # noqa: BLE001
+        print("WARNING: monsoon-2026-report NOT built: %s" % exc, file=sys.stderr)
+
     write_robots(cfg, env)
     write_sitemap(cfg, cities, grid.get("generated_at", ""), diseases)
     write_manifest(cfg)
 
     n_pages = len(cities) + 1 + n_children
-    print("Wrote %d pages (1 landing + %d cities + %d disease children) -> %s"
-          % (n_pages, len(cities), n_children, DIST))
+    print("Wrote %d pages (1 landing + %d cities + %d disease children) + %d report -> %s"
+          % (n_pages, len(cities), n_children, n_reports, DIST))
     print("robots.txt (%s), sitemap.xml (%d urls), site.webmanifest written." % (env, n_pages))
     return 0
 

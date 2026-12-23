@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monsoon 2026: What PharmEasy's Fever Watch Revealed About India's Fever Trends</title>
+<meta name="description" content="PharmEasy's Fever Watch tracked weather, search trends and lab results across 209 Indian cities in monsoon 2026. See what it found about dengue, malaria, chikungunya and typhoid.">
+__HEAD_SEO__
+<meta name="theme-color" content="#0A534F">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Monsoon 2026: What PharmEasy's Fever Watch Revealed About India's Fever Trends">
+<meta property="og:description" content="Dengue risk continued even after the rains. Key findings from 143 days of fever-risk monitoring across 209 Indian cities.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Monsoon 2026: What PharmEasy's Fever Watch Revealed About India's Fever Trends",
+  "description": "PharmEasy's Fever Watch tracked weather, search trends and lab results across 209 Indian cities in monsoon 2026.",
+  "inLanguage": "en-IN",
+  "author": { "@id": "https://pharmeasy.in/#Organization" },
+  "publisher": { "@id": "https://pharmeasy.in/#Organization" },
+  "isPartOf": { "@id": "https://pharmeasy.in/#Website" }
+}
+</script>
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(__FONT400__) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(__FONT600__) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(__FONT700__) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:800;font-display:swap;src:url(__FONT800__) format('woff2')}
+:root{
+  --pe-green:#10847E;--pe-green-dark:#0A534F;--pe-green-bright:#15ACA5;--pe-green-100:#CEEAE8;
+  --pe-blue:#3661B0;--pe-gold:#EFD06C;
+  --pe-ink:#30363C;--pe-ink-2:#4F585E;--pe-muted:#6E787E;--pe-line:#D7DFE5;--pe-bg:#F5F8FC;--pe-bg-2:#EDF2F9;--pe-white:#fff;
+  --risk-high:#E4572E;--risk-low:#2FA66F;
+  --sig-weather:#15ACA5;--sig-search:#7C6CD6;--sig-lab:#3661B0;
+  --dis-dengue:#F1839D;--dis-malaria:#887ADE;--dis-chikungunya:#46CFE7;--dis-typhoid:#4681EF;
+  --radius:16px;--radius-sm:12px;--pill:999px;
+  --shadow:0 5px 5px rgba(0,0,0,.05),0 3px 14px rgba(0,0,0,.04),0 8px 10px rgba(0,0,0,.04);
+  --font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:var(--font);color:var(--pe-ink);background:var(--pe-bg);-webkit-font-smoothing:antialiased;line-height:1.6}
+a{color:var(--pe-green)}
+.footer a,.fw-nav a{text-decoration:none}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+
+/* Hero */
+.hero{background:linear-gradient(160deg,var(--pe-green-dark) 0%,var(--pe-green) 70%,var(--pe-green-bright) 130%);color:#fff;padding:42px 0 96px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.14);border-radius:var(--pill);padding:5px 12px}
+.hero h1{font-size:clamp(28px,5vw,42px);line-height:1.18;font-weight:800;margin:16px 0 16px;letter-spacing:-.01em}
+.hero .lede{font-size:17px;color:rgba(255,255,255,.9);max-width:720px;margin:0 0 12px}
+.hero .lede strong{color:#fff}
+
+/* Stats strip */
+.stats{margin-top:-64px;position:relative}
+.stats-card{background:#fff;border-radius:var(--radius-lg);box-shadow:0 10px 30px rgba(10,83,79,.10),0 2px 6px rgba(0,0,0,.04);padding:26px 28px 22px}
+.stats-card h2{font-size:18px;margin:0 0 4px;color:var(--pe-ink);font-weight:800}
+.stats-card .sub{font-size:14px;color:var(--pe-muted);margin:0 0 20px}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:2px 20px 4px;border-left:1px solid var(--pe-line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat-ic{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:var(--pe-green-100);color:var(--pe-green-dark);margin-bottom:10px}
+.stat b{display:block;font-size:30px;font-weight:800;color:var(--pe-green-dark);line-height:1.1;letter-spacing:-.01em}
+.stat > span:not(.stat-ic){display:block;font-size:13px;color:var(--pe-ink-2);line-height:1.45;margin-top:5px}
+.signals-strip{display:flex;align-items:center;gap:18px;margin-top:22px;padding:14px 16px;background:var(--pe-bg);border-radius:var(--radius-sm)}
+.signals-lead{display:flex;align-items:center;gap:8px;margin:0;flex:0 0 auto}
+.signals-lead b{font-size:26px;font-weight:800;color:var(--pe-green-dark);line-height:1}
+.signals-lead span{font-size:13px;font-weight:700;color:var(--pe-ink);line-height:1.25;max-width:80px}
+.signal-pills{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;flex:1}
+.signal-pills li{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--pe-line);border-radius:var(--pill);padding:5px 14px 5px 5px;font-size:13.5px;font-weight:600;color:var(--pe-ink)}
+.pill-ic .stat-ic{width:26px;height:26px;border-radius:50%;margin:0;background:var(--bg);color:var(--c)}
+.pill-ic svg{width:15px;height:15px}
+
+/* Shell: Quick Links sidebar + content (desktop), single column below 1100px like the city page */
+.shell{max-width:880px;margin:0 auto;padding:0 20px}
+[id^="s-"]{scroll-margin-top:78px}
+@media (max-width:819px){ [id^="s-"]{scroll-margin-top:68px} }
+/* Quick Links card (shared by the desktop sidebar and the mobile sheet) */
+.toc-card{background:#fff;border:1px solid var(--pe-line);border-radius:16px;box-shadow:0 4px 14px rgba(10,83,79,.06);padding:16px 10px 12px;max-height:calc(100vh - 108px);overflow-y:auto;scrollbar-width:thin}
+.toc-head{padding:0 10px}
+.toc h2{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--pe-ink);margin:0}
+.toc-progress{height:3px;background:var(--pe-bg-2);border-radius:99px;margin:10px 10px 4px;overflow:hidden}
+.toc-progress span{display:block;height:100%;width:0;background:var(--pe-green);border-radius:99px;transition:width .15s linear}
+.toc-group{font-size:10.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--pe-muted-2);margin:14px 10px 4px}
+.toc a{position:relative;display:flex;align-items:center;gap:10px;padding:7px 10px;margin:1px 0;border-radius:10px;color:var(--pe-ink-2);font-size:13.5px;font-weight:500;line-height:1.3;text-decoration:none;cursor:pointer;transition:background .12s,color .12s}
+.toc a .lead{flex:0 0 22px;width:22px;height:22px;border-radius:7px;display:inline-flex;align-items:center;justify-content:center;background:var(--pe-bg);color:var(--pe-muted);transition:background .12s,color .12s}
+.toc a .lead svg{width:13px;height:13px}
+.toc a .lead.num{border-radius:50%;background:var(--c);color:#fff;font-size:11px;font-weight:800}
+.toc a:hover{background:var(--pe-bg);color:var(--pe-ink)}
+.toc a.cur{background:#E8F4F3;color:var(--pe-green-dark);font-weight:700}
+.toc a.cur::before{content:"";position:absolute;left:-10px;top:7px;bottom:7px;width:3px;border-radius:0 3px 3px 0;background:var(--pe-green)}
+.toc a.cur .lead:not(.num){background:var(--pe-green);color:#fff}
+.toc a.cur .lead.num{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--c)}
+.toc a.toc-cta{justify-content:center;gap:6px;margin:14px 2px 2px;padding:11px 12px;background:var(--pe-green);color:#fff;font-weight:700;font-size:13px;border-radius:11px}
+.toc a.toc-cta:hover{background:var(--pe-green-dark);color:#fff}
+@media (min-width:1100px){
+  .shell{max-width:1200px;display:grid;grid-template-columns:224px minmax(0,1fr);gap:36px;align-items:start}
+  .hero .wrap{max-width:1200px;padding-left:280px}
+  .toc{display:block;position:sticky;top:84px;margin-top:26px}
+}
+@media (max-width:819px){ body{padding-top:56px} }
+
+/* Below 1100px: like the city page, Quick Links sits in the page (not fixed), here right after the at-a-glance card */
+@media (max-width:1099px){
+  .shell{display:flex;flex-direction:column}
+  .shell-main{display:contents}
+  .shell-main > .stats{order:0}
+  .toc{order:1;margin:22px 0 4px}
+  .shell-main > main{order:2}
+  .toc-card{max-height:none;overflow:visible;padding:16px 10px 12px}
+  .toc-progress{display:none}
+  .toc a.cur::before{left:-10px}
+}
+/* Phones: no Quick Links, same as the city page (its mobile layout has none) */
+@media (max-width:819px){
+  .toc{display:none}
+}
+
+/* Body copy */
+main{padding-bottom:40px}
+.intro{padding:34px 0 6px}
+.intro p{font-size:16px;color:var(--pe-ink-2);margin:0 0 14px}
+.intro .letslook{font-weight:600;color:var(--pe-ink)}
+h2.section{font-size:24px;line-height:1.3;margin:38px 0 6px;font-weight:800;color:var(--pe-ink)}
+.section-sub{color:var(--pe-muted);margin:0 0 18px;font-size:15px}
+
+/* Finding cards */
+.finding{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:24px 24px 20px;margin:0 0 18px;border-top:4px solid var(--accent,var(--pe-green))}
+.finding-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:8px}
+.num{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.finding h3{font-size:20px;line-height:1.3;margin:0;font-weight:700}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--pe-ink-2);background:var(--pe-bg-2);border-radius:var(--pill);padding:2px 10px;margin-bottom:6px}
+.finding p{font-size:15.5px;color:var(--pe-ink-2);margin:0 0 12px}
+.finding h4{font-size:16px;margin:18px 0 6px;color:var(--pe-ink)}
+.takeaway{background:var(--pe-green-100);color:var(--pe-green-dark);border-radius:var(--radius-sm);padding:12px 16px;font-weight:700;font-size:15.5px;margin:14px 0 4px}
+.note{border-left:3px solid var(--pe-line);padding:2px 0 2px 14px;font-size:14.5px !important;color:var(--pe-muted) !important}
+
+
+
+/* Care section */
+.care{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:24px;margin:30px 0 18px}
+.care h2{font-size:22px;margin:0 0 10px;font-weight:800}
+.care p{font-size:15.5px;color:var(--pe-ink-2);margin:0 0 12px}
+.alert{background:#FFF4F1;border:1px solid #F7C9BC;border-radius:var(--radius);padding:24px;margin:0 0 18px}
+.alert h2{font-size:22px;margin:0 0 10px;font-weight:800;color:#9E3414}
+.alert p{font-size:15.5px;color:var(--pe-ink-2);margin:0 0 12px}
+.signs{list-style:none;padding:0;margin:8px 0 16px;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.signs li{background:#fff;border-radius:10px;padding:9px 12px 9px 34px;font-size:14.5px;position:relative;color:var(--pe-ink)}
+.signs li:before{content:"!";position:absolute;left:10px;top:9px;width:16px;height:16px;border-radius:50%;background:var(--risk-high);color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;line-height:1}
+.emergency{font-weight:700;color:#9E3414 !important}
+.med-note{background:#fff;border-radius:var(--radius-sm);padding:12px 16px;font-size:14.5px !important;margin:0 !important}
+
+/* Signals */
+.signals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0 18px}
+.signal{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;border-top:4px solid var(--c)}
+.signal .ic{width:38px;height:38px;border-radius:10px;background:var(--bg);display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.signal h3{font-size:16px;margin:0 0 6px}
+.signal p{font-size:14px;color:var(--pe-ink-2);margin:0}
+.prose p{font-size:15.5px;color:var(--pe-ink-2);margin:0 0 12px}
+.disclaimer{background:var(--pe-bg-2);border-radius:var(--radius-sm);padding:14px 16px;font-size:14px !important;color:var(--pe-ink-2)}
+
+/* CTAs */
+.cta{background:linear-gradient(150deg,var(--pe-green-dark),var(--pe-green));color:#fff;border-radius:var(--radius);padding:26px 24px;margin:26px 0 18px}
+.cta h2{font-size:22px;margin:0 0 6px;font-weight:800}
+.cta p{margin:0 0 16px;color:rgba(255,255,255,.88);font-size:15.5px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;border-radius:var(--radius-sm);padding:13px 20px}
+.btn-primary{background:#fff;color:var(--pe-green-dark)}
+.btn-gold{background:var(--pe-gold);color:#3B3000}
+.cta .divider{height:1px;background:rgba(255,255,255,.2);margin:20px 0}
+
+/* About */
+.about{border-top:1px solid var(--pe-line);margin-top:30px;padding-top:6px}
+.about h2{font-size:17px;margin:18px 0 8px}
+.about p{font-size:14px;color:var(--pe-muted);margin:0 0 10px}
+.sources{font-style:italic}
+
+/* Charts */
+.chart{margin:18px 0 18px;padding:18px 18px 12px;background:var(--pe-bg);border-radius:var(--radius-sm)}
+.chart-head{margin-bottom:6px}
+.chart-title{font-size:15.5px !important;line-height:1.35;margin:0 0 4px !important;color:var(--pe-ink)}
+.chart-sub{font-size:13px !important;color:var(--pe-muted) !important;margin:0 0 8px !important;line-height:1.5}
+.legend{display:flex;gap:16px;font-size:12.5px;color:var(--pe-ink-2);font-weight:600;margin:2px 0 6px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:16px;height:3px;border-radius:2px}
+.legend i.ref{background:#B4BDC4}
+.legend i.dot{width:10px;height:10px;border-radius:50%}
+.panel-label{font-size:12.5px !important;font-weight:600;color:var(--pe-ink-2) !important;margin:10px 0 0 !important}
+.plot{width:100%;position:relative}
+.plot svg,.donut svg,.multiples svg{display:block;font-family:var(--font);overflow:visible}
+.chart-note{font-size:13.5px !important;color:var(--pe-ink) !important;font-weight:600;margin:8px 0 6px !important}
+.split{display:flex;gap:20px;align-items:flex-start}
+.donut{flex:0 0 190px;display:flex;flex-direction:column;align-items:center;padding-top:6px}
+.split-main{flex:1;min-width:0}
+.fw-legend-list{list-style:none;padding:0;margin:10px 0 0;font-size:12.5px;color:var(--pe-ink-2);line-height:1.45}
+.fw-legend-list li{display:flex;align-items:flex-start;gap:7px;margin-bottom:5px}
+.fw-legend-list li strong{color:var(--pe-ink)}
+.fw-legend-list .sw{flex:0 0 10px;width:10px;height:10px;border-radius:3px;margin-top:4px}
+.fw-legend-list.inline{display:flex;flex-wrap:wrap;gap:6px 22px}
+.multiples{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.fw-mini{background:#fff;border-radius:10px;padding:10px 8px 4px}
+.fw-mini-h{font-size:12.5px;font-weight:700;color:var(--pe-ink);padding-left:4px}
+.seg{display:flex;gap:2px;height:16px;margin:8px 0 4px}
+.seg span{display:block;height:100%}
+.seg span:first-child{border-radius:4px 0 0 4px}.seg span:last-child{border-radius:0 4px 4px 0}
+.coverage{background:#fff;box-shadow:var(--shadow)}
+.table-view{margin-top:6px}
+.table-view summary,.howto summary{cursor:pointer;font-size:12.5px;font-weight:700;color:var(--pe-green);padding:4px 0}
+.table-wrap{overflow-x:auto;margin-top:6px}
+.table-wrap table{border-collapse:collapse;width:100%;font-size:12.5px;background:#fff;font-variant-numeric:tabular-nums}
+.table-wrap th,.table-wrap td{border:1px solid var(--pe-bg-2);padding:5px 8px;text-align:right;white-space:nowrap}
+.table-wrap th:first-child,.table-wrap td:first-child{text-align:left}
+.table-wrap thead th{background:var(--pe-bg);color:var(--pe-ink)}
+.fw-row:hover circle,.fw-row:hover path,.fw-hov:hover{opacity:.82}
+.fw-row:focus,.fw-hov:focus,.fw-hit:focus{outline:2px solid var(--pe-green);outline-offset:1px}
+.fw-tip{position:fixed;z-index:50;display:none;pointer-events:none;background:#fff;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.14);padding:8px 11px;font-size:12.5px;min-width:150px}
+.fw-tip-h{font-weight:700;color:var(--pe-ink);margin-bottom:4px}
+.fw-tip-r{display:flex;align-items:center;gap:7px;color:var(--pe-muted);line-height:1.6}
+.fw-tip-r strong{color:var(--pe-ink);font-size:13px}
+.fw-tip-k{display:inline-block;width:12px;height:3px;border-radius:2px}
+.howto{margin:4px 0 12px}
+.howto ul{margin:6px 0 0;padding-left:18px}
+.howto li{font-size:13.5px;color:var(--pe-muted);margin-bottom:4px}
+
+@media (max-width:760px){
+  .hero{padding:30px 0 88px}
+  .hero .lede{font-size:16px}
+  .stats-card{padding:20px 18px 18px}
+  .stats-card h2{font-size:17px}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:18px 0}
+  .stat{padding:0 0 0 16px}
+  .stat:nth-child(odd){border-left:0;padding-left:0}
+  .stat b{font-size:26px}
+  .stat-ic{width:30px;height:30px;margin-bottom:8px}
+  .signals-strip{flex-direction:column;align-items:flex-start;gap:10px;padding:14px}
+  .signals-lead span{max-width:none}
+  .signal-pills{flex-direction:column;width:100%}
+  .signal-pills li{width:100%}
+  .signals{grid-template-columns:1fr}
+  .signs{grid-template-columns:1fr}
+  .finding{padding:20px 18px 16px}
+  .finding h3{font-size:18px}
+  h2.section{font-size:21px}
+  .btn{width:100%;text-align:center}
+  .chart{padding:14px 12px 10px;margin-left:-6px;margin-right:-6px}
+  .split{flex-direction:column;align-items:stretch;gap:6px}
+  .split-main{flex:none;width:100%}
+  .donut{flex:none;width:100%;flex-direction:row;gap:14px;align-items:center}
+  .donut .fw-legend-list{margin:0}
+  .multiples{grid-template-columns:repeat(2,1fr)}
+}
+__CHROME_CSS__
+</style>
+</head>
+<body>
+
+__CHROME_HEADER__
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Season report: June to October 2026</span>
+    <h1>Monsoon 2026: What PharmEasy's Fever Watch Revealed About India's Fever Trends</h1>
+    <p class="lede">The monsoon brings relief from the summer heat, but it also brings seasonal illnesses like dengue, malaria, chikungunya and typhoid. But does the risk stop when the rain does?</p>
+  </div>
+</section>
+
+<div class="shell">
+<aside class="toc" aria-label="Quick links"><div class="toc-card"><div class="toc-head"><h2>Quick Links</h2></div><div class="toc-progress" aria-hidden="true"><span></span></div><p class="toc-group">Overview</p><a class="cur" href="#s-glance"><span class="lead" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span><span class="lbl">At a glance</span></a><p class="toc-group">Key findings</p><a href="#s-dengue"><span class="lead num" style="--c:#D6456A" aria-hidden="true">1</span><span class="lbl">Dengue after the rains</span></a><a href="#s-cities"><span class="lead num" style="--c:#D6456A" aria-hidden="true">2</span><span class="lbl">Dengue by city</span></a><a href="#s-chik"><span class="lead num" style="--c:#1497B0" aria-hidden="true">3</span><span class="lbl">Chikungunya</span></a><a href="#s-malaria"><span class="lead num" style="--c:#6F5FD0" aria-hidden="true">4</span><span class="lbl">Malaria</span></a><a href="#s-typhoid"><span class="lead num" style="--c:#3661B0" aria-hidden="true">5</span><span class="lbl">Typhoid</span></a><p class="toc-group">Stay safe</p><a href="#s-care"><span class="lead" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z"/></svg></span><span class="lbl">If you have a fever</span></a><a href="#s-signs"><span class="lead" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.8 19.5h18.4L12 4z"/><path d="M12 10v4M12 17h.01"/></svg></span><span class="lbl">Warning signs</span></a><p class="toc-group">About Fever Watch</p><a href="#s-how"><span class="lead" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/></svg></span><span class="lbl">How Fever Watch helps</span></a><a href="#s-about"><span class="lead" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg></span><span class="lbl">About this report</span></a><a class="toc-cta" href="https://pharmeasy.in/fever-watch/">Check your city's fever risk <span aria-hidden="true">&rarr;</span></a></div></aside>
+<div class="shell-main">
+<div class="stats" id="s-glance">
+  <div class="stats-card">
+    <h2>The 2026 monsoon at a glance</h2>
+    <p class="sub">Before looking at individual illnesses, here's a quick look at what Fever Watch tracked this season.</p>
+    <div class="stats-grid">
+      <div class="stat"><span class="stat-ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><b>209</b><span>cities monitored across India</span></div>
+      <div class="stat"><span class="stat-ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6.5v13L9 17l6 2.5 6-2.5V4l-6 2.5L9 4z"/><path d="M9 4v13M15 6.5v13"/></svg></span><b>27</b><span>states and Union Territories covered</span></div>
+      <div class="stat"><span class="stat-ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><b>143</b><span>days of daily monitoring, from June to October</span></div>
+      <div class="stat"><span class="stat-ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><b>1.19 lakh+</b><span>daily scores generated</span></div>
+    </div>
+    <div class="signals-strip">
+      <p class="signals-lead"><b>3</b><span>key signals tracked</span></p>
+      <ul class="signal-pills">
+        <li style="--c:#00968F;--bg:#E2F5F4"><span class="pill-ic"><span class="stat-ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 16.6A5 5 0 0 0 18 7h-1.3A8 8 0 1 0 4 15.3"/><path d="M8 19v2M12 21v2M16 19v2"/></svg></span></span>Weather conditions</li>
+        <li style="--c:#7C6CD6;--bg:#EFECFB"><span class="pill-ic"><span class="stat-ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span></span>Online search trends</li>
+        <li style="--c:#3661B0;--bg:#E6EDF9"><span class="pill-ic"><span class="stat-ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/></svg></span></span>Diagnostic test results</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <section class="intro">
+    <p>In fact, one key finding from the 2026 monsoon season was that dengue risk continued to rise even as rainfall eased. Several cities also saw higher dengue test positivity compared to last year, despite a weaker monsoon.</p>
+    <p>To understand this, PharmEasy's Fever Watch tracked weather conditions, online search trends, and diagnostic test results across cities in India throughout the monsoon season.</p>
+    <p>The findings offer interesting insights into how the lab reports of dengue, malaria, chikungunya, and typhoid showed up this year, which regions saw changing trends, and why staying alert beyond the monsoon matters.</p>
+    <p class="letslook">Let's take a look.</p>
+  </section>
+
+  <h2 class="section">What did Fever Watch reveal this monsoon?</h2>
+  <p class="section-sub">Here are some of the key observations from the season:</p>
+
+  <!-- 1. Dengue after the rains -->
+  <article id="s-dengue" class="finding" style="--accent:var(--dis-dengue)">
+    <div class="finding-head">
+      <span class="num">1</span>
+      <div><span class="tag">Dengue</span><h3>Dengue risk continued even after the rains</h3></div>
+    </div>
+    <p>One of the most interesting findings this monsoon was the gap between rainfall patterns and dengue trends.</p>
+    <p>Weather conditions favourable for mosquito breeding peaked in early August. However, the number of dengue-positive lab readings continued to rise and peaked much later, in the second half of October.</p>
+
+    <figure class="chart">
+      <div class="chart-head">
+        <h4 class="chart-title">Breeding weather peaked in August. Dengue lab positivity kept rising into October.</h4>
+        <p class="chart-sub">Weekly averages, 1 June to 25 October.</p>
+        <div class="legend"><span><i style="background:#D6456A"></i>2026</span><span><i class="ref"></i>2025</span></div>
+      </div>
+      <p class="panel-label">Mosquito-breeding weather score, all __N_CITIES__ cities</p>
+      <div class="plot" data-chart="dengueWeather"></div>
+      <p class="panel-label">Dengue lab positivity index, __N_DENGUE__ cities with lab data (100 = 25% of tests positive)</p>
+      <div class="plot" data-chart="dengueLabs"></div>
+      <p class="chart-note">In every one of the __N_DENGUE__ lab cities, dengue positivity peaked in September (__PEAK_SEP__ cities) or October (__PEAK_OCT__ cities). None peaked earlier.</p>
+      <details class="table-view"><summary>View the data</summary>__TABLE_dengue_timing__</details>
+    </figure>
+
+    <p>This shows why dengue precautions remain important even after the monsoon begins to withdraw.</p>
+
+    <h4>But why does dengue risk continue after the rains?</h4>
+    <p>Aedes mosquitoes spread dengue and breed in stagnant water. This includes water collected in everyday places like buckets, coolers, plant trays, tyres and water storage containers.</p>
+    <p>Even when rainfall reduces, water can remain collected in these places, allowing mosquitoes to continue breeding. It also takes time for mosquito populations to build up and for the virus to develop inside an infected mosquito.</p>
+    <p>As a result, dengue risk can remain high for weeks after heavy rainfall.</p>
+    <p>In parts of southern India, the northeast monsoon can bring another round of rainfall between October and December, extending the period of concern.</p>
+    <div class="takeaway">The takeaway? Don't assume dengue risk is over just because the rains have stopped.</div>
+  </article>
+
+  <!-- 2. City dengue trends -->
+  <article id="s-cities" class="finding" style="--accent:var(--dis-dengue)">
+    <div class="finding-head">
+      <span class="num">2</span>
+      <div><span class="tag">Dengue</span><h3>Several cities saw higher dengue trends</h3></div>
+    </div>
+    <p>Dengue patterns varied across India this year.</p>
+    <p>Fever Watch observed higher dengue positivity in several cities across western, central, and southern India, including Ahmedabad, Bhopal, Bengaluru, Pune, and Hyderabad.</p>
+    <p>On the other hand, cities like Patna and Kolkata saw a decline in their readings compared to the previous year.</p>
+    <figure class="chart">
+      <div class="chart-head">
+        <h4 class="chart-title">Dengue lab positivity by city, September to October</h4>
+        <p class="chart-sub">Average lab positivity index (100 = 25% of tests positive), 2025 vs 2026.</p>
+      </div>
+      <div class="split">
+        <div class="donut" data-chart="dengueDirection"></div>
+        <div class="split-main">
+          <div class="legend"><span><i class="dot ref"></i>2025</span><span><i class="dot" style="background:#D6456A"></i>2026</span></div>
+          <div class="plot" data-chart="dengueCities"></div>
+        </div>
+      </div>
+      <details class="table-view"><summary>View the data</summary>__TABLE_dengue_cities__</details>
+    </figure>
+    <p>Online searches for dengue also increased in states like Maharashtra, Gujarat, Karnataka, Tamil Nadu and Telangana.</p>
+    <figure class="chart">
+      <div class="chart-head">
+        <h4 class="chart-title">Dengue searches by state, 2026 vs 2025</h4>
+        <p class="chart-sub">Change in average Google search interest for dengue, June to October (index points). Each state is compared with itself, so the change shows direction, not which state searched most.</p>
+      </div>
+      <div class="split">
+        <div class="donut" data-chart="searchDirection"></div>
+        <div class="split-main"><div class="plot" data-chart="searchStates"></div></div>
+      </div>
+      <details class="table-view"><summary>View the data</summary>__TABLE_search_states__</details>
+    </figure>
+    <p>These differences highlight how dengue trends can vary from one region to another. Local weather conditions, mosquito breeding, water storage habits, and other factors can all influence the risk.</p>
+    <p class="note">It's also important to remember that lab readings reflect positive test results among people who got tested with us and our partner labs. They do not count all dengue cases in a city.</p>
+  </article>
+
+  <!-- 3. Chikungunya -->
+  <article id="s-chik" class="finding" style="--accent:var(--dis-chikungunya)">
+    <div class="finding-head">
+      <span class="num">3</span>
+      <div><span class="tag">Chikungunya</span><h3>Chikungunya saw a relatively quieter season</h3></div>
+    </div>
+    <p>Unlike dengue, chikungunya showed a relatively lower trend during the 2026 monsoon.</p>
+    <p>Fever Watch recorded a lower chikungunya positivity rate than last year, particularly in September and October.</p>
+    <figure class="chart">
+      <div class="chart-head">
+        <h4 class="chart-title">Chikungunya lab positivity ran below last year for most of the season</h4>
+        <p class="chart-sub">Weekly average lab positivity index, __N_CHIK__ cities with lab data (100 = 15% of tests positive).</p>
+        <div class="legend"><span><i style="background:#1497B0"></i>2026</span><span><i class="ref"></i>2025</span></div>
+      </div>
+      <div class="plot" data-chart="chikLabs"></div>
+      <p class="chart-note">September to October average: __CHIK_SO_TY__ in 2026 against __CHIK_SO_LY__ in 2025.</p>
+      <details class="table-view"><summary>View the data</summary>__TABLE_chik_national__</details>
+    </figure>
+    <p>Delhi and Mumbai initially saw a decline in their readings. However, some cities, including Mumbai, Bengaluru and Pune, started showing an increase towards October.</p>
+    <figure class="chart">
+      <div class="chart-head">
+        <h4 class="chart-title">Chikungunya by city and month</h4>
+        <p class="chart-sub">Monthly average lab positivity index, July to October.</p>
+        <div class="legend"><span><i class="ref"></i>2025</span><span><i style="background:#1497B0"></i>2026</span></div>
+      </div>
+      <div class="multiples" data-chart="chikCities"></div>
+      <details class="table-view"><summary>View the data</summary>__TABLE_chik_cities__</details>
+    </figure>
+    <p>Since dengue and chikungunya are spread by the same Aedes mosquito, many of the preventive measures are similar.</p>
+    <div class="takeaway">Avoid stagnant water around your home, clean water containers regularly and use mosquito repellents to protect yourself from mosquito bites.</div>
+  </article>
+
+  <!-- 4. Malaria -->
+  <article id="s-malaria" class="finding" style="--accent:var(--dis-malaria)">
+    <div class="finding-head">
+      <span class="num">4</span>
+      <div><span class="tag">Malaria</span><h3>Malaria remained a concern in some cities</h3></div>
+    </div>
+    <p>Malaria showed a different pattern this season.</p>
+    <p>Among the cities covered by our partner lab data, Mumbai and Kolkata recorded some of the highest numbers of malaria-positive lab reports during September and October.</p>
+    <figure class="chart">
+      <div class="chart-head">
+        <h4 class="chart-title">Malaria lab positivity by city, September to October 2026</h4>
+        <p class="chart-sub">Average lab positivity index across the __N_MALARIA__ cities with malaria lab data. 100 means 4% or more of malaria tests came back positive.</p>
+      </div>
+      <div class="plot" data-chart="malariaCities"></div>
+      <details class="table-view"><summary>View the data</summary>__TABLE_malaria__</details>
+    </figure>
+    <p>However, there's an important point to keep in mind. Our lab data mainly covers urban areas, while malaria also affects several rural and forested parts of India.</p>
+    <p>This means a lower reading in a city doesn't necessarily indicate a lower risk in the surrounding region.</p>
+    <div class="takeaway">If you develop a fever in an area where malaria is common, consult a doctor and get tested promptly.</div>
+  </article>
+
+  <!-- 5. Typhoid -->
+  <article id="s-typhoid" class="finding" style="--accent:var(--dis-typhoid)">
+    <div class="finding-head">
+      <span class="num">5</span>
+      <div><span class="tag">Typhoid</span><h3>Typhoid remained a concern beyond the monsoon</h3></div>
+    </div>
+    <p>Typhoid is commonly associated with contaminated food and water. While rainfall and water contamination can influence its spread, typhoid is not limited to the monsoon season.</p>
+    <p>Fever Watch found that weather conditions associated with waterborne illnesses eased as the rains withdrew. However, typhoid lab readings continued to rise towards October.</p>
+    <figure class="chart">
+      <div class="chart-head">
+        <h4 class="chart-title">Waterborne weather eased after August. Typhoid lab positivity kept rising.</h4>
+        <p class="chart-sub">Weekly averages, 1 June to 25 October.</p>
+        <div class="legend"><span><i style="background:#3661B0"></i>2026</span><span><i class="ref"></i>2025</span></div>
+      </div>
+      <p class="panel-label">Waterborne-illness weather score, all __N_CITIES__ cities</p>
+      <div class="plot" data-chart="typhoidWeather"></div>
+      <p class="panel-label">Typhoid lab positivity index, __N_TYPHOID__ cities with lab data (100 = 45% of tests positive)</p>
+      <div class="plot" data-chart="typhoidLabs"></div>
+      <details class="table-view"><summary>View the data</summary>__TABLE_typhoid_timing__</details>
+    </figure>
+    <p>This is a reminder that safe drinking water and food hygiene are important throughout the year.</p>
+    <p>There's also an important point about understanding typhoid test results.</p>
+    <p>Many of the readings in our data came from antibody-based tests, such as the Widal test. These tests can sometimes show false-positive results due to past exposure or cross-reactions.</p>
+    <p>A blood culture is the preferred test for confirming an active typhoid infection, although it may not detect every infection.</p>
+    <div class="takeaway">The takeaway is simple: don't limit food and water safety precautions to the rainy season.</div>
+  </article>
+
+  <!-- Fever care -->
+  <section id="s-care" class="care">
+    <h2>A fever isn't something to brush off</h2>
+    <p>If you develop a fever, don't try to diagnose or treat it on your own. Consult a doctor, especially if the fever persists or gets worse.</p>
+    <p>Not sure whether you live in a malaria-prone area? Check your city's risk trends on <a href="https://pharmeasy.in/fever-watch/">PharmEasy Fever Watch</a> to stay informed. If you develop a fever, seek medical advice and get tested promptly.</p>
+    <p>Be particularly careful if the person with a fever is a baby, young child, older adult, pregnant woman, or someone with a long-term health condition.</p>
+  </section>
+
+  <section id="s-signs" class="alert">
+    <h2>Fever is just the beginning. Watch for these signs</h2>
+    <p>In dengue, serious warning signs can sometimes appear just as the fever starts to come down.</p>
+    <p>Watch for:</p>
+    <ul class="signs">
+      <li>Severe stomach pain</li>
+      <li>Repeated vomiting</li>
+      <li>Bleeding from the nose or gums</li>
+      <li>Blood in vomit or stool</li>
+      <li>Fast breathing</li>
+      <li>Cold or clammy hands and feet</li>
+      <li>Very little urine</li>
+      <li>Fainting</li>
+      <li>Unusual sleepiness or restlessness</li>
+    </ul>
+    <p class="emergency">Seek emergency medical care if any of these symptoms appear.</p>
+    <p class="med-note">For fever and body ache, use paracetamol at the recommended dose and under appropriate medical guidance. Avoid aspirin, ibuprofen and similar painkillers unless your doctor advises otherwise, as they can increase the risk of bleeding in dengue.</p>
+  </section>
+
+  <!-- How Fever Watch helps -->
+  <h2 id="s-how" class="section">How can Fever Watch help you stay informed?</h2>
+  <div class="prose">
+    <p>Understanding seasonal fever trends requires looking beyond just rainfall or the number of people searching for an illness online.</p>
+    <p>That's why PharmEasy's Fever Watch brings together three different signals to give a broader picture of fever-related risk in your city.</p>
+  </div>
+  <div class="signals">
+    <div class="signal" style="--c:var(--sig-weather);--bg:#E2F5F4">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10847E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 16.6A5 5 0 0 0 18 7h-1.3A8 8 0 1 0 4 15.3"/><path d="M8 19v2M8 13v2M12 21v2M12 15v2M16 19v2M16 13v2"/></svg></div>
+      <h3>Weather conditions</h3>
+      <p>Temperature, humidity, and recent rainfall help us understand whether conditions are favourable for mosquito breeding and waterborne illnesses.</p>
+    </div>
+    <div class="signal" style="--c:var(--sig-search);--bg:#EFECFB">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7C6CD6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+      <h3>Online search trends</h3>
+      <p>Changes in what people search for can indicate growing interest in illnesses like dengue, malaria, and chikungunya.</p>
+    </div>
+    <div class="signal" style="--c:var(--sig-lab);--bg:#E6EDF9">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3661B0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg></div>
+      <h3>Diagnostic test results</h3>
+      <p>Aggregated, anonymised results from PharmEasy's partner labs help us track changes in positive test results over time.</p>
+    </div>
+  </div>
+  <div class="prose">
+    <figure class="chart coverage">
+      <div class="chart-head"><h4 class="chart-title">Signal coverage this season</h4></div>
+      <div class="seg" role="img" aria-label="__N_LABCITIES__ of __N_CITIES__ cities had partner-lab data alongside weather and search signals">
+        <span style="flex:__N_LABCITIES__;background:#3661B0"></span><span style="flex:__N_NOLAB__;background:#00968F"></span>
+      </div>
+      <ul class="fw-legend-list inline">
+        <li><span class="sw" style="background:#3661B0"></span><strong>__N_LABCITIES__</strong> cities with weather, search and lab signals</li>
+        <li><span class="sw" style="background:#00968F"></span><strong>__N_NOLAB__</strong> cities with weather and search signals</li>
+      </ul>
+    </figure>
+    <p>By bringing these signals together, Fever Watch helps users follow local fever-risk trends and understand what's happening around them.</p>
+    <p class="disclaimer">The scores indicate risk, not a diagnosis or a count of actual disease cases. Lab positivity rate reflects people who got tested and may not represent the entire population. Where sufficient lab data is unavailable, Fever Watch uses the available weather and search signals.</p>
+    <p>The idea is simple: help people stay informed about local health trends so they can take timely precautions.</p>
+  </div>
+
+  <!-- CTAs -->
+  <section id="s-check" class="cta">
+    <h2>Want to know what's happening in your city?</h2>
+    <div class="btns"><a class="btn btn-primary" href="https://pharmeasy.in/fever-watch/">Check your city's fever risk on PharmEasy Fever Watch</a></div>
+    <div class="divider"></div>
+    <p>And if your doctor recommends a diagnostic test, you can book it with home sample collection through PharmEasy's partner labs.</p>
+    <div class="btns"><a class="btn btn-gold" href="https://pharmeasy.in/diag-pwa/content/p_diag_lp_fever?src=feverwatch_report">Book a fever test on PharmEasy</a></div>
+  </section>
+
+  <section id="s-about" class="about">
+    <h2>About this report</h2>
+    <p>PharmEasy's Fever Watch tracked seasonal fever-related risk across 209 Indian cities between June and October 2026. It combines weather data, Google Trends search interest, and aggregated, anonymised results from PharmEasy partner labs.</p>
+    <p>Fever Watch is a risk indicator, not a diagnostic tool, a count of actual cases or a replacement for official health advisories. Lab readings reflect people who got tested and may not represent the entire population. If you have a fever, consult a doctor rather than self-medicating.</p>
+    <details class="howto"><summary>How to read the charts</summary>
+      <ul>
+        <li>Lines are weekly averages across cities, from the week of 1 June to the week of 19 October 2026 (ending 25 October). 2026 is shown in colour and 2025 in grey.</li>
+        <li>The lab positivity index converts the share of tests that came back positive into a 0 to 100 scale. 100 equals 25% positivity for dengue, 4% for malaria, 15% for chikungunya and 45% for typhoid, and higher positivity is capped at 100.</li>
+        <li>Lab lines for 2026 begin in July, once the season's lab feed had weekly results for every lab city.</li>
+        <li>Weather and search scores are 0 to 100 risk signals, not case counts. Search interest is compared within each state between the two years.</li>
+        <li>Kolkata is left out of the chikungunya average because its lab series could not be compared week to week.</li>
+      </ul>
+    </details>
+    <p class="sources">Data sources: NOAA CPC, NASA POWER, Google Trends, PharmEasy partner lab aggregates, and IMD.</p>
+  </section>
+
+</main>
+</div>
+</div>
+
+__CHROME_FOOTER__
+
+<script>window.FW_DATA = __DATA__;</script>
+<script>
+__CHARTS_JS__
+</script>
+<script>
+__CHROME_JS__
+</script>
+<script>
+/* Quick Links: smooth jump + scroll-spy, same behaviour as the city page TOC */
+(function () {
+  var links = document.querySelectorAll('.toc a[href^="#"]'), ids = [], lock = 0, bar = document.querySelector(".toc-progress span");
+  for (var i = 0; i < links.length; i++) ids.push(links[i].getAttribute("href").slice(1));
+  function mark(id) { for (var j = 0; j < links.length; j++) links[j].classList.toggle("cur", links[j].getAttribute("href") === "#" + id); }
+  function spy() {
+    var d = document.documentElement, y = window.scrollY || 0, max = d.scrollHeight - window.innerHeight;
+    if (bar) bar.style.width = (max > 0 ? Math.min(100, y / max * 100) : 0) + "%";
+    if (Date.now() < lock) return;
+    var cur = ids[0];
+    for (var k = 0; k < ids.length; k++) { var el = document.getElementById(ids[k]); if (el && el.getBoundingClientRect().top <= 110) cur = ids[k]; }
+    if (window.innerHeight + y >= d.scrollHeight - 4) cur = ids[ids.length - 1];
+    mark(cur);
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest('.toc a[href^="#"]') : null;
+    if (!a) return;
+    e.preventDefault();
+    var id = a.getAttribute("href").slice(1), t = document.getElementById(id);
+    if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
+    try { history.pushState(null, "", "#" + id); } catch (e2) {}
+    mark(id); lock = Date.now() + 1500;
+  });
+  // keep the clicked link highlighted until the smooth scroll actually ends (scrollend), then re-sync
+  window.addEventListener("scrollend", function () { if (lock) { lock = 0; spy(); } });
+  window.addEventListener("scroll", spy, { passive: true });
+  window.addEventListener("resize", spy, { passive: true });
+  spy();
+})();
+</script>
+</body>
+</html>
