@@ -18,6 +18,7 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "reports", "monsoon-2026")
 SLUG = "monsoon-2026-report"
+PUBLISHED = "2026-12-24"  # first published; the visible "Published on" line in template.html must match
 
 
 def _read(name: str) -> str:
@@ -44,7 +45,8 @@ def _avg(xs):
     return round(sum(xs) / len(xs))
 
 
-def render(cfg: dict, env: str, header_html: str, footer_html: str, gtm_head: str = "", gtm_body: str = "") -> str:
+def render(cfg: dict, env: str, header_html: str, footer_html: str, gtm_head: str = "", gtm_body: str = "",
+           reviewers: list | None = None) -> str:
     D = json.loads(_read("season_data.json"))
     src = _read("template.html")
     W = D["weeks"]
@@ -91,6 +93,34 @@ def render(cfg: dict, env: str, header_html: str, footer_html: str, gtm_head: st
            '<link rel="icon" href="../assets/img/favicon.ico" sizes="any">\n'
            '<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">\n'
            '<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">')
+    # Byline + JSON-LD: an Article with datePublished and the same generic reviewedBy Person entities the city
+    # pages carry (non-medical schema, per the repo guardrail). The visible byline is static in template.html.
+    reviewers = reviewers or []
+    if '<time datetime="%s">' % PUBLISHED not in src:
+        raise ValueError("template 'Published on' date does not match PUBLISHED")
+    for r in reviewers:
+        if r["url"] not in src or r["name"] not in src:
+            raise ValueError("template byline is missing reviewer %s" % r["name"])
+    base = cfg["base_url"]
+    pub = cfg["publisher"]
+    org = {"@type": "Organization", "@id": base + "#organization", "name": pub["name"], "url": pub["url"],
+           "logo": pub.get("logo"), "sameAs": list(pub.get("sameAs", []))}
+    title = re.search(r"<title>(.*?)</title>", src, re.S).group(1).strip()
+    desc_m = re.search(r'<meta name="description" content="([^"]*)"', src)
+    article = {"@type": "Article", "@id": canonical + "#article", "mainEntityOfPage": canonical, "url": canonical,
+               "headline": html.unescape(title), "inLanguage": cfg.get("language", "en-IN"),
+               "datePublished": PUBLISHED + "T09:00:00+05:30", "dateModified": PUBLISHED + "T09:00:00+05:30",
+               "author": {"@id": base + "#organization"}, "publisher": {"@id": base + "#organization"},
+               "isPartOf": {"@id": base + "#website"},
+               "reviewedBy": [{"@type": "Person", "@id": r["url"] + "#person", "name": r["name"], "url": r["url"],
+                               "jobTitle": "Doctor", "worksFor": {"@id": base + "#organization"}} for r in reviewers]}
+    if desc_m:
+        article["description"] = html.unescape(desc_m.group(1))
+    website = {"@type": "WebSite", "@id": base + "#website", "name": cfg["site_name"], "url": base,
+               "publisher": {"@id": base + "#organization"}}
+    ld = json.dumps({"@context": "https://schema.org", "@graph": [org, website, article]},
+                    ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    seo += '\n<script type="application/ld+json">' + ld + "</script>"
     src = src.replace("__HEAD_SEO__", seo)
     # Google Tag Manager, placed exactly as on the city pages (loader high in <head>, noscript right after <body>)
     if gtm_head:

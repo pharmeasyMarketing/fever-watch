@@ -2314,7 +2314,8 @@ def main() -> int:
     try:
         import build_report
         _write(os.path.join(build_report.SLUG, "index.html"),
-               build_report.render(cfg, env, nav_html("../", _meds_href(None)), footer_html(), *_gtm_snippets()))
+               build_report.render(cfg, env, nav_html("../", _meds_href(None)), footer_html(), *_gtm_snippets(),
+                                   reviewers=REVIEWERS))
         n_reports = 1
     except Exception as exc:  # noqa: BLE001
         print("WARNING: monsoon-2026-report NOT built: %s" % exc, file=sys.stderr)

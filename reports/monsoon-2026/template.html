@@ -51,6 +51,12 @@ a{color:var(--pe-green)}
 .hero h1{font-size:clamp(28px,5vw,42px);line-height:1.18;font-weight:800;margin:16px 0 16px;letter-spacing:-.01em}
 .hero .lede{font-size:17px;color:rgba(255,255,255,.9);max-width:720px;margin:0 0 12px}
 .hero .lede strong{color:#fff}
+.byline{display:flex;flex-wrap:wrap;align-items:center;gap:8px 0;margin:18px 0 0;font-size:14px;color:rgba(255,255,255,.86)}
+.by-item{display:inline-flex;align-items:center;gap:7px;padding-right:16px;margin-right:16px;border-right:1px solid rgba(255,255,255,.28)}
+.by-item:last-child{border-right:0;padding-right:0;margin-right:0}
+.by-item svg{flex:0 0 auto;color:var(--pe-gold)}
+.byline a{color:#fff;font-weight:700;text-decoration:underline;text-decoration-color:rgba(255,255,255,.45);text-underline-offset:3px}
+.byline a:hover{text-decoration-color:#fff}
 
 /* Stats strip */
 .stats{margin-top:-64px;position:relative}
@@ -238,6 +244,9 @@ h2.section{font-size:24px;line-height:1.3;margin:38px 0 6px;font-weight:800;colo
 @media (max-width:760px){
   .hero{padding:30px 0 88px}
   .hero .lede{font-size:16px}
+  .byline{flex-direction:column;align-items:flex-start;gap:8px;margin-top:14px;font-size:13.5px}
+  .by-item{border-right:0;padding-right:0;margin-right:0;align-items:flex-start;line-height:1.45}
+  .by-item svg{margin-top:1px}
   .stats-card{padding:20px 18px 18px}
   .stats-card h2{font-size:17px}
   .stats-grid{grid-template-columns:repeat(2,1fr);gap:18px 0}
@@ -278,6 +287,10 @@ __CHROME_HEADER__
     <span class="eyebrow">Season report: June to October 2026</span>
     <h1>Monsoon 2026: What PharmEasy's Fever Watch Revealed About India's Fever Trends</h1>
     <p class="lede">The monsoon brings relief from the summer heat, but it also brings seasonal illnesses like dengue, malaria, chikungunya and typhoid. But does the risk stop when the rain does?</p>
+    <div class="byline">
+      <span class="by-item"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="by-t">Published on <time datetime="2026-12-24">24 Dec 2026</time></span></span>
+      <span class="by-item"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 4v5c0 4-3 7-7 8-4-1-7-4-7-8V7l7-4z"/><path d="M9 12l2 2 4-4"/></svg><span class="by-t">Reviewed by <a href="https://pharmeasy.in/legal/editorial-policy/dr-nikita-toshi-2" target="_blank" rel="noopener">Dr. Nikita Toshi</a> and <a href="https://pharmeasy.in/legal/editorial-policy/dr-avinav-gupta-165" target="_blank" rel="noopener">Dr. Avinav Gupta</a></span></span>
+    </div>
   </div>
 </section>
 
