@@ -251,6 +251,16 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" || e.keyCode === 27) { closeDrops(); closePanel(); } });
   }
 
+  // Monsoon 2026 season report promo (JS-only, just below the above-fold SSR twin). Byte-identical in
+  // mobile.js + desktop.js; styles in tokens.css (.fwreport). Links resolve from CITY_ROOT (/fever-watch/).
+  function reportCard() {
+    return '<a class="card fwreport" href="' + CITY_ROOT + 'monsoon-2026-report/">' +
+      '<img class="fwreport-img" src="' + CITY_ROOT + 'assets/img/og-monsoon-2026-report.jpg" width="1200" height="630" alt="" loading="lazy" decoding="async">' +
+      '<span class="fwreport-body"><span class="fwreport-eyebrow">New: Monsoon 2026 season report</span>' +
+      '<span class="fwreport-h">Dengue risk continued even after the rains</span>' +
+      '<span class="fwreport-s">See what 143 days of tracking across 209 cities revealed about dengue, malaria, chikungunya and typhoid.</span></span>' +
+      '<span class="fwreport-go">Read the report <span aria-hidden="true">&rarr;</span></span></a>';
+  }
   function render() {
     if (DIS) return renderDisease();
     var c = cityObj(state.cityId), b = c.blend;
@@ -262,7 +272,7 @@
       '<p class="searchnote loc-note">Updated ' + fmtDate(DATA.generated_at) + '. Available in select cities.</p>' +
       REVIEWBY +
       '<div class="wrap">' +
-        riskCard(c, b) + weatherCard(c) + breakdownCard(c) + actionsCard(c) + testCard(c) + leaderboardCard(c) +
+        riskCard(c, b) + weatherCard(c) + reportCard() + breakdownCard(c) + actionsCard(c) + testCard(c) + leaderboardCard(c) +
         '<section id="s-trend" class="fwtrend-host"></section>' + seasonCard(c) + faqCard() + readsCard() +
       '</div>';
     wireLeaderboard();

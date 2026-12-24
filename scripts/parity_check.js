@@ -81,9 +81,10 @@ function check(label, jsRel, pageHtml, locPath, preMarker, BREAK) {
 // --- HUB fixtures (always) ---
 const hub = loadPage(path.join("gulbarga", "index.html"));
 if (!hub) { console.error("hub page not built; run build_site.py first"); process.exit(2); }
-// MOBILE: SSR closes its pre after the weather card; the breakdown card is the first JS-only section.
+// MOBILE: SSR closes its pre after the weather card; the season-report promo (reportCard) is the first
+// JS-only section, right before the breakdown card.
 check("mobile hub", "mobile.js", hub, "/fever-watch/gulbarga/",
-  '<div class="fw-pre fw-pre-m">', '<div class="card"><h2 class="sectiontitle">Why this score?');
+  '<div class="fw-pre fw-pre-m">', '<a class="card fwreport"');
 // DESKTOP: SSR closes its pre after s-why; the .main wrapper is the first JS-only markup.
 check("desktop hub", "desktop.js", hub, "/fever-watch/gulbarga/",
   '<div class="fw-pre fw-pre-d">', '<div class="main">');

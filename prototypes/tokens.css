@@ -483,3 +483,30 @@ img, svg { max-width: 100%; }
 .disswitch-chip:hover { border-color: var(--pe-green); }
 .disswitch-chip.on { border-color: var(--pe-green); background: var(--pe-green-100); }
 .dsc-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+
+/* Monsoon 2026 season report promo card (reportCard() in mobile.js + desktop.js) */
+.fwreport { display: flex; align-items: center; gap: 18px; text-decoration: none; color: inherit;
+  background: linear-gradient(135deg, #EEF8F7 0%, #fff 62%); border-color: #CDE7E4;
+  transition: box-shadow .15s, border-color .15s, transform .15s; }
+.fwreport:hover { border-color: var(--pe-green); box-shadow: 0 8px 22px rgba(10, 83, 79, .12); transform: translateY(-1px); }
+.fwreport:focus-visible { outline: 3px solid var(--pe-green); outline-offset: 2px; }
+.fwreport-img { flex: 0 0 auto; display: block; width: 176px; height: auto; aspect-ratio: 1200 / 630; border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(10, 83, 79, .18); }
+.fwreport-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.fwreport-eyebrow { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--pe-green); }
+.fwreport-h { font-size: 17px; font-weight: 800; line-height: 1.3; color: var(--pe-ink); }
+.fwreport-s { font-size: 13.5px; line-height: 1.45; color: var(--pe-muted); }
+.fwreport-go { flex: 0 0 auto; background: var(--pe-green); color: #fff; font-size: 14px; font-weight: 700; border-radius: 999px;
+  padding: 10px 18px; white-space: nowrap; }
+.fwreport-go span { display: inline-block; transition: transform .15s; }
+.fwreport:hover .fwreport-go span { transform: translateX(3px); }
+@media (max-width: 819px), (pointer: coarse) {
+  .fwreport { flex-wrap: wrap; gap: 12px 14px; }
+  .fwreport-img { width: 104px; border-radius: 8px; }
+  .fwreport-body { flex: 1 1 0; }
+  .fwreport-h { font-size: 15.5px; }
+  .fwreport-s { font-size: 13px; }
+  .fwreport-go { flex: 1 1 100%; text-align: center; padding: 11px 16px; }
+}
+@media (min-width: 820px) and (pointer: fine) { .fwreport { margin-bottom: 30px; } }
+@media (prefers-reduced-motion: reduce) { .fwreport, .fwreport-go span { transition: none; } .fwreport:hover { transform: none; } }
