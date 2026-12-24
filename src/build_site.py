@@ -2178,7 +2178,8 @@ def write_robots(cfg: dict, env: str) -> None:
     _write("robots.txt", body)
 
 
-def write_sitemap(cfg: dict, cities: list, generated_at: str, diseases: list | None = None) -> None:
+def write_sitemap(cfg: dict, cities: list, generated_at: str, diseases: list | None = None,
+                  extra: list | None = None) -> None:
     base, lm = cfg["base_url"], iso_date(generated_at)
     rows = ['  <url><loc>' + esc(base) + '</loc><lastmod>' + lm + '</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>']
     for c in cities:
@@ -2190,6 +2191,10 @@ def write_sitemap(cfg: dict, cities: list, generated_at: str, diseases: list | N
             for d in diseases:
                 rows.append('  <url><loc>' + esc(base + c["id"] + "/" + d["id"] + "/") + '</loc><lastmod>' + lm
                             + '</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>')
+    # Static pages built alongside the cities (the season report): (path, lastmod, changefreq, priority).
+    for path, lmod, freq, prio in (extra or []):
+        rows.append('  <url><loc>' + esc(base + path) + '</loc><lastmod>' + lmod + '</lastmod><changefreq>'
+                    + freq + '</changefreq><priority>' + prio + '</priority></url>')
     body = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             + "\n".join(rows) + "\n</urlset>\n")
     _write("sitemap.xml", body)
@@ -2321,13 +2326,14 @@ def main() -> int:
         print("WARNING: monsoon-2026-report NOT built: %s" % exc, file=sys.stderr)
 
     write_robots(cfg, env)
-    write_sitemap(cfg, cities, grid.get("generated_at", ""), diseases)
+    extra = [(build_report.SLUG + "/", build_report.PUBLISHED, "monthly", "0.7")] if n_reports else []
+    write_sitemap(cfg, cities, grid.get("generated_at", ""), diseases, extra)
     write_manifest(cfg)
 
     n_pages = len(cities) + 1 + n_children
     print("Wrote %d pages (1 landing + %d cities + %d disease children) + %d report -> %s"
           % (n_pages, len(cities), n_children, n_reports, DIST))
-    print("robots.txt (%s), sitemap.xml (%d urls), site.webmanifest written." % (env, n_pages))
+    print("robots.txt (%s), sitemap.xml (%d urls), site.webmanifest written." % (env, n_pages + len(extra)))
     return 0
 
 

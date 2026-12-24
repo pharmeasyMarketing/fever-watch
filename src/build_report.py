@@ -87,9 +87,34 @@ def render(cfg: dict, env: str, header_html: str, footer_html: str, gtm_head: st
 
     canonical = cfg["base_url"] + SLUG + "/"
     robots = "index,follow,max-image-preview:large" if env == "production" else "noindex,nofollow"
-    seo = ('<link rel="canonical" href="' + html.escape(canonical) + '">\n'
+    e = html.escape
+    title = re.search(r"<title>(.*?)</title>", src, re.S).group(1).strip()
+    og_img = cfg["base_url"] + cfg.get("og_image", "assets/img/og-fever-watch.png")
+    og_alt = "Monsoon 2026 Fever Watch season report by PharmEasy"
+    og_desc_m = re.search(r'<meta property="og:description" content="([^"]*)">', src)
+    og_desc = og_desc_m.group(1) if og_desc_m else ""
+    ts = PUBLISHED + "T09:00:00+05:30"
+    seo = ('<link rel="canonical" href="' + e(canonical) + '">\n'
            '<meta name="robots" content="' + robots + '">\n'
-           '<meta property="og:url" content="' + html.escape(canonical) + '">\n'
+           '<meta name="author" content="PharmEasy">\n'
+           '<meta property="og:type" content="article">\n'
+           '<meta property="og:site_name" content="' + e(cfg["site_name"]) + '">\n'
+           '<meta property="og:locale" content="' + cfg.get("locale", "en_IN") + '">\n'
+           '<meta property="og:title" content="' + title + '">\n'
+           '<meta property="og:url" content="' + e(canonical) + '">\n'
+           '<meta property="og:image" content="' + e(og_img) + '">\n'
+           '<meta property="og:image:type" content="image/png">\n'
+           '<meta property="og:image:width" content="' + str(cfg.get("og_image_width", 1200)) + '">\n'
+           '<meta property="og:image:height" content="' + str(cfg.get("og_image_height", 630)) + '">\n'
+           '<meta property="og:image:alt" content="' + e(og_alt) + '">\n'
+           '<meta property="article:published_time" content="' + ts + '">\n'
+           '<meta property="article:modified_time" content="' + ts + '">\n'
+           '<meta property="article:publisher" content="' + e(cfg["publisher"]["url"]) + '">\n'
+           '<meta name="twitter:card" content="summary_large_image">\n'
+           '<meta name="twitter:title" content="' + title + '">\n'
+           '<meta name="twitter:description" content="' + og_desc + '">\n'
+           '<meta name="twitter:image" content="' + e(og_img) + '">\n'
+           '<meta name="twitter:image:alt" content="' + e(og_alt) + '">\n'
            '<link rel="icon" href="../assets/img/favicon.ico" sizes="any">\n'
            '<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">\n'
            '<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">')
@@ -105,11 +130,13 @@ def render(cfg: dict, env: str, header_html: str, footer_html: str, gtm_head: st
     pub = cfg["publisher"]
     org = {"@type": "Organization", "@id": base + "#organization", "name": pub["name"], "url": pub["url"],
            "logo": pub.get("logo"), "sameAs": list(pub.get("sameAs", []))}
-    title = re.search(r"<title>(.*?)</title>", src, re.S).group(1).strip()
     desc_m = re.search(r'<meta name="description" content="([^"]*)"', src)
     article = {"@type": "Article", "@id": canonical + "#article", "mainEntityOfPage": canonical, "url": canonical,
                "headline": html.unescape(title), "inLanguage": cfg.get("language", "en-IN"),
-               "datePublished": PUBLISHED + "T09:00:00+05:30", "dateModified": PUBLISHED + "T09:00:00+05:30",
+               "datePublished": ts, "dateModified": ts,
+               "image": {"@type": "ImageObject", "url": og_img, "width": cfg.get("og_image_width", 1200),
+                         "height": cfg.get("og_image_height", 630)},
+               "breadcrumb": {"@id": canonical + "#breadcrumb"},
                "author": {"@id": base + "#organization"}, "publisher": {"@id": base + "#organization"},
                "isPartOf": {"@id": base + "#website"},
                "reviewedBy": [{"@type": "Person", "@id": r["url"] + "#person", "name": r["name"], "url": r["url"],
@@ -117,8 +144,13 @@ def render(cfg: dict, env: str, header_html: str, footer_html: str, gtm_head: st
     if desc_m:
         article["description"] = html.unescape(desc_m.group(1))
     website = {"@type": "WebSite", "@id": base + "#website", "name": cfg["site_name"], "url": base,
+               "inLanguage": cfg.get("language", "en-IN"),
                "publisher": {"@id": base + "#organization"}}
-    ld = json.dumps({"@context": "https://schema.org", "@graph": [org, website, article]},
+    crumbs = {"@type": "BreadcrumbList", "@id": canonical + "#breadcrumb", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": pub["name"], "item": pub["url"] + "/"},
+        {"@type": "ListItem", "position": 2, "name": cfg["site_name"], "item": base},
+        {"@type": "ListItem", "position": 3, "name": "Monsoon 2026 season report", "item": canonical}]}
+    ld = json.dumps({"@context": "https://schema.org", "@graph": [org, website, article, crumbs]},
                     ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     seo += '\n<script type="application/ld+json">' + ld + "</script>"
     src = src.replace("__HEAD_SEO__", seo)
