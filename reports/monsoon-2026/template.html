@@ -63,7 +63,7 @@ a{color:var(--pe-green)}
 .stat-ic{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:var(--pe-green-100);color:var(--pe-green-dark);margin-bottom:10px}
 .stat b{display:block;font-size:30px;font-weight:800;color:var(--pe-green-dark);line-height:1.1;letter-spacing:-.01em}
 .stat > span:not(.stat-ic){display:block;font-size:13px;color:var(--pe-ink-2);line-height:1.45;margin-top:5px}
-.signals-strip{display:flex;align-items:center;gap:18px;margin-top:18px;padding:14px 16px;background:var(--pe-bg);border-radius:var(--radius-sm)}
+.signals-strip{display:flex;align-items:center;gap:16px;margin-top:16px;padding-top:14px;border-top:1px solid var(--pe-bg-2)}
 /* City risk CTA: a band across the bottom of the at-a-glance card */
 .city-cta{position:relative;overflow:hidden;isolation:isolate;margin:18px -28px -22px;padding:20px 28px 16px;border-radius:0 0 var(--radius-lg) var(--radius-lg);background:radial-gradient(90% 160% at 100% 0%,rgba(21,172,165,.95) 0%,rgba(21,172,165,0) 60%),linear-gradient(135deg,#08423F 0%,var(--pe-green-dark) 45%,var(--pe-green) 100%);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
 .city-cta::after{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1.2px);background-size:14px 14px;-webkit-mask-image:linear-gradient(100deg,transparent 35%,#000 85%);mask-image:linear-gradient(100deg,transparent 35%,#000 85%)}
@@ -94,13 +94,14 @@ a{color:var(--pe-green)}
 .city-chips a{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;color:#fff;text-decoration:none;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:var(--pill);padding:5px 11px 5px 9px;transition:background .12s,border-color .12s}
 .city-chips a svg{color:var(--pe-gold);opacity:.9}
 .city-chips a:hover{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.45)}
-.signals-lead{display:flex;align-items:center;gap:8px;margin:0;flex:0 0 auto}
-.signals-lead b{font-size:26px;font-weight:800;color:var(--pe-green-dark);line-height:1}
-.signals-lead span{font-size:13px;font-weight:700;color:var(--pe-ink);line-height:1.25;max-width:80px}
-.signal-pills{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;flex:1}
-.signal-pills li{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--pe-line);border-radius:var(--pill);padding:5px 14px 5px 5px;font-size:13.5px;font-weight:600;color:var(--pe-ink)}
-.pill-ic .stat-ic{width:26px;height:26px;border-radius:50%;margin:0;background:var(--bg);color:var(--c)}
-.pill-ic svg{width:15px;height:15px}
+.signals-lead{display:flex;align-items:center;gap:7px;margin:0;flex:0 0 auto}
+.signals-lead b{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--pe-green-dark);color:#fff;font-size:12px;font-weight:800;line-height:1}
+.signals-lead span{font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--pe-muted);white-space:nowrap}
+.signal-pills{list-style:none;margin:0;padding:0;display:flex;align-items:center;flex:1;min-width:0}
+.signal-pills li{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:var(--pe-ink);padding:0 14px;border-left:1px solid var(--pe-line);white-space:nowrap}
+.signal-pills li:first-child{border-left:0;padding-left:0}
+.pill-ic .stat-ic{width:24px;height:24px;border-radius:7px;margin:0;background:var(--bg);color:var(--c)}
+.pill-ic svg{width:14px;height:14px}
 
 /* Shell: Quick Links sidebar + content (desktop), single column below 1100px like the city page */
 .shell{max-width:880px;margin:0 auto;padding:0 20px}
@@ -263,7 +264,7 @@ h2.section{font-size:24px;line-height:1.3;margin:38px 0 6px;font-weight:800;colo
   .stat:nth-child(odd){border-left:0;padding-left:0}
   .stat b{font-size:26px}
   .stat-ic{width:30px;height:30px;margin-bottom:8px}
-  .signals-strip{flex-direction:column;align-items:flex-start;gap:10px;padding:14px}
+  .signals-strip{flex-direction:column;align-items:stretch;gap:10px;margin-top:14px;padding-top:12px}
   .city-cta{margin:18px -18px -18px;padding:18px 18px 16px}
   .city-radar{right:30px;top:58px}
   .city-cta-copy{max-width:none}
@@ -271,8 +272,9 @@ h2.section{font-size:24px;line-height:1.3;margin:38px 0 6px;font-weight:800;colo
   .city-cta-h{font-size:18.5px}
   .city-cta-btn{justify-content:space-between;padding:8px 8px 8px 20px}
   .signals-lead span{max-width:none}
-  .signal-pills{flex-direction:column;width:100%}
-  .signal-pills li{width:100%}
+  .signal-pills{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-items:stretch}
+  .signal-pills li{flex-direction:column;justify-content:flex-start;gap:6px;padding:10px 6px;border:0;border-radius:10px;background:var(--pe-bg);font-size:12px;line-height:1.3;text-align:center;white-space:normal}
+  .signal-pills li:first-child{padding-left:6px}
   .signals{grid-template-columns:1fr}
   .signs{grid-template-columns:1fr}
   .finding{padding:20px 18px 16px}
