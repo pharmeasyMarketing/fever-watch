@@ -89,8 +89,13 @@ def render(cfg: dict, env: str, header_html: str, footer_html: str, gtm_head: st
     robots = "index,follow,max-image-preview:large" if env == "production" else "noindex,nofollow"
     e = html.escape
     title = re.search(r"<title>(.*?)</title>", src, re.S).group(1).strip()
-    og_img = cfg["base_url"] + cfg.get("og_image", "assets/img/og-fever-watch.png")
-    og_alt = "Monsoon 2026 Fever Watch season report by PharmEasy"
+    # Dedicated share card, made by reports/monsoon-2026/make_og.py (committed; re-run it if the copy changes)
+    og_rel = "assets/img/og-monsoon-2026-report.jpg"
+    if not os.path.exists(os.path.join(ROOT, og_rel)):
+        raise ValueError("missing share card %s: run reports/monsoon-2026/make_og.py" % og_rel)
+    og_img = cfg["base_url"] + og_rel
+    og_alt = ("Monsoon 2026 Fever Watch season report by PharmEasy: dengue risk continued even after the rains, "
+              "tracked across 209 cities for 143 days")
     og_desc_m = re.search(r'<meta property="og:description" content="([^"]*)">', src)
     og_desc = og_desc_m.group(1) if og_desc_m else ""
     ts = PUBLISHED + "T09:00:00+05:30"
@@ -103,9 +108,9 @@ def render(cfg: dict, env: str, header_html: str, footer_html: str, gtm_head: st
            '<meta property="og:title" content="' + title + '">\n'
            '<meta property="og:url" content="' + e(canonical) + '">\n'
            '<meta property="og:image" content="' + e(og_img) + '">\n'
-           '<meta property="og:image:type" content="image/png">\n'
-           '<meta property="og:image:width" content="' + str(cfg.get("og_image_width", 1200)) + '">\n'
-           '<meta property="og:image:height" content="' + str(cfg.get("og_image_height", 630)) + '">\n'
+           '<meta property="og:image:type" content="image/jpeg">\n'
+           '<meta property="og:image:width" content="1200">\n'
+           '<meta property="og:image:height" content="630">\n'
            '<meta property="og:image:alt" content="' + e(og_alt) + '">\n'
            '<meta property="article:published_time" content="' + ts + '">\n'
            '<meta property="article:modified_time" content="' + ts + '">\n'
@@ -134,8 +139,7 @@ def render(cfg: dict, env: str, header_html: str, footer_html: str, gtm_head: st
     article = {"@type": "Article", "@id": canonical + "#article", "mainEntityOfPage": canonical, "url": canonical,
                "headline": html.unescape(title), "inLanguage": cfg.get("language", "en-IN"),
                "datePublished": ts, "dateModified": ts,
-               "image": {"@type": "ImageObject", "url": og_img, "width": cfg.get("og_image_width", 1200),
-                         "height": cfg.get("og_image_height", 630)},
+               "image": {"@type": "ImageObject", "url": og_img, "width": 1200, "height": 630},
                "breadcrumb": {"@id": canonical + "#breadcrumb"},
                "author": {"@id": base + "#organization"}, "publisher": {"@id": base + "#organization"},
                "isPartOf": {"@id": base + "#website"},

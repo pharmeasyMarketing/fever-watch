@@ -15,3 +15,7 @@ so it ships with every staging and production deploy. Live URL: `https://pharmea
 Robots follow `SITE_ENV` like every page (staging = noindex). GTM is copied from `PAGE`. A build error here
 prints a WARNING and skips the report; it never blocks the daily city deploy. No em/en dashes or middots
 (the builder refuses them).
+
+## Share card
+
+`make_og.py` renders `assets/img/og-monsoon-2026-report.jpg` (1200x630), used for og:image, twitter:image and the Article schema image. It is committed, not rebuilt daily: re-run `python3 reports/monsoon-2026/make_og.py` if the title, finding or season data change. It needs Pillow and the build-only Inter fonts in `tools/fonts/`.
