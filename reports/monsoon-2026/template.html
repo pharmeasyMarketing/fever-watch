@@ -56,17 +56,6 @@ a{color:var(--pe-green)}
 .stat b{display:block;font-size:30px;font-weight:800;color:var(--pe-green-dark);line-height:1.1;letter-spacing:-.01em}
 .stat > span:not(.stat-ic){display:block;font-size:13px;color:var(--pe-ink-2);line-height:1.45;margin-top:5px}
 .signals-strip{display:flex;align-items:center;gap:16px;margin-top:16px;padding-top:14px;border-top:1px solid var(--pe-bg-2)}
-/* City risk nudge: one slim row at the foot of the at-a-glance card */
-.city-nudge{display:flex;align-items:center;gap:12px;margin:6px 0 34px;padding:10px 10px 10px 18px;border-radius:var(--pill);background:linear-gradient(135deg,var(--pe-green-dark),var(--pe-green));color:#fff;text-decoration:none;box-shadow:0 6px 16px rgba(10,83,79,.18);transition:box-shadow .15s,transform .15s}
-.city-nudge:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(10,83,79,.24)}
-.city-nudge:focus-visible{outline:3px solid var(--pe-gold);outline-offset:3px}
-.live-dot{flex:0 0 auto;width:8px;height:8px;border-radius:50%;background:var(--pe-gold);box-shadow:0 0 0 0 rgba(239,208,108,.7);animation:livepulse 1.8s ease-out infinite}
-@keyframes livepulse{70%{box-shadow:0 0 0 7px rgba(239,208,108,0)}100%{box-shadow:0 0 0 0 rgba(239,208,108,0)}}
-@media (prefers-reduced-motion:reduce){.live-dot{animation:none}}
-.city-nudge-t{flex:1;min-width:0;font-size:15px;font-weight:700;line-height:1.3}
-.city-nudge-go{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;background:var(--pe-gold);color:#3B3000;font-size:13.5px;font-weight:800;border-radius:var(--pill);padding:9px 16px;white-space:nowrap}
-.city-nudge-go span{display:inline-block;transition:transform .15s}
-.city-nudge:hover .city-nudge-go span{transform:translateX(3px)}
 .signals-lead{display:flex;align-items:center;gap:7px;margin:0;flex:0 0 auto}
 .signals-lead b{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--pe-green-dark);color:#fff;font-size:12px;font-weight:800;line-height:1}
 .signals-lead span{font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--pe-muted);white-space:nowrap}
@@ -242,9 +231,6 @@ h2.section{font-size:24px;line-height:1.3;margin:38px 0 6px;font-weight:800;colo
   .stat b{font-size:26px}
   .stat-ic{width:30px;height:30px;margin-bottom:8px}
   .signals-strip{flex-direction:column;align-items:stretch;gap:10px;margin-top:14px;padding-top:12px}
-  .city-nudge{margin:4px 0 28px;padding:12px 12px 12px 16px;border-radius:16px;flex-wrap:wrap;gap:10px}
-  .city-nudge-t{font-size:14.5px}
-  .city-nudge-go{flex:1 1 100%;justify-content:center;padding:10px 14px}
   .signals-lead span{max-width:none}
   .signal-pills{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-items:stretch}
   .signal-pills li{flex-direction:column;justify-content:flex-start;gap:6px;padding:10px 6px;border:0;border-radius:10px;background:var(--pe-bg);font-size:12px;line-height:1.3;text-align:center;white-space:normal}
@@ -313,12 +299,6 @@ __CHROME_HEADER__
     <p>The findings offer interesting insights into how the lab reports of dengue, malaria, chikungunya, and typhoid showed up this year, which regions saw changing trends, and why staying alert beyond the monsoon matters.</p>
     <p class="letslook">Let's take a look.</p>
   </section>
-
-  <a class="city-nudge" href="https://pharmeasy.in/fever-watch/">
-    <span class="live-dot" aria-hidden="true"></span>
-    <span class="city-nudge-t">How risky is it in your city right now?</span>
-    <span class="city-nudge-go">View fever risk in your city <span aria-hidden="true">&rarr;</span></span>
-  </a>
 
   <h2 class="section">What did Fever Watch reveal this monsoon?</h2>
   <p class="section-sub">Here are some of the key observations from the season:</p>
