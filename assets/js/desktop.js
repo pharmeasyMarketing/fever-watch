@@ -269,12 +269,26 @@
   // Monsoon 2026 season report promo (JS-only, just below the above-fold SSR twin). Byte-identical in
   // mobile.js + desktop.js; styles in tokens.css (.fwreport). Links resolve from CITY_ROOT (/fever-watch/).
   function reportCard() {
+    // Teaser for the frozen Monsoon 2026 report. The sparklines are the report's real weekly series
+    // (reports/monsoon-2026/season_data.json weather_mosquito.ty + labs_dengue.ty, 1 Jun to 19 Oct),
+    // each min-max scaled on its own axis, sharing one time axis so the 10-week peak lag is visible.
     return '<a class="card fwreport" href="' + CITY_ROOT + 'monsoon-2026-report/">' +
-      '<img class="fwreport-img" src="' + CITY_ROOT + 'assets/img/og-monsoon-2026-report.jpg" width="1200" height="630" alt="" loading="lazy" decoding="async">' +
-      '<span class="fwreport-body"><span class="fwreport-eyebrow">New: Monsoon 2026 season report</span>' +
-      '<span class="fwreport-h">Dengue risk continued even after the rains</span>' +
-      '<span class="fwreport-s">See what 143 days of tracking across 209 cities revealed about dengue, malaria, chikungunya and typhoid.</span></span>' +
-      '<span class="fwreport-go">Read the report <span aria-hidden="true">&rarr;</span></span></a>';
+      '<span class="fwr-top"><span class="fwr-tag">New report</span></span>' +
+      '<span class="fwr-h">Dengue risk continued even after the rains</span>' +
+      '<span class="fwr-chart" aria-hidden="true">' +
+      '<span class="fwr-row"><span class="fwr-lab"><i class="fwr-key w"></i>Breeding weather</span>' +
+      '<svg class="fwr-spark w" viewBox="0 0 140 30" preserveAspectRatio="none">' +
+      '<polygon points="0.0,27.0 7.0,23.2 14.0,24.9 21.0,24.2 28.0,25.1 35.0,15.6 42.0,11.1 49.0,8.5 56.0,5.7 63.0,3.9 70.0,3.0 77.0,5.8 84.0,7.3 91.0,8.0 98.0,9.5 105.0,6.8 112.0,6.1 119.0,8.4 126.0,16.3 133.0,18.7 140.0,21.0 140,30 0,30"/>' +
+      '<polyline points="0.0,27.0 7.0,23.2 14.0,24.9 21.0,24.2 28.0,25.1 35.0,15.6 42.0,11.1 49.0,8.5 56.0,5.7 63.0,3.9 70.0,3.0 77.0,5.8 84.0,7.3 91.0,8.0 98.0,9.5 105.0,6.8 112.0,6.1 119.0,8.4 126.0,16.3 133.0,18.7 140.0,21.0"/>' +
+      '<path d="M70 3h0"/></svg><span class="fwr-pk">Peak 10 Aug</span></span>' +
+      '<span class="fwr-row"><span class="fwr-lab"><i class="fwr-key d"></i>Dengue positivity</span>' +
+      '<svg class="fwr-spark d" viewBox="0 0 140 30" preserveAspectRatio="none">' +
+      '<polygon points="35.0,27.0 42.0,26.6 49.0,25.9 56.0,25.6 63.0,22.7 70.0,20.9 77.0,21.0 84.0,17.8 91.0,15.1 98.0,13.0 105.0,11.2 112.0,9.2 119.0,5.2 126.0,4.9 133.0,3.8 140.0,3.0 140,30 35,30"/>' +
+      '<polyline points="35.0,27.0 42.0,26.6 49.0,25.9 56.0,25.6 63.0,22.7 70.0,20.9 77.0,21.0 84.0,17.8 91.0,15.1 98.0,13.0 105.0,11.2 112.0,9.2 119.0,5.2 126.0,4.9 133.0,3.8 140.0,3.0"/>' +
+      '<path d="M140 3h0"/></svg><span class="fwr-pk">Peak 19 Oct</span></span>' +
+      '</span>' +
+      '<span class="fwr-foot"><span class="fwr-gap">The two peaks came 10 weeks apart</span>' +
+      '<span class="fwr-go">Read the report <span aria-hidden="true">&rarr;</span></span></span></a>';
   }
   function render() {
     if (DIS) return renderDisease();
