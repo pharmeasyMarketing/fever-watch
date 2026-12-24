@@ -64,36 +64,17 @@ a{color:var(--pe-green)}
 .stat b{display:block;font-size:30px;font-weight:800;color:var(--pe-green-dark);line-height:1.1;letter-spacing:-.01em}
 .stat > span:not(.stat-ic){display:block;font-size:13px;color:var(--pe-ink-2);line-height:1.45;margin-top:5px}
 .signals-strip{display:flex;align-items:center;gap:16px;margin-top:16px;padding-top:14px;border-top:1px solid var(--pe-bg-2)}
-/* City risk CTA: a band across the bottom of the at-a-glance card */
-.city-cta{position:relative;overflow:hidden;isolation:isolate;margin:18px -28px -22px;padding:20px 28px 16px;border-radius:0 0 var(--radius-lg) var(--radius-lg);background:radial-gradient(90% 160% at 100% 0%,rgba(21,172,165,.95) 0%,rgba(21,172,165,0) 60%),linear-gradient(135deg,#08423F 0%,var(--pe-green-dark) 45%,var(--pe-green) 100%);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
-.city-cta::after{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1.2px);background-size:14px 14px;-webkit-mask-image:linear-gradient(100deg,transparent 35%,#000 85%);mask-image:linear-gradient(100deg,transparent 35%,#000 85%)}
-.city-radar{position:absolute;right:118px;top:50%;width:0;height:0;z-index:-1;pointer-events:none}
-.city-radar i{position:absolute;left:0;top:0;border:1px solid rgba(239,208,108,.28);border-radius:50%;transform:translate(-50%,-50%)}
-.city-radar i:nth-child(1){width:150px;height:150px}
-.city-radar i:nth-child(2){width:250px;height:250px;border-color:rgba(239,208,108,.18)}
-.city-radar i:nth-child(3){width:360px;height:360px;border-color:rgba(239,208,108,.10)}
-.city-radar b{position:absolute;left:0;top:0;width:150px;height:150px;border-radius:50%;transform:translate(-50%,-50%) scale(.3);border:2px solid rgba(239,208,108,.45);opacity:0;animation:radar 3.2s ease-out infinite}
-@keyframes radar{0%{transform:translate(-50%,-50%) scale(.3);opacity:.9}100%{transform:translate(-50%,-50%) scale(2.4);opacity:0}}
-.city-cta-top{display:flex;align-items:center;justify-content:space-between;gap:24px}
-.city-cta-copy{min-width:0;max-width:430px}
-.live-tag{display:inline-flex;align-items:center;gap:7px;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--pe-gold);background:rgba(239,208,108,.12);border:1px solid rgba(239,208,108,.35);border-radius:var(--pill);padding:3px 10px 3px 8px}
-.live-dot{width:7px;height:7px;border-radius:50%;background:var(--pe-gold);box-shadow:0 0 0 0 rgba(239,208,108,.7);animation:livepulse 1.8s ease-out infinite}
+/* City risk nudge: one slim row at the foot of the at-a-glance card */
+.city-nudge{display:flex;align-items:center;gap:12px;margin:6px 0 34px;padding:10px 10px 10px 18px;border-radius:var(--pill);background:linear-gradient(135deg,var(--pe-green-dark),var(--pe-green));color:#fff;text-decoration:none;box-shadow:0 6px 16px rgba(10,83,79,.18);transition:box-shadow .15s,transform .15s}
+.city-nudge:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(10,83,79,.24)}
+.city-nudge:focus-visible{outline:3px solid var(--pe-gold);outline-offset:3px}
+.live-dot{flex:0 0 auto;width:8px;height:8px;border-radius:50%;background:var(--pe-gold);box-shadow:0 0 0 0 rgba(239,208,108,.7);animation:livepulse 1.8s ease-out infinite}
 @keyframes livepulse{70%{box-shadow:0 0 0 7px rgba(239,208,108,0)}100%{box-shadow:0 0 0 0 rgba(239,208,108,0)}}
-@media (prefers-reduced-motion:reduce){.live-dot,.city-radar b{animation:none}}
-.city-cta-h{font-size:21px;font-weight:800;line-height:1.25;letter-spacing:-.01em;margin:10px 0 6px;color:#fff}
-.city-cta-s{font-size:13.5px;line-height:1.6;margin:0;color:rgba(255,255,255,.82)}
-.dz{white-space:nowrap;color:#fff;font-weight:600}
-.dz::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--d);margin:0 5px 1px 1px;vertical-align:middle;box-shadow:0 0 0 2px rgba(255,255,255,.14)}
-.city-cta-btn{position:relative;flex:0 0 auto;display:inline-flex;align-items:center;gap:10px;background:linear-gradient(180deg,#F6DC86,var(--pe-gold));color:#3B3000;font-weight:800;font-size:15px;text-decoration:none;border-radius:var(--pill);padding:8px 8px 8px 22px;box-shadow:0 8px 20px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.6);transition:transform .15s,box-shadow .15s}
-.city-cta-btn > span{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#3B3000;color:var(--pe-gold);font-size:16px;transition:transform .15s}
-.city-cta-btn:hover{transform:translateY(-1px);box-shadow:0 12px 26px rgba(0,0,0,.26),inset 0 1px 0 rgba(255,255,255,.6)}
-.city-cta-btn:hover > span{transform:translateX(3px)}
-.city-cta-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.city-chips{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.14)}
-.city-chips > span{font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-right:4px}
-.city-chips a{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;color:#fff;text-decoration:none;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:var(--pill);padding:5px 11px 5px 9px;transition:background .12s,border-color .12s}
-.city-chips a svg{color:var(--pe-gold);opacity:.9}
-.city-chips a:hover{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.45)}
+@media (prefers-reduced-motion:reduce){.live-dot{animation:none}}
+.city-nudge-t{flex:1;min-width:0;font-size:15px;font-weight:700;line-height:1.3}
+.city-nudge-go{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;background:var(--pe-gold);color:#3B3000;font-size:13.5px;font-weight:800;border-radius:var(--pill);padding:9px 16px;white-space:nowrap}
+.city-nudge-go span{display:inline-block;transition:transform .15s}
+.city-nudge:hover .city-nudge-go span{transform:translateX(3px)}
 .signals-lead{display:flex;align-items:center;gap:7px;margin:0;flex:0 0 auto}
 .signals-lead b{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--pe-green-dark);color:#fff;font-size:12px;font-weight:800;line-height:1}
 .signals-lead span{font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--pe-muted);white-space:nowrap}
@@ -265,12 +246,9 @@ h2.section{font-size:24px;line-height:1.3;margin:38px 0 6px;font-weight:800;colo
   .stat b{font-size:26px}
   .stat-ic{width:30px;height:30px;margin-bottom:8px}
   .signals-strip{flex-direction:column;align-items:stretch;gap:10px;margin-top:14px;padding-top:12px}
-  .city-cta{margin:18px -18px -18px;padding:18px 18px 16px}
-  .city-radar{right:30px;top:58px}
-  .city-cta-copy{max-width:none}
-  .city-cta-top{flex-direction:column;align-items:stretch;gap:14px}
-  .city-cta-h{font-size:18.5px}
-  .city-cta-btn{justify-content:space-between;padding:8px 8px 8px 20px}
+  .city-nudge{margin:4px 0 28px;padding:12px 12px 12px 16px;border-radius:16px;flex-wrap:wrap;gap:10px}
+  .city-nudge-t{font-size:14.5px}
+  .city-nudge-go{flex:1 1 100%;justify-content:center;padding:10px 14px}
   .signals-lead span{max-width:none}
   .signal-pills{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-items:stretch}
   .signal-pills li{flex-direction:column;justify-content:flex-start;gap:6px;padding:10px 6px;border:0;border-radius:10px;background:var(--pe-bg);font-size:12px;line-height:1.3;text-align:center;white-space:normal}
@@ -324,18 +302,6 @@ __CHROME_HEADER__
         <li style="--c:#3661B0;--bg:#E6EDF9"><span class="pill-ic"><span class="stat-ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/></svg></span></span>Diagnostic test results</li>
       </ul>
     </div>
-    <div class="city-cta">
-      <span class="city-radar" aria-hidden="true"><i></i><i></i><i></i><b></b></span>
-      <div class="city-cta-top">
-        <div class="city-cta-copy">
-          <span class="live-tag"><span class="live-dot" aria-hidden="true"></span>Live today</span>
-          <p class="city-cta-h">How risky is it in your city right now?</p>
-          <p class="city-cta-s">Fever Watch scores <span class="dz" style="--d:#F1839D">dengue</span>, <span class="dz" style="--d:#A99CF0">malaria</span>, <span class="dz" style="--d:#46CFE7">chikungunya</span> and <span class="dz" style="--d:#7FA6F5">typhoid</span> risk every day for your city.</p>
-        </div>
-        <a class="city-cta-btn" href="https://pharmeasy.in/fever-watch/">View fever risk in your city <span aria-hidden="true">&rarr;</span></a>
-      </div>
-      <div class="city-chips"><span>Popular cities</span><a href="https://pharmeasy.in/fever-watch/mumbai/"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Mumbai</a><a href="https://pharmeasy.in/fever-watch/delhi/"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Delhi</a><a href="https://pharmeasy.in/fever-watch/bengaluru/"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Bengaluru</a><a href="https://pharmeasy.in/fever-watch/kolkata/"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Kolkata</a><a href="https://pharmeasy.in/fever-watch/chennai/"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Chennai</a><a href="https://pharmeasy.in/fever-watch/hyderabad/"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Hyderabad</a><a href="https://pharmeasy.in/fever-watch/pune/"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Pune</a></div>
-    </div>
   </div>
 </div>
 
@@ -347,6 +313,12 @@ __CHROME_HEADER__
     <p>The findings offer interesting insights into how the lab reports of dengue, malaria, chikungunya, and typhoid showed up this year, which regions saw changing trends, and why staying alert beyond the monsoon matters.</p>
     <p class="letslook">Let's take a look.</p>
   </section>
+
+  <a class="city-nudge" href="https://pharmeasy.in/fever-watch/">
+    <span class="live-dot" aria-hidden="true"></span>
+    <span class="city-nudge-t">How risky is it in your city right now?</span>
+    <span class="city-nudge-go">View fever risk in your city <span aria-hidden="true">&rarr;</span></span>
+  </a>
 
   <h2 class="section">What did Fever Watch reveal this monsoon?</h2>
   <p class="section-sub">Here are some of the key observations from the season:</p>
