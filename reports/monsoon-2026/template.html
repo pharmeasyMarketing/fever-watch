@@ -81,7 +81,8 @@ a{color:var(--pe-green)}
 [id^="s-"]{scroll-margin-top:78px}
 @media (max-width:819px){ [id^="s-"]{scroll-margin-top:68px} }
 /* Quick Links card (shared by the desktop sidebar and the mobile sheet) */
-.toc-card{background:#fff;border:1px solid var(--pe-line);border-radius:16px;box-shadow:0 4px 14px rgba(10,83,79,.06);padding:16px 10px 12px;max-height:calc(100vh - 108px);overflow-y:auto;scrollbar-width:thin}
+.toc-card{background:#fff;border:1px solid var(--pe-line);border-radius:16px;box-shadow:0 4px 14px rgba(10,83,79,.06);padding:16px 10px 12px;max-height:calc(100vh - 108px);overflow-y:auto;scrollbar-width:none;-ms-overflow-style:none}
+.toc-card::-webkit-scrollbar{display:none}
 .toc-head{padding:0 10px}
 .toc h2{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--pe-ink);margin:0}
 .toc-progress{height:3px;background:var(--pe-bg-2);border-radius:99px;margin:10px 10px 4px;overflow:hidden}
