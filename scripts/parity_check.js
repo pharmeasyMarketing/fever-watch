@@ -66,7 +66,9 @@ function check(label, jsRel, pageHtml, locPath, preMarker, BREAK) {
   let i = 0;
   const n = Math.min(appHTML.length, ssrInner.length);
   while (i < n && appHTML[i] === ssrInner[i]) i++;
-  const jsBreakAt = appHTML.indexOf(BREAK);
+  // BREAK may list alternatives (e.g. an optional promo card): the first one present in the JS output wins.
+  const jsBreakAt = [].concat(BREAK).map(function (b) { return appHTML.indexOf(b); }).filter(function (x) { return x >= 0; })
+    .reduce(function (a, b) { return a < 0 ? b : Math.min(a, b); }, -1);
   console.log("[" + label + "] common prefix length:", i, " js length:", appHTML.length, " js break at:", jsBreakAt);
   if (i >= jsBreakAt && jsBreakAt > 0) {
     console.log("[" + label + "] PARITY OK: the above-the-fold SSR twin is byte-identical; divergence begins at the first JS-only section.");
@@ -84,7 +86,7 @@ if (!hub) { console.error("hub page not built; run build_site.py first"); proces
 // MOBILE: SSR closes its pre after the weather card; the season-report promo (reportCard) is the first
 // JS-only section, right before the breakdown card.
 check("mobile hub", "mobile.js", hub, "/fever-watch/gulbarga/",
-  '<div class="fw-pre fw-pre-m">', '<a class="card fwreport"');
+  '<div class="fw-pre fw-pre-m">', ['<a class="card fwreport"', '<div class="card"><h2 class="sectiontitle">Why this score?']);
 // DESKTOP: SSR closes its pre after s-why; the .main wrapper is the first JS-only markup.
 check("desktop hub", "desktop.js", hub, "/fever-watch/gulbarga/",
   '<div class="fw-pre fw-pre-d">', '<div class="main">');

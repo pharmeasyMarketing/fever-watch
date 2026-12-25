@@ -253,6 +253,8 @@
 
   // Monsoon 2026 season report promo (JS-only, just below the above-fold SSR twin). Byte-identical in
   // mobile.js + desktop.js; styles in tokens.css (.fwreport). Links resolve from CITY_ROOT (/fever-watch/).
+  // Season-report promo. HIDDEN until 1 Jan 2027 (requested 25 Dec 2026): its call in render() is commented
+  // out; to restore, uncomment it there (both flows) together with build_report.INDEXABLE = True.
   function reportCard() {
     // Teaser for the frozen Monsoon 2026 report. The sparklines are the report's real weekly series
     // (reports/monsoon-2026/season_data.json weather_mosquito.ty + labs_dengue.ty, 1 Jun to 19 Oct),
@@ -286,7 +288,7 @@
       '<p class="searchnote loc-note">Updated ' + fmtDate(DATA.generated_at) + '. Available in select cities.</p>' +
       REVIEWBY +
       '<div class="wrap">' +
-        riskCard(c, b) + weatherCard(c) + reportCard() + breakdownCard(c) + actionsCard(c) + testCard(c) + leaderboardCard(c) +
+        riskCard(c, b) + weatherCard(c) + /* reportCard() + */ breakdownCard(c) + actionsCard(c) + testCard(c) + leaderboardCard(c) +
         '<section id="s-trend" class="fwtrend-host"></section>' + seasonCard(c) + faqCard() + readsCard() +
       '</div>';
     wireLeaderboard();

@@ -268,6 +268,8 @@
 
   // Monsoon 2026 season report promo (JS-only, just below the above-fold SSR twin). Byte-identical in
   // mobile.js + desktop.js; styles in tokens.css (.fwreport). Links resolve from CITY_ROOT (/fever-watch/).
+  // Season-report promo. HIDDEN until 1 Jan 2027 (requested 25 Dec 2026): its call in render() is commented
+  // out; to restore, uncomment it there (both flows) together with build_report.INDEXABLE = True.
   function reportCard() {
     // Teaser for the frozen Monsoon 2026 report. The sparklines are the report's real weekly series
     // (reports/monsoon-2026/season_data.json weather_mosquito.ty + labs_dengue.ty, 1 Jun to 19 Oct),
@@ -301,7 +303,7 @@
     app.innerHTML = searchHero(c) +
       '<div class="shell"><aside class="toc"><h2>Quick Links</h2>' +
         '<a class="cur" href="#s-week">Overall fever risk</a><a href="#s-why">Why this score?</a><a href="#s-weather">Weather conditions today</a><a href="#s-do">What you can do</a><a href="#s-trend">This year vs last year</a><a href="#s-other">What is happening in other cities?</a><a href="#s-faq">Common questions</a>' +
-      '</aside>' + weekSectionD(c, b) + whySection(c) + '<div class="main">' + reportCard() + weatherSection(c) +
+      '</aside>' + weekSectionD(c, b) + whySection(c) + '<div class="main">' + /* reportCard() + */ weatherSection(c) +
         doSection(c) + testsSection(c) +
         '<section id="s-trend" class="fwtrend-host"></section>' + seasonSection(c) + methodSection() + otherSection(c) +
         faqSection() + readsSection() + '</div></div>';

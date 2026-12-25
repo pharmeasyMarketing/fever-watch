@@ -19,6 +19,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "reports", "monsoon-2026")
 SLUG = "monsoon-2026-report"
 PUBLISHED = "2026-12-24"  # first published; the visible "Published on" line in template.html must match
+# HELD until 1 Jan 2027 (requested 25 Dec 2026): False = robots noindex + left out of the sitemap, even in
+# production. Set True on/after 1 Jan 2027 to make the report indexable again.
+INDEXABLE = False
 
 
 def _read(name: str) -> str:
@@ -86,7 +89,7 @@ def render(cfg: dict, env: str, header_html: str, footer_html: str, gtm_head: st
         src = src.replace("__%s__" % k, str(v))
 
     canonical = cfg["base_url"] + SLUG + "/"
-    robots = "index,follow,max-image-preview:large" if env == "production" else "noindex,nofollow"
+    robots = ("index,follow,max-image-preview:large" if INDEXABLE else "noindex,follow") if env == "production" else "noindex,nofollow"
     e = html.escape
     title = re.search(r"<title>(.*?)</title>", src, re.S).group(1).strip()
     # Dedicated share card, made by reports/monsoon-2026/make_og.py (committed; re-run it if the copy changes)

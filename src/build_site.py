@@ -2326,7 +2326,7 @@ def main() -> int:
         print("WARNING: monsoon-2026-report NOT built: %s" % exc, file=sys.stderr)
 
     write_robots(cfg, env)
-    extra = [(build_report.SLUG + "/", build_report.PUBLISHED, "monthly", "0.7")] if n_reports else []
+    extra = [(build_report.SLUG + "/", build_report.PUBLISHED, "monthly", "0.7")] if n_reports and build_report.INDEXABLE else []
     write_sitemap(cfg, cities, grid.get("generated_at", ""), diseases, extra)
     write_manifest(cfg)
 
