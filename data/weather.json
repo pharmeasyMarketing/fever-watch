@@ -1,7 +1,7 @@
 {
   "signal": "weather",
   "model_version": "FW-WEATHER-0.1.0",
-  "generated_at": "2026-12-30T02:56:45+00:00",
+  "generated_at": "2026-12-31T02:56:59+00:00",
   "provider": "cpc",
   "attribution": "Rainfall by NOAA CPC (Climate Prediction Center Global Unified Gauge-Based Analysis, public domain); temperature and humidity by NASA POWER (MERRA-2 / GMAO, public domain)",
   "disclaimer": "Weather-driven environmental favourability sub-scores per disease family, for city-level screening and comparison. One input to the Fever Watch risk indicator, not a disease forecast, a case count, or an individual health estimate.",
@@ -74,11 +74,11 @@
       ],
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 24.7,
-        "humidity_pct": 55.1,
+        "temp_mean_c": 24.6,
+        "humidity_pct": 54.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.33,
+        "temp_swing_c": 0.34,
         "has_temp": true,
         "has_precip": true
       },
@@ -88,9 +88,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.891,
+          "temp": 0.885,
           "rain_lagged": 0.0,
-          "humidity": 0.302
+          "humidity": 0.294
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -108,10 +108,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.9,
-        "humidity_pct": 43.8,
+        "humidity_pct": 44.5,
         "rain_7d_mm": 2.0,
         "rain_14d_mm": 2.0,
-        "temp_swing_c": 0.99,
+        "temp_swing_c": 0.94,
         "has_temp": true,
         "has_precip": true
       },
@@ -123,7 +123,7 @@
         "mosquito": {
           "temp": 0.134,
           "rain_lagged": 0.033,
-          "humidity": 0.076
+          "humidity": 0.09
         },
         "waterborne": {
           "rain_recent": 0.025,
@@ -144,10 +144,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 20.2,
-        "humidity_pct": 72.8,
+        "humidity_pct": 72.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.6,
+        "temp_swing_c": 0.61,
         "has_temp": true,
         "has_precip": true
       },
@@ -159,7 +159,7 @@
         "mosquito": {
           "temp": 0.542,
           "rain_lagged": 0.0,
-          "humidity": 0.656
+          "humidity": 0.654
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -176,11 +176,11 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 23.1,
-        "humidity_pct": 58.2,
+        "temp_mean_c": 23.0,
+        "humidity_pct": 58.6,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.49,
+        "temp_swing_c": 0.46,
         "has_temp": true,
         "has_precip": true
       },
@@ -190,9 +190,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.794,
+          "temp": 0.787,
           "rain_lagged": 0.0,
-          "humidity": 0.364
+          "humidity": 0.372
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -209,23 +209,23 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 22.9,
-        "humidity_pct": 40.4,
+        "temp_mean_c": 22.6,
+        "humidity_pct": 39.6,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.64,
+        "temp_swing_c": 0.67,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 35,
+        "mosquito": 34,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.78,
+          "temp": 0.758,
           "rain_lagged": 0.0,
-          "humidity": 0.008
+          "humidity": 0.0
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -246,26 +246,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 25.0,
-        "humidity_pct": 76.7,
-        "rain_7d_mm": 0.7,
-        "rain_14d_mm": 0.7,
-        "temp_swing_c": 0.35,
+        "humidity_pct": 76.5,
+        "rain_7d_mm": 17.0,
+        "rain_14d_mm": 17.0,
+        "temp_swing_c": 0.34,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 56,
-        "waterborne": 1
+        "mosquito": 65,
+        "waterborne": 21
       },
       "components": {
         "mosquito": {
           "temp": 0.905,
-          "rain_lagged": 0.012,
-          "humidity": 0.734
+          "rain_lagged": 0.283,
+          "humidity": 0.73
         },
         "waterborne": {
-          "rain_recent": 0.009,
-          "rain_lagged": 0.009
+          "rain_recent": 0.212,
+          "rain_lagged": 0.212
         }
       }
     },
@@ -281,11 +281,11 @@
       ],
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 19.2,
-        "humidity_pct": 65.3,
+        "temp_mean_c": 19.4,
+        "humidity_pct": 65.0,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.95,
+        "temp_swing_c": 0.92,
         "has_temp": true,
         "has_precip": true
       },
@@ -295,9 +295,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.432,
+          "temp": 0.455,
           "rain_lagged": 0.0,
-          "humidity": 0.506
+          "humidity": 0.5
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -314,11 +314,11 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 24.1,
-        "humidity_pct": 46.5,
+        "temp_mean_c": 23.9,
+        "humidity_pct": 46.1,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.61,
+        "temp_swing_c": 0.67,
         "has_temp": true,
         "has_precip": true
       },
@@ -328,9 +328,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.858,
+          "temp": 0.846,
           "rain_lagged": 0.0,
-          "humidity": 0.13
+          "humidity": 0.122
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -348,10 +348,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 22.4,
-        "humidity_pct": 54.8,
+        "humidity_pct": 54.6,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.4,
+        "temp_swing_c": 0.43,
         "has_temp": true,
         "has_precip": true
       },
@@ -363,7 +363,7 @@
         "mosquito": {
           "temp": 0.742,
           "rain_lagged": 0.0,
-          "humidity": 0.296
+          "humidity": 0.292
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -380,23 +380,23 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 18.6,
-        "humidity_pct": 41.1,
+        "temp_mean_c": 18.5,
+        "humidity_pct": 41.4,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 1.05,
+        "temp_swing_c": 1.06,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 17,
+        "mosquito": 16,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.36,
+          "temp": 0.348,
           "rain_lagged": 0.0,
-          "humidity": 0.022
+          "humidity": 0.028
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -414,26 +414,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.1,
-        "humidity_pct": 61.2,
-        "rain_7d_mm": 0.9,
-        "rain_14d_mm": 0.9,
-        "temp_swing_c": 0.9,
+        "humidity_pct": 61.8,
+        "rain_7d_mm": 2.0,
+        "rain_14d_mm": 2.0,
+        "temp_swing_c": 0.95,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 10,
-        "waterborne": 1
+        "mosquito": 11,
+        "waterborne": 2
       },
       "components": {
         "mosquito": {
           "temp": 0.015,
-          "rain_lagged": 0.015,
-          "humidity": 0.424
+          "rain_lagged": 0.033,
+          "humidity": 0.436
         },
         "waterborne": {
-          "rain_recent": 0.011,
-          "rain_lagged": 0.011
+          "rain_recent": 0.025,
+          "rain_lagged": 0.025
         }
       }
     },
@@ -446,27 +446,27 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.7,
-        "humidity_pct": 57.7,
-        "rain_7d_mm": 0.2,
-        "rain_14d_mm": 0.2,
+        "temp_mean_c": 16.6,
+        "humidity_pct": 58.4,
+        "rain_7d_mm": 0.5,
+        "rain_14d_mm": 0.5,
         "temp_swing_c": 1.05,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
         "mosquito": 12,
-        "waterborne": 0
+        "waterborne": 1
       },
       "components": {
         "mosquito": {
-          "temp": 0.105,
-          "rain_lagged": 0.003,
-          "humidity": 0.354
+          "temp": 0.09,
+          "rain_lagged": 0.008,
+          "humidity": 0.368
         },
         "waterborne": {
-          "rain_recent": 0.003,
-          "rain_lagged": 0.003
+          "rain_recent": 0.006,
+          "rain_lagged": 0.006
         }
       }
     },
@@ -479,27 +479,27 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 20.4,
-        "humidity_pct": 62.5,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.8,
+        "temp_mean_c": 20.3,
+        "humidity_pct": 62.6,
+        "rain_7d_mm": 3.3,
+        "rain_14d_mm": 3.3,
+        "temp_swing_c": 0.77,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 34,
-        "waterborne": 0
+        "mosquito": 36,
+        "waterborne": 4
       },
       "components": {
         "mosquito": {
-          "temp": 0.562,
-          "rain_lagged": 0.0,
-          "humidity": 0.45
+          "temp": 0.552,
+          "rain_lagged": 0.055,
+          "humidity": 0.452
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.041,
+          "rain_lagged": 0.041
         }
       }
     },
@@ -512,8 +512,8 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 19.8,
-        "humidity_pct": 62.2,
+        "temp_mean_c": 19.7,
+        "humidity_pct": 62.0,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
         "temp_swing_c": 0.82,
@@ -526,9 +526,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.499,
+          "temp": 0.488,
           "rain_lagged": 0.0,
-          "humidity": 0.444
+          "humidity": 0.44
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -545,11 +545,11 @@
       "climate": "tropical_wet",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 24.7,
-        "humidity_pct": 55.1,
+        "temp_mean_c": 24.6,
+        "humidity_pct": 54.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.33,
+        "temp_swing_c": 0.34,
         "has_temp": true,
         "has_precip": true
       },
@@ -559,9 +559,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.891,
+          "temp": 0.885,
           "rain_lagged": 0.0,
-          "humidity": 0.302
+          "humidity": 0.294
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -579,10 +579,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 18.2,
-        "humidity_pct": 65.8,
+        "humidity_pct": 66.1,
         "rain_7d_mm": 0.2,
         "rain_14d_mm": 0.2,
-        "temp_swing_c": 0.95,
+        "temp_swing_c": 0.98,
         "has_temp": true,
         "has_precip": true
       },
@@ -594,7 +594,7 @@
         "mosquito": {
           "temp": 0.31,
           "rain_lagged": 0.003,
-          "humidity": 0.516
+          "humidity": 0.522
         },
         "waterborne": {
           "rain_recent": 0.003,
@@ -612,7 +612,7 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 24.1,
-        "humidity_pct": 73.2,
+        "humidity_pct": 73.6,
         "rain_7d_mm": 0.1,
         "rain_14d_mm": 0.1,
         "temp_swing_c": 0.31,
@@ -627,7 +627,7 @@
         "mosquito": {
           "temp": 0.858,
           "rain_lagged": 0.002,
-          "humidity": 0.664
+          "humidity": 0.672
         },
         "waterborne": {
           "rain_recent": 0.001,
@@ -644,11 +644,11 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.2,
-        "humidity_pct": 62.7,
+        "temp_mean_c": 17.3,
+        "humidity_pct": 62.3,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.93,
+        "temp_swing_c": 0.87,
         "has_temp": true,
         "has_precip": true
       },
@@ -658,9 +658,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.176,
+          "temp": 0.19,
           "rain_lagged": 0.0,
-          "humidity": 0.454
+          "humidity": 0.446
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -680,23 +680,23 @@
       ],
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 23.5,
-        "humidity_pct": 42.4,
+        "temp_mean_c": 23.2,
+        "humidity_pct": 41.8,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.68,
+        "temp_swing_c": 0.71,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 38,
+        "mosquito": 37,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.821,
+          "temp": 0.801,
           "rain_lagged": 0.0,
-          "humidity": 0.048
+          "humidity": 0.036
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -714,10 +714,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.6,
-        "humidity_pct": 46.2,
+        "humidity_pct": 47.0,
         "rain_7d_mm": 2.0,
         "rain_14d_mm": 2.0,
-        "temp_swing_c": 0.87,
+        "temp_swing_c": 0.8,
         "has_temp": true,
         "has_precip": true
       },
@@ -729,7 +729,7 @@
         "mosquito": {
           "temp": 0.09,
           "rain_lagged": 0.033,
-          "humidity": 0.124
+          "humidity": 0.14
         },
         "waterborne": {
           "rain_recent": 0.025,
@@ -747,10 +747,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 15.7,
-        "humidity_pct": 42.6,
+        "humidity_pct": 43.8,
         "rain_7d_mm": 18.2,
         "rain_14d_mm": 18.2,
-        "temp_swing_c": 1.02,
+        "temp_swing_c": 1.0,
         "has_temp": true,
         "has_precip": true
       },
@@ -762,7 +762,7 @@
         "mosquito": {
           "temp": 0.0,
           "rain_lagged": 0.303,
-          "humidity": 0.052
+          "humidity": 0.076
         },
         "waterborne": {
           "rain_recent": 0.227,
@@ -779,11 +779,11 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.8,
-        "humidity_pct": 48.6,
-        "rain_7d_mm": 5.8,
-        "rain_14d_mm": 5.8,
-        "temp_swing_c": 1.04,
+        "temp_mean_c": 17.7,
+        "humidity_pct": 49.6,
+        "rain_7d_mm": 5.9,
+        "rain_14d_mm": 5.9,
+        "temp_swing_c": 1.02,
         "has_temp": true,
         "has_precip": true
       },
@@ -793,13 +793,13 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.258,
-          "rain_lagged": 0.097,
-          "humidity": 0.172
+          "temp": 0.244,
+          "rain_lagged": 0.098,
+          "humidity": 0.192
         },
         "waterborne": {
-          "rain_recent": 0.072,
-          "rain_lagged": 0.072
+          "rain_recent": 0.074,
+          "rain_lagged": 0.074
         }
       }
     },
@@ -812,11 +812,11 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 22.7,
-        "humidity_pct": 47.4,
+        "temp_mean_c": 22.6,
+        "humidity_pct": 47.0,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.48,
+        "temp_swing_c": 0.49,
         "has_temp": true,
         "has_precip": true
       },
@@ -826,9 +826,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.765,
+          "temp": 0.758,
           "rain_lagged": 0.0,
-          "humidity": 0.148
+          "humidity": 0.14
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -846,10 +846,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.6,
-        "humidity_pct": 46.2,
+        "humidity_pct": 47.0,
         "rain_7d_mm": 2.7,
         "rain_14d_mm": 2.7,
-        "temp_swing_c": 0.87,
+        "temp_swing_c": 0.8,
         "has_temp": true,
         "has_precip": true
       },
@@ -861,7 +861,7 @@
         "mosquito": {
           "temp": 0.09,
           "rain_lagged": 0.045,
-          "humidity": 0.124
+          "humidity": 0.14
         },
         "waterborne": {
           "rain_recent": 0.034,
@@ -879,22 +879,22 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.2,
-        "humidity_pct": 46.4,
+        "humidity_pct": 47.2,
         "rain_7d_mm": 3.9,
         "rain_14d_mm": 3.9,
-        "temp_swing_c": 0.85,
+        "temp_swing_c": 0.78,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 6,
+        "mosquito": 7,
         "waterborne": 5
       },
       "components": {
         "mosquito": {
           "temp": 0.031,
           "rain_lagged": 0.065,
-          "humidity": 0.128
+          "humidity": 0.144
         },
         "waterborne": {
           "rain_recent": 0.049,
@@ -911,23 +911,23 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 23.1,
-        "humidity_pct": 45.2,
+        "temp_mean_c": 22.7,
+        "humidity_pct": 44.1,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.68,
+        "temp_swing_c": 0.67,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 38,
+        "mosquito": 36,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.794,
+          "temp": 0.765,
           "rain_lagged": 0.0,
-          "humidity": 0.104
+          "humidity": 0.082
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -944,23 +944,23 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.9,
-        "humidity_pct": 63.0,
+        "temp_mean_c": 17.0,
+        "humidity_pct": 62.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 1.11,
+        "temp_swing_c": 1.12,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 15,
+        "mosquito": 16,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.134,
+          "temp": 0.148,
           "rain_lagged": 0.0,
-          "humidity": 0.46
+          "humidity": 0.454
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -978,10 +978,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": -4.3,
-        "humidity_pct": 82.4,
-        "rain_7d_mm": 213.5,
+        "humidity_pct": 82.5,
+        "rain_7d_mm": 208.5,
         "rain_14d_mm": 259.6,
-        "temp_swing_c": 2.23,
+        "temp_swing_c": 2.1,
         "has_temp": true,
         "has_precip": true
       },
@@ -993,7 +993,7 @@
         "mosquito": {
           "temp": 0.0,
           "rain_lagged": 1.0,
-          "humidity": 0.848
+          "humidity": 0.85
         },
         "waterborne": {
           "rain_recent": 1.0,
@@ -1011,10 +1011,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 21.1,
-        "humidity_pct": 56.9,
+        "humidity_pct": 56.4,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.65,
+        "temp_swing_c": 0.69,
         "has_temp": true,
         "has_precip": true
       },
@@ -1026,7 +1026,7 @@
         "mosquito": {
           "temp": 0.631,
           "rain_lagged": 0.0,
-          "humidity": 0.338
+          "humidity": 0.328
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1043,23 +1043,23 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.0,
-        "humidity_pct": 64.1,
+        "temp_mean_c": 17.1,
+        "humidity_pct": 64.0,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 1.11,
+        "temp_swing_c": 1.06,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 16,
+        "mosquito": 17,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.148,
+          "temp": 0.162,
           "rain_lagged": 0.0,
-          "humidity": 0.482
+          "humidity": 0.48
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1076,8 +1076,8 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 15.2,
-        "humidity_pct": 45.9,
+        "temp_mean_c": 15.1,
+        "humidity_pct": 46.5,
         "rain_7d_mm": 31.0,
         "rain_14d_mm": 31.2,
         "temp_swing_c": 0.9,
@@ -1092,7 +1092,7 @@
         "mosquito": {
           "temp": 0.0,
           "rain_lagged": 0.52,
-          "humidity": 0.118
+          "humidity": 0.13
         },
         "waterborne": {
           "rain_recent": 0.388,
@@ -1112,23 +1112,23 @@
       ],
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.9,
-        "humidity_pct": 63.4,
+        "temp_mean_c": 17.0,
+        "humidity_pct": 63.3,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 1.22,
+        "temp_swing_c": 1.23,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 15,
+        "mosquito": 16,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.134,
+          "temp": 0.148,
           "rain_lagged": 0.0,
-          "humidity": 0.468
+          "humidity": 0.466
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1145,23 +1145,23 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.1,
-        "humidity_pct": 63.2,
+        "temp_mean_c": 16.2,
+        "humidity_pct": 63.1,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 1.18,
+        "temp_swing_c": 1.19,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 10,
+        "mosquito": 11,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.015,
+          "temp": 0.031,
           "rain_lagged": 0.0,
-          "humidity": 0.464
+          "humidity": 0.462
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1178,11 +1178,11 @@
       "climate": "tropical_wet",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 19.2,
-        "humidity_pct": 65.3,
+        "temp_mean_c": 19.4,
+        "humidity_pct": 65.0,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.95,
+        "temp_swing_c": 0.92,
         "has_temp": true,
         "has_precip": true
       },
@@ -1192,9 +1192,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.432,
+          "temp": 0.455,
           "rain_lagged": 0.0,
-          "humidity": 0.506
+          "humidity": 0.5
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1212,10 +1212,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 22.2,
-        "humidity_pct": 78.9,
+        "humidity_pct": 78.5,
         "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.1,
-        "temp_swing_c": 0.56,
+        "rain_14d_mm": 0.0,
+        "temp_swing_c": 0.57,
         "has_temp": true,
         "has_precip": true
       },
@@ -1226,12 +1226,12 @@
       "components": {
         "mosquito": {
           "temp": 0.726,
-          "rain_lagged": 0.002,
-          "humidity": 0.778
+          "rain_lagged": 0.0,
+          "humidity": 0.77
         },
         "waterborne": {
           "rain_recent": 0.0,
-          "rain_lagged": 0.001
+          "rain_lagged": 0.0
         }
       }
     },
@@ -1245,7 +1245,7 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 18.0,
-        "humidity_pct": 66.1,
+        "humidity_pct": 66.0,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
         "temp_swing_c": 0.86,
@@ -1260,7 +1260,7 @@
         "mosquito": {
           "temp": 0.284,
           "rain_lagged": 0.0,
-          "humidity": 0.522
+          "humidity": 0.52
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1277,11 +1277,11 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 18.7,
-        "humidity_pct": 51.5,
-        "rain_7d_mm": 4.4,
-        "rain_14d_mm": 4.4,
-        "temp_swing_c": 0.94,
+        "temp_mean_c": 18.6,
+        "humidity_pct": 52.1,
+        "rain_7d_mm": 4.6,
+        "rain_14d_mm": 4.6,
+        "temp_swing_c": 0.9,
         "has_temp": true,
         "has_precip": true
       },
@@ -1291,13 +1291,13 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.372,
-          "rain_lagged": 0.073,
-          "humidity": 0.23
+          "temp": 0.36,
+          "rain_lagged": 0.077,
+          "humidity": 0.242
         },
         "waterborne": {
-          "rain_recent": 0.055,
-          "rain_lagged": 0.055
+          "rain_recent": 0.057,
+          "rain_lagged": 0.057
         }
       }
     },
@@ -1314,7 +1314,7 @@
         "humidity_pct": 79.4,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.35,
+        "temp_swing_c": 0.37,
         "has_temp": true,
         "has_precip": true
       },
@@ -1343,21 +1343,21 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 20.7,
-        "humidity_pct": 33.6,
+        "temp_mean_c": 20.3,
+        "humidity_pct": 33.2,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 1.09,
+        "temp_swing_c": 1.11,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 27,
+        "mosquito": 25,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.592,
+          "temp": 0.552,
           "rain_lagged": 0.0,
           "humidity": 0.0
         },
@@ -1377,10 +1377,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.6,
-        "humidity_pct": 83.4,
+        "humidity_pct": 83.2,
         "rain_7d_mm": 0.1,
         "rain_14d_mm": 0.1,
-        "temp_swing_c": 0.46,
+        "temp_swing_c": 0.47,
         "has_temp": true,
         "has_precip": true
       },
@@ -1392,7 +1392,7 @@
         "mosquito": {
           "temp": 0.827,
           "rain_lagged": 0.002,
-          "humidity": 0.868
+          "humidity": 0.864
         },
         "waterborne": {
           "rain_recent": 0.001,
@@ -1410,26 +1410,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 19.5,
-        "humidity_pct": 63.2,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.67,
+        "humidity_pct": 63.5,
+        "rain_7d_mm": 0.9,
+        "rain_14d_mm": 0.9,
+        "temp_swing_c": 0.68,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 30,
-        "waterborne": 0
+        "mosquito": 31,
+        "waterborne": 1
       },
       "components": {
         "mosquito": {
           "temp": 0.466,
-          "rain_lagged": 0.0,
-          "humidity": 0.464
+          "rain_lagged": 0.015,
+          "humidity": 0.47
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.011,
+          "rain_lagged": 0.011
         }
       }
     },
@@ -1442,11 +1442,11 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 19.2,
-        "humidity_pct": 54.1,
+        "temp_mean_c": 19.1,
+        "humidity_pct": 54.0,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.73,
+        "temp_swing_c": 0.74,
         "has_temp": true,
         "has_precip": true
       },
@@ -1456,9 +1456,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.432,
+          "temp": 0.42,
           "rain_lagged": 0.0,
-          "humidity": 0.282
+          "humidity": 0.28
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1476,10 +1476,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 15.7,
-        "humidity_pct": 74.9,
+        "humidity_pct": 74.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.72,
+        "temp_swing_c": 0.65,
         "has_temp": true,
         "has_precip": true
       },
@@ -1491,7 +1491,7 @@
         "mosquito": {
           "temp": 0.0,
           "rain_lagged": 0.0,
-          "humidity": 0.698
+          "humidity": 0.694
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1509,26 +1509,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.0,
-        "humidity_pct": 40.1,
-        "rain_7d_mm": 7.8,
-        "rain_14d_mm": 7.8,
-        "temp_swing_c": 1.11,
+        "humidity_pct": 40.7,
+        "rain_7d_mm": 8.4,
+        "rain_14d_mm": 8.4,
+        "temp_swing_c": 1.07,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
         "mosquito": 5,
-        "waterborne": 10
+        "waterborne": 11
       },
       "components": {
         "mosquito": {
           "temp": 0.0,
-          "rain_lagged": 0.13,
-          "humidity": 0.002
+          "rain_lagged": 0.14,
+          "humidity": 0.014
         },
         "waterborne": {
-          "rain_recent": 0.098,
-          "rain_lagged": 0.098
+          "rain_recent": 0.105,
+          "rain_lagged": 0.105
         }
       }
     },
@@ -1541,11 +1541,11 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 23.5,
-        "humidity_pct": 47.8,
+        "temp_mean_c": 23.4,
+        "humidity_pct": 47.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.45,
+        "temp_swing_c": 0.47,
         "has_temp": true,
         "has_precip": true
       },
@@ -1555,9 +1555,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.821,
+          "temp": 0.814,
           "rain_lagged": 0.0,
-          "humidity": 0.156
+          "humidity": 0.154
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1579,22 +1579,22 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.7,
-        "humidity_pct": 47.6,
+        "humidity_pct": 47.2,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.47,
+        "temp_swing_c": 0.49,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 41,
+        "mosquito": 40,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
           "temp": 0.834,
           "rain_lagged": 0.0,
-          "humidity": 0.152
+          "humidity": 0.144
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1615,10 +1615,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 20.8,
-        "humidity_pct": 70.5,
+        "humidity_pct": 70.0,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.62,
+        "temp_swing_c": 0.59,
         "has_temp": true,
         "has_precip": true
       },
@@ -1630,7 +1630,7 @@
         "mosquito": {
           "temp": 0.602,
           "rain_lagged": 0.0,
-          "humidity": 0.61
+          "humidity": 0.6
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1647,23 +1647,23 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 24.1,
-        "humidity_pct": 79.7,
+        "temp_mean_c": 24.2,
+        "humidity_pct": 79.4,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.49,
+        "temp_swing_c": 0.51,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 54,
+        "mosquito": 55,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.858,
+          "temp": 0.864,
           "rain_lagged": 0.0,
-          "humidity": 0.794
+          "humidity": 0.788
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1680,27 +1680,27 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.1,
-        "humidity_pct": 51.0,
-        "rain_7d_mm": 5.7,
-        "rain_14d_mm": 5.7,
-        "temp_swing_c": 0.96,
+        "temp_mean_c": 16.0,
+        "humidity_pct": 51.5,
+        "rain_7d_mm": 6.8,
+        "rain_14d_mm": 6.8,
+        "temp_swing_c": 0.98,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 8,
-        "waterborne": 7
+        "mosquito": 9,
+        "waterborne": 8
       },
       "components": {
         "mosquito": {
-          "temp": 0.015,
-          "rain_lagged": 0.095,
-          "humidity": 0.22
+          "temp": 0.0,
+          "rain_lagged": 0.113,
+          "humidity": 0.23
         },
         "waterborne": {
-          "rain_recent": 0.071,
-          "rain_lagged": 0.071
+          "rain_recent": 0.085,
+          "rain_lagged": 0.085
         }
       }
     },
@@ -1714,10 +1714,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.7,
-        "humidity_pct": 48.3,
-        "rain_7d_mm": 7.8,
-        "rain_14d_mm": 7.8,
-        "temp_swing_c": 0.91,
+        "humidity_pct": 49.2,
+        "rain_7d_mm": 7.9,
+        "rain_14d_mm": 7.9,
+        "temp_swing_c": 0.88,
         "has_temp": true,
         "has_precip": true
       },
@@ -1728,12 +1728,12 @@
       "components": {
         "mosquito": {
           "temp": 0.105,
-          "rain_lagged": 0.13,
-          "humidity": 0.166
+          "rain_lagged": 0.132,
+          "humidity": 0.184
         },
         "waterborne": {
-          "rain_recent": 0.098,
-          "rain_lagged": 0.098
+          "rain_recent": 0.099,
+          "rain_lagged": 0.099
         }
       }
     },
@@ -1747,7 +1747,7 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.0,
-        "humidity_pct": 77.5,
+        "humidity_pct": 77.0,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
         "temp_swing_c": 0.53,
@@ -1762,7 +1762,7 @@
         "mosquito": {
           "temp": 0.787,
           "rain_lagged": 0.0,
-          "humidity": 0.75
+          "humidity": 0.74
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1783,10 +1783,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.9,
-        "humidity_pct": 43.8,
+        "humidity_pct": 44.5,
         "rain_7d_mm": 2.7,
         "rain_14d_mm": 2.7,
-        "temp_swing_c": 0.99,
+        "temp_swing_c": 0.94,
         "has_temp": true,
         "has_precip": true
       },
@@ -1798,7 +1798,7 @@
         "mosquito": {
           "temp": 0.134,
           "rain_lagged": 0.045,
-          "humidity": 0.076
+          "humidity": 0.09
         },
         "waterborne": {
           "rain_recent": 0.034,
@@ -1816,26 +1816,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 15.8,
-        "humidity_pct": 51.3,
-        "rain_7d_mm": 3.5,
-        "rain_14d_mm": 3.5,
-        "temp_swing_c": 1.06,
+        "humidity_pct": 51.4,
+        "rain_7d_mm": 4.5,
+        "rain_14d_mm": 4.5,
+        "temp_swing_c": 1.0,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
         "mosquito": 7,
-        "waterborne": 4
+        "waterborne": 6
       },
       "components": {
         "mosquito": {
           "temp": 0.0,
-          "rain_lagged": 0.058,
-          "humidity": 0.226
+          "rain_lagged": 0.075,
+          "humidity": 0.228
         },
         "waterborne": {
-          "rain_recent": 0.044,
-          "rain_lagged": 0.044
+          "rain_recent": 0.056,
+          "rain_lagged": 0.056
         }
       }
     },
@@ -1848,23 +1848,23 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 15.7,
-        "humidity_pct": 44.1,
+        "temp_mean_c": 15.6,
+        "humidity_pct": 45.5,
         "rain_7d_mm": 26.5,
         "rain_14d_mm": 26.5,
-        "temp_swing_c": 1.01,
+        "temp_swing_c": 1.04,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 17,
+        "mosquito": 18,
         "waterborne": 33
       },
       "components": {
         "mosquito": {
           "temp": 0.0,
           "rain_lagged": 0.442,
-          "humidity": 0.082
+          "humidity": 0.11
         },
         "waterborne": {
           "rain_recent": 0.331,
@@ -1882,10 +1882,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 20.7,
-        "humidity_pct": 68.8,
+        "humidity_pct": 68.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.66,
+        "temp_swing_c": 0.63,
         "has_temp": true,
         "has_precip": true
       },
@@ -1897,7 +1897,7 @@
         "mosquito": {
           "temp": 0.592,
           "rain_lagged": 0.0,
-          "humidity": 0.576
+          "humidity": 0.574
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1915,10 +1915,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.7,
-        "humidity_pct": 72.3,
+        "humidity_pct": 71.8,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.57,
+        "temp_swing_c": 0.56,
         "has_temp": true,
         "has_precip": true
       },
@@ -1930,7 +1930,7 @@
         "mosquito": {
           "temp": 0.834,
           "rain_lagged": 0.0,
-          "humidity": 0.646
+          "humidity": 0.636
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1948,7 +1948,7 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.4,
-        "humidity_pct": 59.7,
+        "humidity_pct": 60.0,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
         "temp_swing_c": 0.51,
@@ -1963,7 +1963,7 @@
         "mosquito": {
           "temp": 0.814,
           "rain_lagged": 0.0,
-          "humidity": 0.394
+          "humidity": 0.4
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -1984,7 +1984,7 @@
         "humidity_pct": 79.4,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.35,
+        "temp_swing_c": 0.37,
         "has_temp": true,
         "has_precip": true
       },
@@ -2013,23 +2013,23 @@
       "climate": "tropical_wet",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 25.3,
-        "humidity_pct": 46.4,
+        "temp_mean_c": 25.1,
+        "humidity_pct": 46.0,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.41,
+        "temp_swing_c": 0.44,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 44,
+        "mosquito": 43,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.919,
+          "temp": 0.91,
           "rain_lagged": 0.0,
-          "humidity": 0.128
+          "humidity": 0.12
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -2046,27 +2046,27 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.1,
-        "humidity_pct": 42.1,
-        "rain_7d_mm": 2.6,
-        "rain_14d_mm": 2.6,
-        "temp_swing_c": 1.13,
+        "temp_mean_c": 16.2,
+        "humidity_pct": 42.4,
+        "rain_7d_mm": 3.1,
+        "rain_14d_mm": 3.1,
+        "temp_swing_c": 1.04,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 3,
-        "waterborne": 3
+        "mosquito": 4,
+        "waterborne": 4
       },
       "components": {
         "mosquito": {
-          "temp": 0.015,
-          "rain_lagged": 0.043,
-          "humidity": 0.042
+          "temp": 0.031,
+          "rain_lagged": 0.052,
+          "humidity": 0.048
         },
         "waterborne": {
-          "rain_recent": 0.033,
-          "rain_lagged": 0.033
+          "rain_recent": 0.039,
+          "rain_lagged": 0.039
         }
       }
     },
@@ -2079,11 +2079,11 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 15.7,
-        "humidity_pct": 74.1,
+        "temp_mean_c": 15.8,
+        "humidity_pct": 74.4,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.97,
+        "temp_swing_c": 0.99,
         "has_temp": true,
         "has_precip": true
       },
@@ -2095,7 +2095,7 @@
         "mosquito": {
           "temp": 0.0,
           "rain_lagged": 0.0,
-          "humidity": 0.682
+          "humidity": 0.688
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -2112,21 +2112,21 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 18.0,
-        "humidity_pct": 35.9,
+        "temp_mean_c": 17.8,
+        "humidity_pct": 35.4,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.91,
+        "temp_swing_c": 0.93,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 13,
+        "mosquito": 12,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.284,
+          "temp": 0.258,
           "rain_lagged": 0.0,
           "humidity": 0.0
         },
@@ -2145,27 +2145,27 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 21.1,
-        "humidity_pct": 56.5,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
+        "temp_mean_c": 21.0,
+        "humidity_pct": 56.3,
+        "rain_7d_mm": 0.7,
+        "rain_14d_mm": 0.7,
         "temp_swing_c": 0.69,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
         "mosquito": 35,
-        "waterborne": 0
+        "waterborne": 1
       },
       "components": {
         "mosquito": {
-          "temp": 0.631,
-          "rain_lagged": 0.0,
-          "humidity": 0.33
+          "temp": 0.621,
+          "rain_lagged": 0.012,
+          "humidity": 0.326
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.009,
+          "rain_lagged": 0.009
         }
       }
     },
@@ -2179,10 +2179,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.6,
-        "humidity_pct": 46.2,
+        "humidity_pct": 47.0,
         "rain_7d_mm": 2.0,
         "rain_14d_mm": 2.0,
-        "temp_swing_c": 0.87,
+        "temp_swing_c": 0.8,
         "has_temp": true,
         "has_precip": true
       },
@@ -2194,7 +2194,7 @@
         "mosquito": {
           "temp": 0.09,
           "rain_lagged": 0.033,
-          "humidity": 0.124
+          "humidity": 0.14
         },
         "waterborne": {
           "rain_recent": 0.025,
@@ -2211,11 +2211,11 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.7,
-        "humidity_pct": 67.2,
+        "temp_mean_c": 17.8,
+        "humidity_pct": 67.0,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.94,
+        "temp_swing_c": 0.9,
         "has_temp": true,
         "has_precip": true
       },
@@ -2225,9 +2225,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.244,
+          "temp": 0.258,
           "rain_lagged": 0.0,
-          "humidity": 0.544
+          "humidity": 0.54
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -2244,10 +2244,10 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 20.1,
-        "humidity_pct": 60.6,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
+        "temp_mean_c": 20.0,
+        "humidity_pct": 60.9,
+        "rain_7d_mm": 0.4,
+        "rain_14d_mm": 0.4,
         "temp_swing_c": 0.81,
         "has_temp": true,
         "has_precip": true
@@ -2258,13 +2258,13 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.531,
-          "rain_lagged": 0.0,
-          "humidity": 0.412
+          "temp": 0.521,
+          "rain_lagged": 0.007,
+          "humidity": 0.418
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.005,
+          "rain_lagged": 0.005
         }
       }
     },
@@ -2278,10 +2278,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 20.7,
-        "humidity_pct": 68.8,
+        "humidity_pct": 68.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.66,
+        "temp_swing_c": 0.63,
         "has_temp": true,
         "has_precip": true
       },
@@ -2293,7 +2293,7 @@
         "mosquito": {
           "temp": 0.592,
           "rain_lagged": 0.0,
-          "humidity": 0.576
+          "humidity": 0.574
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -2310,11 +2310,11 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.8,
-        "humidity_pct": 48.6,
-        "rain_7d_mm": 5.8,
-        "rain_14d_mm": 5.8,
-        "temp_swing_c": 1.04,
+        "temp_mean_c": 17.7,
+        "humidity_pct": 49.6,
+        "rain_7d_mm": 5.9,
+        "rain_14d_mm": 5.9,
+        "temp_swing_c": 1.02,
         "has_temp": true,
         "has_precip": true
       },
@@ -2324,13 +2324,13 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.258,
-          "rain_lagged": 0.097,
-          "humidity": 0.172
+          "temp": 0.244,
+          "rain_lagged": 0.098,
+          "humidity": 0.192
         },
         "waterborne": {
-          "rain_recent": 0.072,
-          "rain_lagged": 0.072
+          "rain_recent": 0.074,
+          "rain_lagged": 0.074
         }
       }
     },
@@ -2344,10 +2344,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 27.5,
-        "humidity_pct": 69.9,
+        "humidity_pct": 69.8,
         "rain_7d_mm": 0.1,
         "rain_14d_mm": 0.1,
-        "temp_swing_c": 0.41,
+        "temp_swing_c": 0.42,
         "has_temp": true,
         "has_precip": true
       },
@@ -2359,7 +2359,7 @@
         "mosquito": {
           "temp": 0.987,
           "rain_lagged": 0.002,
-          "humidity": 0.598
+          "humidity": 0.596
         },
         "waterborne": {
           "rain_recent": 0.001,
@@ -2377,26 +2377,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 25.0,
-        "humidity_pct": 76.6,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.29,
+        "humidity_pct": 76.5,
+        "rain_7d_mm": 3.5,
+        "rain_14d_mm": 3.5,
+        "temp_swing_c": 0.31,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 55,
-        "waterborne": 0
+        "mosquito": 57,
+        "waterborne": 4
       },
       "components": {
         "mosquito": {
           "temp": 0.905,
-          "rain_lagged": 0.0,
-          "humidity": 0.732
+          "rain_lagged": 0.058,
+          "humidity": 0.73
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.044,
+          "rain_lagged": 0.044
         }
       }
     },
@@ -2409,27 +2409,27 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 10.3,
-        "humidity_pct": 50.6,
-        "rain_7d_mm": 6.0,
-        "rain_14d_mm": 6.0,
-        "temp_swing_c": 1.16,
+        "temp_mean_c": 10.5,
+        "humidity_pct": 50.1,
+        "rain_7d_mm": 8.2,
+        "rain_14d_mm": 8.2,
+        "temp_swing_c": 1.1,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 8,
-        "waterborne": 8
+        "mosquito": 9,
+        "waterborne": 10
       },
       "components": {
         "mosquito": {
           "temp": 0.0,
-          "rain_lagged": 0.1,
-          "humidity": 0.212
+          "rain_lagged": 0.137,
+          "humidity": 0.202
         },
         "waterborne": {
-          "rain_recent": 0.075,
-          "rain_lagged": 0.075
+          "rain_recent": 0.102,
+          "rain_lagged": 0.102
         }
       }
     },
@@ -2442,23 +2442,23 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 18.2,
-        "humidity_pct": 64.9,
+        "temp_mean_c": 18.4,
+        "humidity_pct": 64.6,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.9,
+        "temp_swing_c": 0.84,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 24,
+        "mosquito": 25,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.31,
+          "temp": 0.335,
           "rain_lagged": 0.0,
-          "humidity": 0.498
+          "humidity": 0.492
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -2475,11 +2475,11 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 18.1,
-        "humidity_pct": 63.5,
+        "temp_mean_c": 18.2,
+        "humidity_pct": 63.1,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.99,
+        "temp_swing_c": 0.93,
         "has_temp": true,
         "has_precip": true
       },
@@ -2489,9 +2489,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.297,
+          "temp": 0.31,
           "rain_lagged": 0.0,
-          "humidity": 0.47
+          "humidity": 0.462
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -2508,11 +2508,11 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 18.0,
-        "humidity_pct": 62.4,
+        "temp_mean_c": 18.1,
+        "humidity_pct": 62.3,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.82,
+        "temp_swing_c": 0.78,
         "has_temp": true,
         "has_precip": true
       },
@@ -2522,9 +2522,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.284,
+          "temp": 0.297,
           "rain_lagged": 0.0,
-          "humidity": 0.448
+          "humidity": 0.446
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -2541,11 +2541,11 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 22.5,
+        "temp_mean_c": 22.4,
         "humidity_pct": 54.2,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.58,
+        "rain_7d_mm": 0.1,
+        "rain_14d_mm": 0.1,
+        "temp_swing_c": 0.62,
         "has_temp": true,
         "has_precip": true
       },
@@ -2555,13 +2555,13 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.75,
-          "rain_lagged": 0.0,
+          "temp": 0.742,
+          "rain_lagged": 0.002,
           "humidity": 0.284
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.001,
+          "rain_lagged": 0.001
         }
       }
     },
@@ -2575,22 +2575,22 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.6,
-        "humidity_pct": 48.3,
+        "humidity_pct": 47.8,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.44,
+        "temp_swing_c": 0.48,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 41,
+        "mosquito": 40,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
           "temp": 0.827,
           "rain_lagged": 0.0,
-          "humidity": 0.166
+          "humidity": 0.156
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -2607,21 +2607,21 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 19.4,
-        "humidity_pct": 38.0,
+        "temp_mean_c": 19.1,
+        "humidity_pct": 37.9,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 1.16,
+        "temp_swing_c": 1.18,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 20,
+        "mosquito": 19,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.455,
+          "temp": 0.42,
           "rain_lagged": 0.0,
           "humidity": 0.0
         },
@@ -2640,27 +2640,27 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 21.3,
-        "humidity_pct": 57.2,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
+        "temp_mean_c": 21.2,
+        "humidity_pct": 57.1,
+        "rain_7d_mm": 2.0,
+        "rain_14d_mm": 2.0,
         "temp_swing_c": 0.7,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 36,
-        "waterborne": 0
+        "mosquito": 37,
+        "waterborne": 2
       },
       "components": {
         "mosquito": {
-          "temp": 0.649,
-          "rain_lagged": 0.0,
-          "humidity": 0.344
+          "temp": 0.64,
+          "rain_lagged": 0.033,
+          "humidity": 0.342
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.025,
+          "rain_lagged": 0.025
         }
       }
     },
@@ -2676,11 +2676,11 @@
       ],
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 23.2,
-        "humidity_pct": 52.2,
+        "temp_mean_c": 23.1,
+        "humidity_pct": 52.5,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.42,
+        "temp_swing_c": 0.45,
         "has_temp": true,
         "has_precip": true
       },
@@ -2690,9 +2690,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.801,
+          "temp": 0.794,
           "rain_lagged": 0.0,
-          "humidity": 0.244
+          "humidity": 0.25
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -2709,23 +2709,23 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 23.6,
-        "humidity_pct": 53.9,
+        "temp_mean_c": 23.3,
+        "humidity_pct": 52.5,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.51,
+        "temp_swing_c": 0.52,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 43,
+        "mosquito": 41,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.827,
+          "temp": 0.808,
           "rain_lagged": 0.0,
-          "humidity": 0.278
+          "humidity": 0.25
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -2743,10 +2743,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 19.0,
-        "humidity_pct": 62.8,
+        "humidity_pct": 62.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.83,
+        "temp_swing_c": 0.85,
         "has_temp": true,
         "has_precip": true
       },
@@ -2758,7 +2758,7 @@
         "mosquito": {
           "temp": 0.408,
           "rain_lagged": 0.0,
-          "humidity": 0.456
+          "humidity": 0.454
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -2775,27 +2775,27 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.7,
-        "humidity_pct": 60.5,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.72,
+        "temp_mean_c": 17.8,
+        "humidity_pct": 60.4,
+        "rain_7d_mm": 0.1,
+        "rain_14d_mm": 0.1,
+        "temp_swing_c": 0.68,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 19,
+        "mosquito": 20,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.244,
-          "rain_lagged": 0.0,
-          "humidity": 0.41
+          "temp": 0.258,
+          "rain_lagged": 0.002,
+          "humidity": 0.408
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.001,
+          "rain_lagged": 0.001
         }
       }
     },
@@ -2808,27 +2808,27 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 18.4,
-        "humidity_pct": 55.5,
-        "rain_7d_mm": 0.3,
-        "rain_14d_mm": 0.3,
-        "temp_swing_c": 0.99,
+        "temp_mean_c": 18.3,
+        "humidity_pct": 56.1,
+        "rain_7d_mm": 1.1,
+        "rain_14d_mm": 1.1,
+        "temp_swing_c": 0.97,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 21,
-        "waterborne": 0
+        "mosquito": 22,
+        "waterborne": 1
       },
       "components": {
         "mosquito": {
-          "temp": 0.335,
-          "rain_lagged": 0.005,
-          "humidity": 0.31
+          "temp": 0.323,
+          "rain_lagged": 0.018,
+          "humidity": 0.322
         },
         "waterborne": {
-          "rain_recent": 0.004,
-          "rain_lagged": 0.004
+          "rain_recent": 0.014,
+          "rain_lagged": 0.014
         }
       }
     },
@@ -2841,11 +2841,11 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 14.4,
-        "humidity_pct": 46.8,
-        "rain_7d_mm": 130.6,
+        "temp_mean_c": 14.3,
+        "humidity_pct": 48.5,
+        "rain_7d_mm": 130.3,
         "rain_14d_mm": 138.9,
-        "temp_swing_c": 0.83,
+        "temp_swing_c": 0.87,
         "has_temp": true,
         "has_precip": true
       },
@@ -2857,7 +2857,7 @@
         "mosquito": {
           "temp": 0.0,
           "rain_lagged": 1.0,
-          "humidity": 0.136
+          "humidity": 0.17
         },
         "waterborne": {
           "rain_recent": 1.0,
@@ -2878,10 +2878,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 25.4,
-        "humidity_pct": 65.9,
+        "humidity_pct": 66.1,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.42,
+        "temp_swing_c": 0.41,
         "has_temp": true,
         "has_precip": true
       },
@@ -2893,7 +2893,7 @@
         "mosquito": {
           "temp": 0.923,
           "rain_lagged": 0.0,
-          "humidity": 0.518
+          "humidity": 0.522
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -2911,10 +2911,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.2,
-        "humidity_pct": 71.1,
+        "humidity_pct": 70.5,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.61,
+        "temp_swing_c": 0.6,
         "has_temp": true,
         "has_precip": true
       },
@@ -2926,7 +2926,7 @@
         "mosquito": {
           "temp": 0.801,
           "rain_lagged": 0.0,
-          "humidity": 0.622
+          "humidity": 0.61
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -2947,22 +2947,22 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.9,
-        "humidity_pct": 48.9,
+        "humidity_pct": 48.5,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.43,
+        "temp_swing_c": 0.46,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 42,
+        "mosquito": 41,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
           "temp": 0.846,
           "rain_lagged": 0.0,
-          "humidity": 0.178
+          "humidity": 0.17
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -2980,26 +2980,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 25.3,
-        "humidity_pct": 79.1,
-        "rain_7d_mm": 2.0,
-        "rain_14d_mm": 5.4,
-        "temp_swing_c": 0.4,
+        "humidity_pct": 78.9,
+        "rain_7d_mm": 3.7,
+        "rain_14d_mm": 3.7,
+        "temp_swing_c": 0.42,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 60,
-        "waterborne": 4
+        "mosquito": 59,
+        "waterborne": 5
       },
       "components": {
         "mosquito": {
           "temp": 0.919,
-          "rain_lagged": 0.09,
-          "humidity": 0.782
+          "rain_lagged": 0.062,
+          "humidity": 0.778
         },
         "waterborne": {
-          "rain_recent": 0.025,
-          "rain_lagged": 0.068
+          "rain_recent": 0.046,
+          "rain_lagged": 0.046
         }
       }
     },
@@ -3012,23 +3012,23 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.4,
-        "humidity_pct": 60.7,
+        "temp_mean_c": 17.5,
+        "humidity_pct": 60.5,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.94,
+        "temp_swing_c": 0.89,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 17,
+        "mosquito": 18,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.204,
+          "temp": 0.217,
           "rain_lagged": 0.0,
-          "humidity": 0.414
+          "humidity": 0.41
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -3045,21 +3045,21 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 20.7,
-        "humidity_pct": 37.2,
+        "temp_mean_c": 20.5,
+        "humidity_pct": 36.8,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.73,
+        "temp_swing_c": 0.8,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 27,
+        "mosquito": 26,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.592,
+          "temp": 0.572,
           "rain_lagged": 0.0,
           "humidity": 0.0
         },
@@ -3079,26 +3079,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 22.7,
-        "humidity_pct": 80.0,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.48,
+        "humidity_pct": 79.8,
+        "rain_7d_mm": 2.9,
+        "rain_14d_mm": 2.9,
+        "temp_swing_c": 0.51,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 50,
-        "waterborne": 0
+        "mosquito": 52,
+        "waterborne": 4
       },
       "components": {
         "mosquito": {
           "temp": 0.765,
-          "rain_lagged": 0.0,
-          "humidity": 0.8
+          "rain_lagged": 0.048,
+          "humidity": 0.796
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.036,
+          "rain_lagged": 0.036
         }
       }
     },
@@ -3111,11 +3111,11 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 24.1,
-        "humidity_pct": 48.9,
+        "temp_mean_c": 24.0,
+        "humidity_pct": 48.8,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.48,
+        "temp_swing_c": 0.53,
         "has_temp": true,
         "has_precip": true
       },
@@ -3125,9 +3125,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.858,
+          "temp": 0.852,
           "rain_lagged": 0.0,
-          "humidity": 0.178
+          "humidity": 0.176
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -3145,10 +3145,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 27.3,
-        "humidity_pct": 62.7,
+        "humidity_pct": 62.8,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.35,
+        "temp_swing_c": 0.36,
         "has_temp": true,
         "has_precip": true
       },
@@ -3160,7 +3160,7 @@
         "mosquito": {
           "temp": 0.983,
           "rain_lagged": 0.0,
-          "humidity": 0.454
+          "humidity": 0.456
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -3177,11 +3177,11 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 23.7,
-        "humidity_pct": 63.2,
+        "temp_mean_c": 23.6,
+        "humidity_pct": 63.4,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.3,
+        "temp_swing_c": 0.29,
         "has_temp": true,
         "has_precip": true
       },
@@ -3191,9 +3191,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.834,
+          "temp": 0.827,
           "rain_lagged": 0.0,
-          "humidity": 0.464
+          "humidity": 0.468
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -3210,23 +3210,23 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.4,
-        "humidity_pct": 64.4,
+        "temp_mean_c": 17.6,
+        "humidity_pct": 64.1,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 1.08,
+        "temp_swing_c": 1.01,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 19,
+        "mosquito": 20,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.204,
+          "temp": 0.231,
           "rain_lagged": 0.0,
-          "humidity": 0.488
+          "humidity": 0.482
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -3244,10 +3244,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.7,
-        "humidity_pct": 56.5,
+        "humidity_pct": 56.6,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.42,
+        "temp_swing_c": 0.46,
         "has_temp": true,
         "has_precip": true
       },
@@ -3259,7 +3259,7 @@
         "mosquito": {
           "temp": 0.834,
           "rain_lagged": 0.0,
-          "humidity": 0.33
+          "humidity": 0.332
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -3277,22 +3277,22 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.1,
-        "humidity_pct": 40.8,
+        "humidity_pct": 41.9,
         "rain_7d_mm": 9.3,
         "rain_14d_mm": 9.3,
-        "temp_swing_c": 1.04,
+        "temp_swing_c": 1.0,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 6,
+        "mosquito": 7,
         "waterborne": 12
       },
       "components": {
         "mosquito": {
           "temp": 0.015,
           "rain_lagged": 0.155,
-          "humidity": 0.016
+          "humidity": 0.038
         },
         "waterborne": {
           "rain_recent": 0.116,
@@ -3309,11 +3309,11 @@
       "climate": "tropical_wet",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 19.7,
-        "humidity_pct": 57.8,
+        "temp_mean_c": 19.8,
+        "humidity_pct": 57.5,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.59,
+        "temp_swing_c": 0.6,
         "has_temp": true,
         "has_precip": true
       },
@@ -3323,9 +3323,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.488,
+          "temp": 0.499,
           "rain_lagged": 0.0,
-          "humidity": 0.356
+          "humidity": 0.35
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -3342,11 +3342,11 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.5,
-        "humidity_pct": 59.9,
+        "temp_mean_c": 17.6,
+        "humidity_pct": 59.6,
         "rain_7d_mm": 0.3,
         "rain_14d_mm": 0.3,
-        "temp_swing_c": 0.92,
+        "temp_swing_c": 0.88,
         "has_temp": true,
         "has_precip": true
       },
@@ -3356,9 +3356,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.217,
+          "temp": 0.231,
           "rain_lagged": 0.005,
-          "humidity": 0.398
+          "humidity": 0.392
         },
         "waterborne": {
           "rain_recent": 0.004,
@@ -3376,10 +3376,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.2,
-        "humidity_pct": 44.4,
+        "humidity_pct": 45.0,
         "rain_7d_mm": 2.9,
         "rain_14d_mm": 2.9,
-        "temp_swing_c": 0.95,
+        "temp_swing_c": 0.87,
         "has_temp": true,
         "has_precip": true
       },
@@ -3391,7 +3391,7 @@
         "mosquito": {
           "temp": 0.031,
           "rain_lagged": 0.048,
-          "humidity": 0.088
+          "humidity": 0.1
         },
         "waterborne": {
           "rain_recent": 0.036,
@@ -3408,23 +3408,23 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 22.4,
-        "humidity_pct": 50.9,
+        "temp_mean_c": 22.3,
+        "humidity_pct": 50.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.46,
+        "temp_swing_c": 0.47,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 38,
+        "mosquito": 37,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.742,
+          "temp": 0.734,
           "rain_lagged": 0.0,
-          "humidity": 0.218
+          "humidity": 0.214
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -3442,7 +3442,7 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 21.6,
-        "humidity_pct": 56.5,
+        "humidity_pct": 56.0,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
         "temp_swing_c": 0.68,
@@ -3457,7 +3457,7 @@
         "mosquito": {
           "temp": 0.676,
           "rain_lagged": 0.0,
-          "humidity": 0.33
+          "humidity": 0.32
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -3475,22 +3475,22 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.7,
-        "humidity_pct": 42.4,
+        "humidity_pct": 43.3,
         "rain_7d_mm": 0.8,
         "rain_14d_mm": 0.8,
-        "temp_swing_c": 0.84,
+        "temp_swing_c": 0.75,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 6,
+        "mosquito": 7,
         "waterborne": 1
       },
       "components": {
         "mosquito": {
           "temp": 0.105,
           "rain_lagged": 0.013,
-          "humidity": 0.048
+          "humidity": 0.066
         },
         "waterborne": {
           "rain_recent": 0.01,
@@ -3507,27 +3507,27 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 18.6,
-        "humidity_pct": 59.0,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.83,
+        "temp_mean_c": 18.5,
+        "humidity_pct": 59.3,
+        "rain_7d_mm": 2.5,
+        "rain_14d_mm": 2.5,
+        "temp_swing_c": 0.92,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 24,
-        "waterborne": 0
+        "mosquito": 25,
+        "waterborne": 3
       },
       "components": {
         "mosquito": {
-          "temp": 0.36,
-          "rain_lagged": 0.0,
-          "humidity": 0.38
+          "temp": 0.348,
+          "rain_lagged": 0.042,
+          "humidity": 0.386
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.031,
+          "rain_lagged": 0.031
         }
       }
     },
@@ -3540,21 +3540,21 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 19.9,
-        "humidity_pct": 38.0,
+        "temp_mean_c": 19.7,
+        "humidity_pct": 37.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 1.02,
+        "temp_swing_c": 1.06,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 23,
+        "mosquito": 22,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.51,
+          "temp": 0.488,
           "rain_lagged": 0.0,
           "humidity": 0.0
         },
@@ -3577,7 +3577,7 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 22.4,
-        "humidity_pct": 68.6,
+        "humidity_pct": 69.1,
         "rain_7d_mm": 0.2,
         "rain_14d_mm": 0.2,
         "temp_swing_c": 0.5,
@@ -3592,7 +3592,7 @@
         "mosquito": {
           "temp": 0.742,
           "rain_lagged": 0.003,
-          "humidity": 0.572
+          "humidity": 0.582
         },
         "waterborne": {
           "rain_recent": 0.003,
@@ -3609,8 +3609,8 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.9,
-        "humidity_pct": 65.2,
+        "temp_mean_c": 17.0,
+        "humidity_pct": 64.8,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
         "temp_swing_c": 0.87,
@@ -3618,14 +3618,14 @@
         "has_precip": true
       },
       "families": {
-        "mosquito": 16,
+        "mosquito": 17,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.134,
+          "temp": 0.148,
           "rain_lagged": 0.0,
-          "humidity": 0.504
+          "humidity": 0.496
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -3643,10 +3643,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 17.3,
-        "humidity_pct": 48.8,
+        "humidity_pct": 49.5,
         "rain_7d_mm": 5.0,
         "rain_14d_mm": 5.0,
-        "temp_swing_c": 1.05,
+        "temp_swing_c": 1.02,
         "has_temp": true,
         "has_precip": true
       },
@@ -3658,7 +3658,7 @@
         "mosquito": {
           "temp": 0.19,
           "rain_lagged": 0.083,
-          "humidity": 0.176
+          "humidity": 0.19
         },
         "waterborne": {
           "rain_recent": 0.062,
@@ -3676,7 +3676,7 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 24.8,
-        "humidity_pct": 79.6,
+        "humidity_pct": 79.2,
         "rain_7d_mm": 31.9,
         "rain_14d_mm": 31.9,
         "temp_swing_c": 0.46,
@@ -3691,7 +3691,7 @@
         "mosquito": {
           "temp": 0.896,
           "rain_lagged": 0.532,
-          "humidity": 0.792
+          "humidity": 0.784
         },
         "waterborne": {
           "rain_recent": 0.399,
@@ -3708,27 +3708,27 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 20.0,
-        "humidity_pct": 55.7,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.68,
+        "temp_mean_c": 19.9,
+        "humidity_pct": 56.2,
+        "rain_7d_mm": 3.4,
+        "rain_14d_mm": 3.4,
+        "temp_swing_c": 0.73,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 30,
-        "waterborne": 0
+        "mosquito": 31,
+        "waterborne": 4
       },
       "components": {
         "mosquito": {
-          "temp": 0.521,
-          "rain_lagged": 0.0,
-          "humidity": 0.314
+          "temp": 0.51,
+          "rain_lagged": 0.057,
+          "humidity": 0.324
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.042,
+          "rain_lagged": 0.042
         }
       }
     },
@@ -3741,27 +3741,27 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.1,
-        "humidity_pct": 53.6,
-        "rain_7d_mm": 3.5,
-        "rain_14d_mm": 3.5,
-        "temp_swing_c": 0.92,
+        "temp_mean_c": 16.0,
+        "humidity_pct": 54.4,
+        "rain_7d_mm": 5.2,
+        "rain_14d_mm": 5.2,
+        "temp_swing_c": 0.99,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 8,
-        "waterborne": 4
+        "mosquito": 9,
+        "waterborne": 6
       },
       "components": {
         "mosquito": {
-          "temp": 0.015,
-          "rain_lagged": 0.058,
-          "humidity": 0.272
+          "temp": 0.0,
+          "rain_lagged": 0.087,
+          "humidity": 0.288
         },
         "waterborne": {
-          "rain_recent": 0.044,
-          "rain_lagged": 0.044
+          "rain_recent": 0.065,
+          "rain_lagged": 0.065
         }
       }
     },
@@ -3775,22 +3775,22 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 26.4,
-        "humidity_pct": 70.8,
+        "humidity_pct": 70.6,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.52,
+        "temp_swing_c": 0.51,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 56,
+        "mosquito": 55,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
           "temp": 0.96,
           "rain_lagged": 0.0,
-          "humidity": 0.616
+          "humidity": 0.612
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -3808,10 +3808,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 17.6,
-        "humidity_pct": 46.3,
+        "humidity_pct": 47.0,
         "rain_7d_mm": 1.1,
         "rain_14d_mm": 1.1,
-        "temp_swing_c": 1.13,
+        "temp_swing_c": 1.09,
         "has_temp": true,
         "has_precip": true
       },
@@ -3823,7 +3823,7 @@
         "mosquito": {
           "temp": 0.231,
           "rain_lagged": 0.018,
-          "humidity": 0.126
+          "humidity": 0.14
         },
         "waterborne": {
           "rain_recent": 0.014,
@@ -3841,9 +3841,9 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 25.1,
-        "humidity_pct": 72.2,
+        "humidity_pct": 72.4,
         "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.2,
+        "rain_14d_mm": 0.0,
         "temp_swing_c": 0.27,
         "has_temp": true,
         "has_precip": true
@@ -3855,12 +3855,12 @@
       "components": {
         "mosquito": {
           "temp": 0.91,
-          "rain_lagged": 0.003,
-          "humidity": 0.644
+          "rain_lagged": 0.0,
+          "humidity": 0.648
         },
         "waterborne": {
           "rain_recent": 0.0,
-          "rain_lagged": 0.003
+          "rain_lagged": 0.0
         }
       }
     },
@@ -3874,10 +3874,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.1,
-        "humidity_pct": 54.1,
+        "humidity_pct": 54.3,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.58,
+        "temp_swing_c": 0.6,
         "has_temp": true,
         "has_precip": true
       },
@@ -3889,7 +3889,7 @@
         "mosquito": {
           "temp": 0.794,
           "rain_lagged": 0.0,
-          "humidity": 0.282
+          "humidity": 0.286
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -3906,23 +3906,23 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.4,
-        "humidity_pct": 42.0,
+        "temp_mean_c": 16.3,
+        "humidity_pct": 43.1,
         "rain_7d_mm": 1.7,
         "rain_14d_mm": 1.7,
-        "temp_swing_c": 0.77,
+        "temp_swing_c": 0.67,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 5,
+        "mosquito": 4,
         "waterborne": 2
       },
       "components": {
         "mosquito": {
-          "temp": 0.061,
+          "temp": 0.046,
           "rain_lagged": 0.028,
-          "humidity": 0.04
+          "humidity": 0.062
         },
         "waterborne": {
           "rain_recent": 0.021,
@@ -3939,8 +3939,8 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.9,
-        "humidity_pct": 65.2,
+        "temp_mean_c": 17.0,
+        "humidity_pct": 64.8,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
         "temp_swing_c": 0.87,
@@ -3948,14 +3948,14 @@
         "has_precip": true
       },
       "families": {
-        "mosquito": 16,
+        "mosquito": 17,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.134,
+          "temp": 0.148,
           "rain_lagged": 0.0,
-          "humidity": 0.504
+          "humidity": 0.496
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -3975,11 +3975,11 @@
       ],
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 26.6,
-        "humidity_pct": 73.8,
+        "temp_mean_c": 26.7,
+        "humidity_pct": 73.7,
         "rain_7d_mm": 31.9,
         "rain_14d_mm": 31.9,
-        "temp_swing_c": 0.36,
+        "temp_swing_c": 0.35,
         "has_temp": true,
         "has_precip": true
       },
@@ -3989,9 +3989,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.966,
+          "temp": 0.969,
           "rain_lagged": 0.532,
-          "humidity": 0.676
+          "humidity": 0.674
         },
         "waterborne": {
           "rain_recent": 0.399,
@@ -4008,23 +4008,23 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 22.9,
-        "humidity_pct": 40.4,
+        "temp_mean_c": 22.6,
+        "humidity_pct": 39.6,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.64,
+        "temp_swing_c": 0.67,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 35,
+        "mosquito": 34,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.78,
+          "temp": 0.758,
           "rain_lagged": 0.0,
-          "humidity": 0.008
+          "humidity": 0.0
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -4042,10 +4042,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 28.0,
-        "humidity_pct": 57.7,
+        "humidity_pct": 57.4,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.25,
+        "temp_swing_c": 0.26,
         "has_temp": true,
         "has_precip": true
       },
@@ -4057,7 +4057,7 @@
         "mosquito": {
           "temp": 0.994,
           "rain_lagged": 0.0,
-          "humidity": 0.354
+          "humidity": 0.348
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -4078,26 +4078,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 26.1,
-        "humidity_pct": 75.9,
-        "rain_7d_mm": 2.2,
-        "rain_14d_mm": 2.2,
-        "temp_swing_c": 0.28,
+        "humidity_pct": 75.8,
+        "rain_7d_mm": 5.8,
+        "rain_14d_mm": 5.8,
+        "temp_swing_c": 0.27,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 58,
-        "waterborne": 3
+        "mosquito": 60,
+        "waterborne": 7
       },
       "components": {
         "mosquito": {
           "temp": 0.95,
-          "rain_lagged": 0.037,
-          "humidity": 0.718
+          "rain_lagged": 0.097,
+          "humidity": 0.716
         },
         "waterborne": {
-          "rain_recent": 0.028,
-          "rain_lagged": 0.028
+          "rain_recent": 0.072,
+          "rain_lagged": 0.072
         }
       }
     },
@@ -4143,23 +4143,23 @@
       "climate": "tropical_wet",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 24.3,
-        "humidity_pct": 46.5,
+        "temp_mean_c": 24.1,
+        "humidity_pct": 46.1,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.58,
+        "temp_swing_c": 0.64,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 42,
+        "mosquito": 41,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.869,
+          "temp": 0.858,
           "rain_lagged": 0.0,
-          "humidity": 0.13
+          "humidity": 0.122
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -4176,23 +4176,23 @@
       "climate": "tropical_wet",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 24.3,
-        "humidity_pct": 46.5,
+        "temp_mean_c": 24.1,
+        "humidity_pct": 46.1,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.58,
+        "temp_swing_c": 0.64,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 42,
+        "mosquito": 41,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.869,
+          "temp": 0.858,
           "rain_lagged": 0.0,
-          "humidity": 0.13
+          "humidity": 0.122
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -4210,10 +4210,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.3,
-        "humidity_pct": 46.7,
+        "humidity_pct": 46.2,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.4,
+        "temp_swing_c": 0.47,
         "has_temp": true,
         "has_precip": true
       },
@@ -4225,7 +4225,7 @@
         "mosquito": {
           "temp": 0.808,
           "rain_lagged": 0.0,
-          "humidity": 0.134
+          "humidity": 0.124
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -4243,10 +4243,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 21.1,
-        "humidity_pct": 60.1,
+        "humidity_pct": 59.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.6,
+        "temp_swing_c": 0.62,
         "has_temp": true,
         "has_precip": true
       },
@@ -4258,7 +4258,7 @@
         "mosquito": {
           "temp": 0.631,
           "rain_lagged": 0.0,
-          "humidity": 0.402
+          "humidity": 0.394
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -4276,10 +4276,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 22.0,
-        "humidity_pct": 51.3,
+        "humidity_pct": 50.8,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.49,
+        "temp_swing_c": 0.58,
         "has_temp": true,
         "has_precip": true
       },
@@ -4291,7 +4291,7 @@
         "mosquito": {
           "temp": 0.71,
           "rain_lagged": 0.0,
-          "humidity": 0.226
+          "humidity": 0.216
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -4309,10 +4309,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 21.5,
-        "humidity_pct": 60.7,
+        "humidity_pct": 60.8,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.73,
+        "temp_swing_c": 0.7,
         "has_temp": true,
         "has_precip": true
       },
@@ -4324,7 +4324,7 @@
         "mosquito": {
           "temp": 0.667,
           "rain_lagged": 0.0,
-          "humidity": 0.414
+          "humidity": 0.416
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -4341,27 +4341,27 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 22.0,
-        "humidity_pct": 54.5,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.59,
+        "temp_mean_c": 21.9,
+        "humidity_pct": 54.4,
+        "rain_7d_mm": 0.1,
+        "rain_14d_mm": 0.1,
+        "temp_swing_c": 0.6,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 38,
+        "mosquito": 37,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.71,
-          "rain_lagged": 0.0,
-          "humidity": 0.29
+          "temp": 0.702,
+          "rain_lagged": 0.002,
+          "humidity": 0.288
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.001,
+          "rain_lagged": 0.001
         }
       }
     },
@@ -4375,10 +4375,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 24.2,
-        "humidity_pct": 47.5,
+        "humidity_pct": 47.2,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.34,
+        "temp_swing_c": 0.42,
         "has_temp": true,
         "has_precip": true
       },
@@ -4390,7 +4390,7 @@
         "mosquito": {
           "temp": 0.864,
           "rain_lagged": 0.0,
-          "humidity": 0.15
+          "humidity": 0.144
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -4408,26 +4408,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 15.8,
-        "humidity_pct": 51.3,
-        "rain_7d_mm": 4.6,
-        "rain_14d_mm": 4.6,
-        "temp_swing_c": 1.06,
+        "humidity_pct": 51.4,
+        "rain_7d_mm": 6.2,
+        "rain_14d_mm": 6.2,
+        "temp_swing_c": 1.0,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 7,
-        "waterborne": 6
+        "mosquito": 8,
+        "waterborne": 8
       },
       "components": {
         "mosquito": {
           "temp": 0.0,
-          "rain_lagged": 0.077,
-          "humidity": 0.226
+          "rain_lagged": 0.103,
+          "humidity": 0.228
         },
         "waterborne": {
-          "rain_recent": 0.057,
-          "rain_lagged": 0.057
+          "rain_recent": 0.077,
+          "rain_lagged": 0.077
         }
       }
     },
@@ -4441,10 +4441,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.6,
-        "humidity_pct": 46.2,
+        "humidity_pct": 47.0,
         "rain_7d_mm": 3.9,
         "rain_14d_mm": 3.9,
-        "temp_swing_c": 0.87,
+        "temp_swing_c": 0.8,
         "has_temp": true,
         "has_precip": true
       },
@@ -4456,7 +4456,7 @@
         "mosquito": {
           "temp": 0.09,
           "rain_lagged": 0.065,
-          "humidity": 0.124
+          "humidity": 0.14
         },
         "waterborne": {
           "rain_recent": 0.049,
@@ -4473,11 +4473,11 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.2,
-        "humidity_pct": 64.0,
+        "temp_mean_c": 17.3,
+        "humidity_pct": 63.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 1.04,
+        "temp_swing_c": 1.05,
         "has_temp": true,
         "has_precip": true
       },
@@ -4487,9 +4487,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.176,
+          "temp": 0.19,
           "rain_lagged": 0.0,
-          "humidity": 0.48
+          "humidity": 0.474
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -4507,26 +4507,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 17.6,
-        "humidity_pct": 47.9,
-        "rain_7d_mm": 2.4,
-        "rain_14d_mm": 2.4,
+        "humidity_pct": 48.9,
+        "rain_7d_mm": 2.9,
+        "rain_14d_mm": 2.9,
         "temp_swing_c": 0.95,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 15,
-        "waterborne": 3
+        "mosquito": 16,
+        "waterborne": 4
       },
       "components": {
         "mosquito": {
           "temp": 0.231,
-          "rain_lagged": 0.04,
-          "humidity": 0.158
+          "rain_lagged": 0.048,
+          "humidity": 0.178
         },
         "waterborne": {
-          "rain_recent": 0.03,
-          "rain_lagged": 0.03
+          "rain_recent": 0.036,
+          "rain_lagged": 0.036
         }
       }
     },
@@ -4540,10 +4540,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.3,
-        "humidity_pct": 48.4,
+        "humidity_pct": 49.1,
         "rain_7d_mm": 5.6,
         "rain_14d_mm": 5.6,
-        "temp_swing_c": 0.87,
+        "temp_swing_c": 0.81,
         "has_temp": true,
         "has_precip": true
       },
@@ -4555,7 +4555,7 @@
         "mosquito": {
           "temp": 0.046,
           "rain_lagged": 0.093,
-          "humidity": 0.168
+          "humidity": 0.182
         },
         "waterborne": {
           "rain_recent": 0.07,
@@ -4573,10 +4573,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 15.8,
-        "humidity_pct": 51.3,
-        "rain_7d_mm": 3.9,
-        "rain_14d_mm": 3.9,
-        "temp_swing_c": 1.06,
+        "humidity_pct": 51.4,
+        "rain_7d_mm": 4.1,
+        "rain_14d_mm": 4.1,
+        "temp_swing_c": 1.0,
         "has_temp": true,
         "has_precip": true
       },
@@ -4587,12 +4587,12 @@
       "components": {
         "mosquito": {
           "temp": 0.0,
-          "rain_lagged": 0.065,
-          "humidity": 0.226
+          "rain_lagged": 0.068,
+          "humidity": 0.228
         },
         "waterborne": {
-          "rain_recent": 0.049,
-          "rain_lagged": 0.049
+          "rain_recent": 0.051,
+          "rain_lagged": 0.051
         }
       }
     },
@@ -4605,27 +4605,27 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.4,
-        "humidity_pct": 53.3,
-        "rain_7d_mm": 2.5,
-        "rain_14d_mm": 2.5,
-        "temp_swing_c": 0.81,
+        "temp_mean_c": 16.3,
+        "humidity_pct": 54.4,
+        "rain_7d_mm": 5.3,
+        "rain_14d_mm": 5.3,
+        "temp_swing_c": 0.87,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 10,
-        "waterborne": 3
+        "mosquito": 11,
+        "waterborne": 7
       },
       "components": {
         "mosquito": {
-          "temp": 0.061,
-          "rain_lagged": 0.042,
-          "humidity": 0.266
+          "temp": 0.046,
+          "rain_lagged": 0.088,
+          "humidity": 0.288
         },
         "waterborne": {
-          "rain_recent": 0.031,
-          "rain_lagged": 0.031
+          "rain_recent": 0.066,
+          "rain_lagged": 0.066
         }
       }
     },
@@ -4639,22 +4639,22 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.8,
-        "humidity_pct": 60.1,
+        "humidity_pct": 60.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 1.11,
+        "temp_swing_c": 1.12,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 13,
+        "mosquito": 14,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
           "temp": 0.119,
           "rain_lagged": 0.0,
-          "humidity": 0.402
+          "humidity": 0.414
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -4671,27 +4671,27 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.6,
-        "humidity_pct": 61.5,
-        "rain_7d_mm": 0.3,
-        "rain_14d_mm": 0.3,
-        "temp_swing_c": 1.21,
+        "temp_mean_c": 16.5,
+        "humidity_pct": 62.0,
+        "rain_7d_mm": 0.6,
+        "rain_14d_mm": 0.6,
+        "temp_swing_c": 1.19,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
         "mosquito": 13,
-        "waterborne": 0
+        "waterborne": 1
       },
       "components": {
         "mosquito": {
-          "temp": 0.09,
-          "rain_lagged": 0.005,
-          "humidity": 0.43
+          "temp": 0.075,
+          "rain_lagged": 0.01,
+          "humidity": 0.44
         },
         "waterborne": {
-          "rain_recent": 0.004,
-          "rain_lagged": 0.004
+          "rain_recent": 0.007,
+          "rain_lagged": 0.007
         }
       }
     },
@@ -4705,26 +4705,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 15.8,
-        "humidity_pct": 59.5,
-        "rain_7d_mm": 1.1,
-        "rain_14d_mm": 1.1,
-        "temp_swing_c": 0.79,
+        "humidity_pct": 60.3,
+        "rain_7d_mm": 2.3,
+        "rain_14d_mm": 2.3,
+        "temp_swing_c": 0.85,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 8,
-        "waterborne": 1
+        "mosquito": 9,
+        "waterborne": 3
       },
       "components": {
         "mosquito": {
           "temp": 0.0,
-          "rain_lagged": 0.018,
-          "humidity": 0.39
+          "rain_lagged": 0.038,
+          "humidity": 0.406
         },
         "waterborne": {
-          "rain_recent": 0.014,
-          "rain_lagged": 0.014
+          "rain_recent": 0.029,
+          "rain_lagged": 0.029
         }
       }
     },
@@ -4737,27 +4737,27 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.7,
-        "humidity_pct": 57.7,
-        "rain_7d_mm": 1.2,
-        "rain_14d_mm": 1.2,
+        "temp_mean_c": 16.6,
+        "humidity_pct": 58.4,
+        "rain_7d_mm": 2.6,
+        "rain_14d_mm": 2.6,
         "temp_swing_c": 1.05,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 12,
-        "waterborne": 2
+        "mosquito": 13,
+        "waterborne": 3
       },
       "components": {
         "mosquito": {
-          "temp": 0.105,
-          "rain_lagged": 0.02,
-          "humidity": 0.354
+          "temp": 0.09,
+          "rain_lagged": 0.043,
+          "humidity": 0.368
         },
         "waterborne": {
-          "rain_recent": 0.015,
-          "rain_lagged": 0.015
+          "rain_recent": 0.033,
+          "rain_lagged": 0.033
         }
       }
     },
@@ -4770,27 +4770,27 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.5,
-        "humidity_pct": 49.2,
-        "rain_7d_mm": 5.7,
-        "rain_14d_mm": 5.7,
-        "temp_swing_c": 0.96,
+        "temp_mean_c": 16.4,
+        "humidity_pct": 50.1,
+        "rain_7d_mm": 6.8,
+        "rain_14d_mm": 6.8,
+        "temp_swing_c": 1.03,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 10,
-        "waterborne": 7
+        "mosquito": 11,
+        "waterborne": 8
       },
       "components": {
         "mosquito": {
-          "temp": 0.075,
-          "rain_lagged": 0.095,
-          "humidity": 0.184
+          "temp": 0.061,
+          "rain_lagged": 0.113,
+          "humidity": 0.202
         },
         "waterborne": {
-          "rain_recent": 0.071,
-          "rain_lagged": 0.071
+          "rain_recent": 0.085,
+          "rain_lagged": 0.085
         }
       }
     },
@@ -4803,21 +4803,21 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.2,
+        "temp_mean_c": 17.3,
         "humidity_pct": 60.9,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.94,
+        "temp_swing_c": 0.91,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 16,
+        "mosquito": 17,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.176,
+          "temp": 0.19,
           "rain_lagged": 0.0,
           "humidity": 0.418
         },
@@ -4836,23 +4836,23 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.1,
-        "humidity_pct": 62.8,
+        "temp_mean_c": 17.2,
+        "humidity_pct": 62.5,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.98,
+        "temp_swing_c": 0.94,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 16,
+        "mosquito": 17,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.162,
+          "temp": 0.176,
           "rain_lagged": 0.0,
-          "humidity": 0.456
+          "humidity": 0.45
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -4869,23 +4869,23 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.2,
-        "humidity_pct": 62.9,
+        "temp_mean_c": 17.3,
+        "humidity_pct": 62.5,
         "rain_7d_mm": 0.1,
         "rain_14d_mm": 0.1,
-        "temp_swing_c": 0.85,
+        "temp_swing_c": 0.82,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 17,
+        "mosquito": 18,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.176,
+          "temp": 0.19,
           "rain_lagged": 0.002,
-          "humidity": 0.458
+          "humidity": 0.45
         },
         "waterborne": {
           "rain_recent": 0.001,
@@ -4902,23 +4902,23 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 18.0,
-        "humidity_pct": 60.3,
+        "temp_mean_c": 18.1,
+        "humidity_pct": 60.0,
         "rain_7d_mm": 0.7,
         "rain_14d_mm": 0.7,
-        "temp_swing_c": 0.88,
+        "temp_swing_c": 0.87,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 21,
+        "mosquito": 22,
         "waterborne": 1
       },
       "components": {
         "mosquito": {
-          "temp": 0.284,
+          "temp": 0.297,
           "rain_lagged": 0.012,
-          "humidity": 0.406
+          "humidity": 0.4
         },
         "waterborne": {
           "rain_recent": 0.009,
@@ -4936,22 +4936,22 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 17.9,
-        "humidity_pct": 59.8,
+        "humidity_pct": 59.5,
         "rain_7d_mm": 0.8,
         "rain_14d_mm": 0.8,
-        "temp_swing_c": 0.82,
+        "temp_swing_c": 0.85,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 21,
+        "mosquito": 20,
         "waterborne": 1
       },
       "components": {
         "mosquito": {
           "temp": 0.271,
           "rain_lagged": 0.013,
-          "humidity": 0.396
+          "humidity": 0.39
         },
         "waterborne": {
           "rain_recent": 0.01,
@@ -4968,23 +4968,23 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.0,
-        "humidity_pct": 64.2,
+        "temp_mean_c": 17.1,
+        "humidity_pct": 63.9,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.91,
+        "temp_swing_c": 0.89,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 16,
+        "mosquito": 17,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.148,
+          "temp": 0.162,
           "rain_lagged": 0.0,
-          "humidity": 0.484
+          "humidity": 0.478
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5004,11 +5004,11 @@
       ],
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 19.2,
-        "humidity_pct": 60.2,
+        "temp_mean_c": 19.4,
+        "humidity_pct": 59.9,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.92,
+        "temp_swing_c": 0.89,
         "has_temp": true,
         "has_precip": true
       },
@@ -5018,9 +5018,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.432,
+          "temp": 0.455,
           "rain_lagged": 0.0,
-          "humidity": 0.404
+          "humidity": 0.398
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5037,23 +5037,23 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 18.3,
-        "humidity_pct": 59.3,
+        "temp_mean_c": 18.4,
+        "humidity_pct": 59.0,
         "rain_7d_mm": 0.2,
         "rain_14d_mm": 0.2,
-        "temp_swing_c": 0.79,
+        "temp_swing_c": 0.76,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 22,
+        "mosquito": 23,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.323,
+          "temp": 0.335,
           "rain_lagged": 0.003,
-          "humidity": 0.386
+          "humidity": 0.38
         },
         "waterborne": {
           "rain_recent": 0.003,
@@ -5073,23 +5073,23 @@
       ],
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 18.5,
-        "humidity_pct": 60.1,
+        "temp_mean_c": 18.7,
+        "humidity_pct": 59.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.79,
+        "temp_swing_c": 0.71,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 24,
+        "mosquito": 25,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.348,
+          "temp": 0.372,
           "rain_lagged": 0.0,
-          "humidity": 0.402
+          "humidity": 0.394
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5106,11 +5106,11 @@
       "climate": "tropical_wet",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 18.8,
-        "humidity_pct": 68.8,
+        "temp_mean_c": 18.9,
+        "humidity_pct": 68.5,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 1.01,
+        "temp_swing_c": 0.99,
         "has_temp": true,
         "has_precip": true
       },
@@ -5120,9 +5120,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.384,
+          "temp": 0.396,
           "rain_lagged": 0.0,
-          "humidity": 0.576
+          "humidity": 0.57
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5139,21 +5139,21 @@
       "climate": "tropical_wet",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 19.9,
+        "temp_mean_c": 20.0,
         "humidity_pct": 68.8,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.86,
+        "temp_swing_c": 0.83,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 34,
+        "mosquito": 35,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.51,
+          "temp": 0.521,
           "rain_lagged": 0.0,
           "humidity": 0.576
         },
@@ -5172,8 +5172,8 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 18.2,
-        "humidity_pct": 39.4,
+        "temp_mean_c": 18.0,
+        "humidity_pct": 39.2,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
         "temp_swing_c": 1.26,
@@ -5181,12 +5181,12 @@
         "has_precip": true
       },
       "families": {
-        "mosquito": 14,
+        "mosquito": 13,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.31,
+          "temp": 0.284,
           "rain_lagged": 0.0,
           "humidity": 0.0
         },
@@ -5205,21 +5205,21 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.6,
-        "humidity_pct": 36.9,
+        "temp_mean_c": 16.5,
+        "humidity_pct": 36.1,
         "rain_7d_mm": 0.8,
         "rain_14d_mm": 0.8,
-        "temp_swing_c": 0.72,
+        "temp_swing_c": 0.76,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 5,
+        "mosquito": 4,
         "waterborne": 1
       },
       "components": {
         "mosquito": {
-          "temp": 0.09,
+          "temp": 0.075,
           "rain_lagged": 0.013,
           "humidity": 0.0
         },
@@ -5238,21 +5238,21 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 20.7,
-        "humidity_pct": 33.6,
+        "temp_mean_c": 20.3,
+        "humidity_pct": 33.2,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 1.09,
+        "temp_swing_c": 1.11,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 27,
+        "mosquito": 25,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.592,
+          "temp": 0.552,
           "rain_lagged": 0.0,
           "humidity": 0.0
         },
@@ -5272,22 +5272,22 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 17.8,
-        "humidity_pct": 49.8,
+        "humidity_pct": 50.5,
         "rain_7d_mm": 3.0,
         "rain_14d_mm": 3.0,
-        "temp_swing_c": 0.99,
+        "temp_swing_c": 0.94,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 17,
+        "mosquito": 18,
         "waterborne": 4
       },
       "components": {
         "mosquito": {
           "temp": 0.258,
           "rain_lagged": 0.05,
-          "humidity": 0.196
+          "humidity": 0.21
         },
         "waterborne": {
           "rain_recent": 0.037,
@@ -5304,21 +5304,21 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.0,
-        "humidity_pct": 37.5,
+        "temp_mean_c": 16.9,
+        "humidity_pct": 36.8,
         "rain_7d_mm": 1.5,
         "rain_14d_mm": 1.5,
-        "temp_swing_c": 0.72,
+        "temp_swing_c": 0.77,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 8,
+        "mosquito": 7,
         "waterborne": 2
       },
       "components": {
         "mosquito": {
-          "temp": 0.148,
+          "temp": 0.134,
           "rain_lagged": 0.025,
           "humidity": 0.0
         },
@@ -5337,27 +5337,27 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.8,
-        "humidity_pct": 65.7,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.74,
+        "temp_mean_c": 17.7,
+        "humidity_pct": 66.2,
+        "rain_7d_mm": 0.6,
+        "rain_14d_mm": 0.6,
+        "temp_swing_c": 0.77,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
         "mosquito": 22,
-        "waterborne": 0
+        "waterborne": 1
       },
       "components": {
         "mosquito": {
-          "temp": 0.258,
-          "rain_lagged": 0.0,
-          "humidity": 0.514
+          "temp": 0.244,
+          "rain_lagged": 0.01,
+          "humidity": 0.524
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.007,
+          "rain_lagged": 0.007
         }
       }
     },
@@ -5370,7 +5370,7 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 20.0,
+        "temp_mean_c": 19.9,
         "humidity_pct": 55.1,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
@@ -5384,7 +5384,7 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.521,
+          "temp": 0.51,
           "rain_lagged": 0.0,
           "humidity": 0.302
         },
@@ -5404,10 +5404,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 18.3,
-        "humidity_pct": 55.9,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.78,
+        "humidity_pct": 55.8,
+        "rain_7d_mm": 0.1,
+        "rain_14d_mm": 0.1,
+        "temp_swing_c": 0.8,
         "has_temp": true,
         "has_precip": true
       },
@@ -5418,12 +5418,12 @@
       "components": {
         "mosquito": {
           "temp": 0.323,
-          "rain_lagged": 0.0,
-          "humidity": 0.318
+          "rain_lagged": 0.002,
+          "humidity": 0.316
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.001,
+          "rain_lagged": 0.001
         }
       }
     },
@@ -5437,7 +5437,7 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 17.9,
-        "humidity_pct": 58.5,
+        "humidity_pct": 58.3,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
         "temp_swing_c": 0.79,
@@ -5452,7 +5452,7 @@
         "mosquito": {
           "temp": 0.271,
           "rain_lagged": 0.0,
-          "humidity": 0.37
+          "humidity": 0.366
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5470,10 +5470,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 18.7,
-        "humidity_pct": 64.8,
+        "humidity_pct": 65.0,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.8,
+        "temp_swing_c": 0.79,
         "has_temp": true,
         "has_precip": true
       },
@@ -5485,7 +5485,7 @@
         "mosquito": {
           "temp": 0.372,
           "rain_lagged": 0.0,
-          "humidity": 0.496
+          "humidity": 0.5
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5503,10 +5503,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 17.8,
-        "humidity_pct": 63.2,
+        "humidity_pct": 63.1,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.69,
+        "temp_swing_c": 0.73,
         "has_temp": true,
         "has_precip": true
       },
@@ -5518,7 +5518,7 @@
         "mosquito": {
           "temp": 0.258,
           "rain_lagged": 0.0,
-          "humidity": 0.464
+          "humidity": 0.462
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5535,27 +5535,27 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.7,
-        "humidity_pct": 56.2,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.82,
+        "temp_mean_c": 17.8,
+        "humidity_pct": 55.8,
+        "rain_7d_mm": 0.5,
+        "rain_14d_mm": 0.5,
+        "temp_swing_c": 0.83,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 17,
-        "waterborne": 0
+        "mosquito": 18,
+        "waterborne": 1
       },
       "components": {
         "mosquito": {
-          "temp": 0.244,
-          "rain_lagged": 0.0,
-          "humidity": 0.324
+          "temp": 0.258,
+          "rain_lagged": 0.008,
+          "humidity": 0.316
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.006,
+          "rain_lagged": 0.006
         }
       }
     },
@@ -5569,10 +5569,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 20.4,
-        "humidity_pct": 61.5,
+        "humidity_pct": 61.4,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.84,
+        "temp_swing_c": 0.8,
         "has_temp": true,
         "has_precip": true
       },
@@ -5584,7 +5584,7 @@
         "mosquito": {
           "temp": 0.562,
           "rain_lagged": 0.0,
-          "humidity": 0.43
+          "humidity": 0.428
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5601,23 +5601,23 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 23.9,
-        "humidity_pct": 42.1,
+        "temp_mean_c": 23.6,
+        "humidity_pct": 41.6,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.82,
+        "temp_swing_c": 0.79,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 39,
+        "mosquito": 38,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.846,
+          "temp": 0.827,
           "rain_lagged": 0.0,
-          "humidity": 0.042
+          "humidity": 0.032
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5634,23 +5634,23 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 23.2,
-        "humidity_pct": 45.5,
+        "temp_mean_c": 22.8,
+        "humidity_pct": 44.0,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.75,
+        "temp_swing_c": 0.78,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 38,
+        "mosquito": 36,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.801,
+          "temp": 0.773,
           "rain_lagged": 0.0,
-          "humidity": 0.11
+          "humidity": 0.08
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5667,23 +5667,23 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 23.5,
-        "humidity_pct": 42.4,
+        "temp_mean_c": 23.2,
+        "humidity_pct": 41.8,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.68,
+        "temp_swing_c": 0.71,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 38,
+        "mosquito": 37,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.821,
+          "temp": 0.801,
           "rain_lagged": 0.0,
-          "humidity": 0.048
+          "humidity": 0.036
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5700,23 +5700,23 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 23.5,
-        "humidity_pct": 42.4,
+        "temp_mean_c": 23.2,
+        "humidity_pct": 41.8,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.68,
+        "temp_swing_c": 0.71,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 38,
+        "mosquito": 37,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.821,
+          "temp": 0.801,
           "rain_lagged": 0.0,
-          "humidity": 0.048
+          "humidity": 0.036
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5733,23 +5733,23 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 23.7,
-        "humidity_pct": 46.4,
+        "temp_mean_c": 23.5,
+        "humidity_pct": 45.9,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.62,
+        "temp_swing_c": 0.67,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 40,
+        "mosquito": 39,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.834,
+          "temp": 0.821,
           "rain_lagged": 0.0,
-          "humidity": 0.128
+          "humidity": 0.118
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5766,11 +5766,11 @@
       "climate": "tropical_wet",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 24.1,
-        "humidity_pct": 46.5,
+        "temp_mean_c": 23.9,
+        "humidity_pct": 46.1,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.61,
+        "temp_swing_c": 0.67,
         "has_temp": true,
         "has_precip": true
       },
@@ -5780,9 +5780,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.858,
+          "temp": 0.846,
           "rain_lagged": 0.0,
-          "humidity": 0.13
+          "humidity": 0.122
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5803,22 +5803,22 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 21.8,
-        "humidity_pct": 61.0,
+        "humidity_pct": 60.6,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.55,
+        "temp_swing_c": 0.58,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 40,
+        "mosquito": 39,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
           "temp": 0.693,
           "rain_lagged": 0.0,
-          "humidity": 0.42
+          "humidity": 0.412
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5838,11 +5838,11 @@
       ],
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 23.4,
-        "humidity_pct": 48.8,
+        "temp_mean_c": 23.3,
+        "humidity_pct": 48.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.38,
+        "temp_swing_c": 0.37,
         "has_temp": true,
         "has_precip": true
       },
@@ -5852,9 +5852,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.814,
+          "temp": 0.808,
           "rain_lagged": 0.0,
-          "humidity": 0.176
+          "humidity": 0.174
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5871,11 +5871,11 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 23.9,
-        "humidity_pct": 59.8,
+        "temp_mean_c": 23.8,
+        "humidity_pct": 60.1,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.29,
+        "temp_swing_c": 0.36,
         "has_temp": true,
         "has_precip": true
       },
@@ -5885,9 +5885,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.846,
+          "temp": 0.84,
           "rain_lagged": 0.0,
-          "humidity": 0.396
+          "humidity": 0.402
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5905,10 +5905,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 24.7,
-        "humidity_pct": 65.0,
+        "humidity_pct": 64.9,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.41,
+        "temp_swing_c": 0.43,
         "has_temp": true,
         "has_precip": true
       },
@@ -5920,7 +5920,7 @@
         "mosquito": {
           "temp": 0.891,
           "rain_lagged": 0.0,
-          "humidity": 0.5
+          "humidity": 0.498
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5937,11 +5937,11 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 20.5,
-        "humidity_pct": 67.9,
+        "temp_mean_c": 20.6,
+        "humidity_pct": 67.3,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.61,
+        "temp_swing_c": 0.6,
         "has_temp": true,
         "has_precip": true
       },
@@ -5951,9 +5951,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.572,
+          "temp": 0.582,
           "rain_lagged": 0.0,
-          "humidity": 0.558
+          "humidity": 0.546
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -5971,26 +5971,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.0,
-        "humidity_pct": 80.2,
-        "rain_7d_mm": 0.3,
-        "rain_14d_mm": 0.3,
-        "temp_swing_c": 0.5,
+        "humidity_pct": 80.0,
+        "rain_7d_mm": 2.0,
+        "rain_14d_mm": 2.0,
+        "temp_swing_c": 0.52,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 52,
-        "waterborne": 0
+        "mosquito": 53,
+        "waterborne": 2
       },
       "components": {
         "mosquito": {
           "temp": 0.787,
-          "rain_lagged": 0.005,
-          "humidity": 0.804
+          "rain_lagged": 0.033,
+          "humidity": 0.8
         },
         "waterborne": {
-          "rain_recent": 0.004,
-          "rain_lagged": 0.004
+          "rain_recent": 0.025,
+          "rain_lagged": 0.025
         }
       }
     },
@@ -6006,27 +6006,27 @@
       ],
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 25.7,
-        "humidity_pct": 80.9,
-        "rain_7d_mm": 0.8,
-        "rain_14d_mm": 4.4,
-        "temp_swing_c": 0.36,
+        "temp_mean_c": 25.8,
+        "humidity_pct": 80.8,
+        "rain_7d_mm": 2.7,
+        "rain_14d_mm": 2.7,
+        "temp_swing_c": 0.37,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 61,
+        "mosquito": 60,
         "waterborne": 3
       },
       "components": {
         "mosquito": {
-          "temp": 0.936,
-          "rain_lagged": 0.073,
-          "humidity": 0.818
+          "temp": 0.939,
+          "rain_lagged": 0.045,
+          "humidity": 0.816
         },
         "waterborne": {
-          "rain_recent": 0.01,
-          "rain_lagged": 0.055
+          "rain_recent": 0.034,
+          "rain_lagged": 0.034
         }
       }
     },
@@ -6040,10 +6040,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.6,
-        "humidity_pct": 81.7,
+        "humidity_pct": 81.5,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.49,
+        "temp_swing_c": 0.48,
         "has_temp": true,
         "has_precip": true
       },
@@ -6055,7 +6055,7 @@
         "mosquito": {
           "temp": 0.827,
           "rain_lagged": 0.0,
-          "humidity": 0.834
+          "humidity": 0.83
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -6072,27 +6072,27 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 25.3,
-        "humidity_pct": 78.2,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.43,
+        "temp_mean_c": 25.4,
+        "humidity_pct": 77.9,
+        "rain_7d_mm": 0.5,
+        "rain_14d_mm": 0.5,
+        "temp_swing_c": 0.44,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
         "mosquito": 57,
-        "waterborne": 0
+        "waterborne": 1
       },
       "components": {
         "mosquito": {
-          "temp": 0.919,
-          "rain_lagged": 0.0,
-          "humidity": 0.764
+          "temp": 0.923,
+          "rain_lagged": 0.008,
+          "humidity": 0.758
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.006,
+          "rain_lagged": 0.006
         }
       }
     },
@@ -6105,11 +6105,11 @@
       "climate": "tropical_wet",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 27.5,
-        "humidity_pct": 76.0,
-        "rain_7d_mm": 26.2,
-        "rain_14d_mm": 26.5,
-        "temp_swing_c": 0.2,
+        "temp_mean_c": 27.4,
+        "humidity_pct": 76.2,
+        "rain_7d_mm": 26.3,
+        "rain_14d_mm": 26.3,
+        "temp_swing_c": 0.21,
         "has_temp": true,
         "has_precip": true
       },
@@ -6119,13 +6119,13 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.987,
-          "rain_lagged": 0.442,
-          "humidity": 0.72
+          "temp": 0.985,
+          "rain_lagged": 0.438,
+          "humidity": 0.724
         },
         "waterborne": {
-          "rain_recent": 0.328,
-          "rain_lagged": 0.331
+          "rain_recent": 0.329,
+          "rain_lagged": 0.329
         }
       }
     },
@@ -6139,26 +6139,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 25.0,
-        "humidity_pct": 76.7,
-        "rain_7d_mm": 1.1,
-        "rain_14d_mm": 1.1,
-        "temp_swing_c": 0.35,
+        "humidity_pct": 76.5,
+        "rain_7d_mm": 6.8,
+        "rain_14d_mm": 6.8,
+        "temp_swing_c": 0.34,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 56,
-        "waterborne": 1
+        "mosquito": 59,
+        "waterborne": 8
       },
       "components": {
         "mosquito": {
           "temp": 0.905,
-          "rain_lagged": 0.018,
-          "humidity": 0.734
+          "rain_lagged": 0.113,
+          "humidity": 0.73
         },
         "waterborne": {
-          "rain_recent": 0.014,
-          "rain_lagged": 0.014
+          "rain_recent": 0.085,
+          "rain_lagged": 0.085
         }
       }
     },
@@ -6171,11 +6171,11 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 20.8,
-        "humidity_pct": 78.5,
+        "temp_mean_c": 20.7,
+        "humidity_pct": 78.4,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.67,
+        "temp_swing_c": 0.65,
         "has_temp": true,
         "has_precip": true
       },
@@ -6185,9 +6185,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.602,
+          "temp": 0.592,
           "rain_lagged": 0.0,
-          "humidity": 0.77
+          "humidity": 0.768
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -6205,10 +6205,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.9,
-        "humidity_pct": 75.8,
+        "humidity_pct": 75.9,
         "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.1,
-        "temp_swing_c": 0.31,
+        "rain_14d_mm": 0.0,
+        "temp_swing_c": 0.3,
         "has_temp": true,
         "has_precip": true
       },
@@ -6219,12 +6219,12 @@
       "components": {
         "mosquito": {
           "temp": 0.846,
-          "rain_lagged": 0.002,
-          "humidity": 0.716
+          "rain_lagged": 0.0,
+          "humidity": 0.718
         },
         "waterborne": {
           "rain_recent": 0.0,
-          "rain_lagged": 0.001
+          "rain_lagged": 0.0
         }
       }
     },
@@ -6238,10 +6238,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 22.9,
-        "humidity_pct": 76.1,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.38,
+        "humidity_pct": 76.0,
+        "rain_7d_mm": 0.4,
+        "rain_14d_mm": 0.4,
+        "temp_swing_c": 0.42,
         "has_temp": true,
         "has_precip": true
       },
@@ -6252,12 +6252,12 @@
       "components": {
         "mosquito": {
           "temp": 0.78,
-          "rain_lagged": 0.0,
-          "humidity": 0.722
+          "rain_lagged": 0.007,
+          "humidity": 0.72
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.005,
+          "rain_lagged": 0.005
         }
       }
     },
@@ -6271,10 +6271,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.4,
-        "humidity_pct": 61.6,
+        "humidity_pct": 61.5,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.4,
+        "temp_swing_c": 0.39,
         "has_temp": true,
         "has_precip": true
       },
@@ -6286,7 +6286,7 @@
         "mosquito": {
           "temp": 0.814,
           "rain_lagged": 0.0,
-          "humidity": 0.432
+          "humidity": 0.43
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -6303,21 +6303,21 @@
       "climate": "tropical_savanna",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 24.4,
+        "temp_mean_c": 24.3,
         "humidity_pct": 78.4,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.32,
+        "temp_swing_c": 0.31,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 55,
+        "mosquito": 54,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.875,
+          "temp": 0.869,
           "rain_lagged": 0.0,
           "humidity": 0.768
         },
@@ -6337,10 +6337,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 24.4,
-        "humidity_pct": 78.7,
+        "humidity_pct": 78.8,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.34,
+        "temp_swing_c": 0.35,
         "has_temp": true,
         "has_precip": true
       },
@@ -6352,7 +6352,7 @@
         "mosquito": {
           "temp": 0.875,
           "rain_lagged": 0.0,
-          "humidity": 0.774
+          "humidity": 0.776
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -6373,7 +6373,7 @@
         "humidity_pct": 74.7,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.38,
+        "temp_swing_c": 0.39,
         "has_temp": true,
         "has_precip": true
       },
@@ -6403,10 +6403,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.4,
-        "humidity_pct": 57.7,
+        "humidity_pct": 57.9,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.55,
+        "temp_swing_c": 0.54,
         "has_temp": true,
         "has_precip": true
       },
@@ -6418,7 +6418,7 @@
         "mosquito": {
           "temp": 0.814,
           "rain_lagged": 0.0,
-          "humidity": 0.354
+          "humidity": 0.358
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -6436,22 +6436,22 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 23.3,
-        "humidity_pct": 55.3,
+        "humidity_pct": 55.5,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.6,
+        "temp_swing_c": 0.59,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 42,
+        "mosquito": 43,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
           "temp": 0.808,
           "rain_lagged": 0.0,
-          "humidity": 0.306
+          "humidity": 0.31
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -6468,11 +6468,11 @@
       "climate": "tropical_wet",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 24.4,
-        "humidity_pct": 65.9,
+        "temp_mean_c": 24.5,
+        "humidity_pct": 65.6,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.48,
+        "temp_swing_c": 0.46,
         "has_temp": true,
         "has_precip": true
       },
@@ -6482,9 +6482,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.875,
+          "temp": 0.88,
           "rain_lagged": 0.0,
-          "humidity": 0.518
+          "humidity": 0.512
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -6501,11 +6501,11 @@
       "climate": "tropical_wet",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 28.5,
+        "temp_mean_c": 28.6,
         "humidity_pct": 67.9,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.4,
+        "temp_swing_c": 0.42,
         "has_temp": true,
         "has_precip": true
       },
@@ -6535,10 +6535,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 22.2,
-        "humidity_pct": 78.9,
+        "humidity_pct": 78.5,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.56,
+        "temp_swing_c": 0.57,
         "has_temp": true,
         "has_precip": true
       },
@@ -6550,7 +6550,7 @@
         "mosquito": {
           "temp": 0.726,
           "rain_lagged": 0.0,
-          "humidity": 0.778
+          "humidity": 0.77
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -6567,11 +6567,11 @@
       "climate": "tropical_wet",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 28.5,
+        "temp_mean_c": 28.6,
         "humidity_pct": 67.9,
         "rain_7d_mm": 3.7,
         "rain_14d_mm": 3.7,
-        "temp_swing_c": 0.4,
+        "temp_swing_c": 0.42,
         "has_temp": true,
         "has_precip": true
       },
@@ -6601,10 +6601,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 19.1,
-        "humidity_pct": 67.6,
+        "humidity_pct": 67.3,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.77,
+        "temp_swing_c": 0.74,
         "has_temp": true,
         "has_precip": true
       },
@@ -6616,7 +6616,7 @@
         "mosquito": {
           "temp": 0.42,
           "rain_lagged": 0.0,
-          "humidity": 0.552
+          "humidity": 0.546
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -6634,10 +6634,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 21.9,
-        "humidity_pct": 68.8,
+        "humidity_pct": 69.2,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.56,
+        "temp_swing_c": 0.55,
         "has_temp": true,
         "has_precip": true
       },
@@ -6649,7 +6649,7 @@
         "mosquito": {
           "temp": 0.702,
           "rain_lagged": 0.0,
-          "humidity": 0.576
+          "humidity": 0.584
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -6666,21 +6666,21 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.1,
+        "temp_mean_c": 17.0,
         "humidity_pct": 40.3,
         "rain_7d_mm": 2.0,
         "rain_14d_mm": 2.0,
-        "temp_swing_c": 0.93,
+        "temp_swing_c": 0.88,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 9,
+        "mosquito": 8,
         "waterborne": 2
       },
       "components": {
         "mosquito": {
-          "temp": 0.162,
+          "temp": 0.148,
           "rain_lagged": 0.033,
           "humidity": 0.006
         },
@@ -6699,23 +6699,23 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.4,
-        "humidity_pct": 42.0,
+        "temp_mean_c": 16.3,
+        "humidity_pct": 43.1,
         "rain_7d_mm": 3.4,
         "rain_14d_mm": 3.4,
-        "temp_swing_c": 0.77,
+        "temp_swing_c": 0.67,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 6,
+        "mosquito": 5,
         "waterborne": 4
       },
       "components": {
         "mosquito": {
-          "temp": 0.061,
+          "temp": 0.046,
           "rain_lagged": 0.057,
-          "humidity": 0.04
+          "humidity": 0.062
         },
         "waterborne": {
           "rain_recent": 0.042,
@@ -6733,10 +6733,10 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.0,
-        "humidity_pct": 40.1,
+        "humidity_pct": 40.7,
         "rain_7d_mm": 4.8,
         "rain_14d_mm": 4.8,
-        "temp_swing_c": 1.11,
+        "temp_swing_c": 1.07,
         "has_temp": true,
         "has_precip": true
       },
@@ -6748,7 +6748,7 @@
         "mosquito": {
           "temp": 0.0,
           "rain_lagged": 0.08,
-          "humidity": 0.002
+          "humidity": 0.014
         },
         "waterborne": {
           "rain_recent": 0.06,
@@ -6765,21 +6765,21 @@
       "climate": "semi_arid",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.7,
-        "humidity_pct": 38.3,
+        "temp_mean_c": 16.6,
+        "humidity_pct": 38.1,
         "rain_7d_mm": 7.0,
         "rain_14d_mm": 7.0,
-        "temp_swing_c": 0.76,
+        "temp_swing_c": 0.73,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 9,
+        "mosquito": 8,
         "waterborne": 9
       },
       "components": {
         "mosquito": {
-          "temp": 0.105,
+          "temp": 0.09,
           "rain_lagged": 0.117,
           "humidity": 0.0
         },
@@ -6799,26 +6799,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 16.0,
-        "humidity_pct": 40.1,
-        "rain_7d_mm": 7.8,
-        "rain_14d_mm": 7.8,
-        "temp_swing_c": 1.11,
+        "humidity_pct": 40.7,
+        "rain_7d_mm": 8.4,
+        "rain_14d_mm": 8.4,
+        "temp_swing_c": 1.07,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
         "mosquito": 5,
-        "waterborne": 10
+        "waterborne": 11
       },
       "components": {
         "mosquito": {
           "temp": 0.0,
-          "rain_lagged": 0.13,
-          "humidity": 0.002
+          "rain_lagged": 0.14,
+          "humidity": 0.014
         },
         "waterborne": {
-          "rain_recent": 0.098,
-          "rain_lagged": 0.098
+          "rain_recent": 0.105,
+          "rain_lagged": 0.105
         }
       }
     },
@@ -6831,27 +6831,27 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 15.1,
-        "humidity_pct": 45.0,
-        "rain_7d_mm": 2.5,
-        "rain_14d_mm": 2.5,
-        "temp_swing_c": 1.2,
+        "temp_mean_c": 15.2,
+        "humidity_pct": 44.9,
+        "rain_7d_mm": 3.4,
+        "rain_14d_mm": 3.4,
+        "temp_swing_c": 1.1,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 3,
-        "waterborne": 3
+        "mosquito": 4,
+        "waterborne": 4
       },
       "components": {
         "mosquito": {
           "temp": 0.0,
-          "rain_lagged": 0.042,
-          "humidity": 0.1
+          "rain_lagged": 0.057,
+          "humidity": 0.098
         },
         "waterborne": {
-          "rain_recent": 0.031,
-          "rain_lagged": 0.031
+          "rain_recent": 0.042,
+          "rain_lagged": 0.042
         }
       }
     },
@@ -6865,26 +6865,26 @@
       "weather": {
         "n_days": 23,
         "temp_mean_c": 15.6,
-        "humidity_pct": 52.7,
-        "rain_7d_mm": 6.2,
-        "rain_14d_mm": 6.2,
-        "temp_swing_c": 0.99,
+        "humidity_pct": 52.6,
+        "rain_7d_mm": 11.4,
+        "rain_14d_mm": 11.4,
+        "temp_swing_c": 0.91,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 9,
-        "waterborne": 8
+        "mosquito": 12,
+        "waterborne": 14
       },
       "components": {
         "mosquito": {
           "temp": 0.0,
-          "rain_lagged": 0.103,
-          "humidity": 0.254
+          "rain_lagged": 0.19,
+          "humidity": 0.252
         },
         "waterborne": {
-          "rain_recent": 0.077,
-          "rain_lagged": 0.077
+          "rain_recent": 0.143,
+          "rain_lagged": 0.143
         }
       }
     },
@@ -6897,27 +6897,27 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.2,
-        "humidity_pct": 80.9,
+        "temp_mean_c": 16.4,
+        "humidity_pct": 80.3,
         "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.2,
-        "temp_swing_c": 0.66,
+        "rain_14d_mm": 0.0,
+        "temp_swing_c": 0.65,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 18,
+        "mosquito": 19,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.031,
-          "rain_lagged": 0.003,
-          "humidity": 0.818
+          "temp": 0.061,
+          "rain_lagged": 0.0,
+          "humidity": 0.806
         },
         "waterborne": {
           "rain_recent": 0.0,
-          "rain_lagged": 0.003
+          "rain_lagged": 0.0
         }
       }
     },
@@ -6930,11 +6930,11 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 17.1,
-        "humidity_pct": 63.8,
+        "temp_mean_c": 17.2,
+        "humidity_pct": 63.5,
         "rain_7d_mm": 0.1,
         "rain_14d_mm": 0.1,
-        "temp_swing_c": 1.02,
+        "temp_swing_c": 0.95,
         "has_temp": true,
         "has_precip": true
       },
@@ -6944,9 +6944,9 @@
       },
       "components": {
         "mosquito": {
-          "temp": 0.162,
+          "temp": 0.176,
           "rain_lagged": 0.002,
-          "humidity": 0.476
+          "humidity": 0.47
         },
         "waterborne": {
           "rain_recent": 0.001,
@@ -6963,23 +6963,23 @@
       "climate": "humid_subtropical",
       "weather": {
         "n_days": 23,
-        "temp_mean_c": 16.6,
-        "humidity_pct": 63.3,
+        "temp_mean_c": 16.7,
+        "humidity_pct": 63.4,
         "rain_7d_mm": 0.0,
         "rain_14d_mm": 0.0,
-        "temp_swing_c": 1.12,
+        "temp_swing_c": 1.13,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
-        "mosquito": 13,
+        "mosquito": 14,
         "waterborne": 0
       },
       "components": {
         "mosquito": {
-          "temp": 0.09,
+          "temp": 0.105,
           "rain_lagged": 0.0,
-          "humidity": 0.466
+          "humidity": 0.468
         },
         "waterborne": {
           "rain_recent": 0.0,
@@ -6998,25 +6998,25 @@
         "n_days": 23,
         "temp_mean_c": 19.0,
         "humidity_pct": 63.2,
-        "rain_7d_mm": 0.0,
-        "rain_14d_mm": 0.0,
-        "temp_swing_c": 0.76,
+        "rain_7d_mm": 0.6,
+        "rain_14d_mm": 0.6,
+        "temp_swing_c": 0.79,
         "has_temp": true,
         "has_precip": true
       },
       "families": {
         "mosquito": 28,
-        "waterborne": 0
+        "waterborne": 1
       },
       "components": {
         "mosquito": {
           "temp": 0.408,
-          "rain_lagged": 0.0,
+          "rain_lagged": 0.01,
           "humidity": 0.464
         },
         "waterborne": {
-          "rain_recent": 0.0,
-          "rain_lagged": 0.0
+          "rain_recent": 0.007,
+          "rain_lagged": 0.007
         }
       }
     }
